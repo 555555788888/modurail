@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>모두레일 MRT-1 · 실시간 좌석 현황 &amp; 명예의 전당</title>
+<meta name="description" content="인스타그램 댓글열차 모두레일 MRT-1의 실시간 좌석 현황과 명예의 전당. 매일 08:00~22:00 매시 정각 업데이트.">
+<meta name="theme-color" content="#0A0F1E">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="모두레일 MRT-1 · 실시간 좌석 현황">
+<meta property="og:description" content="299석의 댓글열차, 지금 누가 어디에 앉아 있을까요? 매시간 정각 업데이트.">
+<meta property="og:image" content="https://555555788888.github.io/modurail/assets/mrt1-train.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0F1E'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23D4A853' stroke-width='2'/%3E%3Ctext x='32' y='44' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='bold' text-anchor='middle' fill='%23D4A853'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="모두레일 홈">
+      <span class="brand-badge">MODURAIL</span>
+      <span class="brand-text">
+        <strong>모두레일</strong>
+        <em>MRT-1 · 댓글열차</em>
+      </span>
+    </a>
+    <button id="fameBtn" class="fame-btn" type="button" aria-pressed="false">
+      <span class="fame-btn-icon" aria-hidden="true">🏆</span>
+      <span>HALL OF FAME</span>
+    </button>
+  </header>
+
+  <!-- ================= 좌석도 뷰 ================= -->
+  <main id="viewSeats" class="view view-seats">
+
+    <section class="hero card" aria-labelledby="heroTitle">
+      <div class="hero-media">
+        <img src="./assets/mrt1-train.jpg" alt="MRT-1 모두레일 열차" loading="eager" decoding="async">
+        <div class="hero-fade"></div>
+        <div class="hero-badges">
+          <span class="pill pill-live"><i class="dot"></i>시즌 1 운행 중</span>
+          <span class="pill pill-ghost">서울 → 부산</span>
+        </div>
+        <div class="hero-caption">
+          <span class="hero-kicker">MRT-1 · ModuRailTrain</span>
+          <h1 id="heroTitle">모두레일 댓글열차</h1>
+          <p class="hero-sub">정차역 9곳 · 5개 호차 · 300석</p>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-stats">
+          <p class="stat-main">
+            <b id="statAssigned" class="stat-num">—</b>
+            <span class="stat-slash">/</span>
+            <span id="statTotal" class="stat-total">299</span>
+            <span class="stat-label">석 배정 완료</span>
+          </p>
+          <p class="stat-side">
+            <span class="stat-side-label">남은 좌석</span>
+            <b id="statRemain" class="stat-side-num">—</b><span class="stat-side-unit">석</span>
+          </p>
+        </div>
+
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+          <span id="progressFill" class="progress-fill"></span>
+        </div>
+
+        <p class="hero-notice">
+          <span class="notice-dot" aria-hidden="true"></span>
+          매일 08:00–22:00 매시 정각 업데이트
+        </p>
+        <p class="hero-updated">
+          <span id="nextUpdate">다음 갱신 —</span>
+          <span class="notice-sep">·</span>
+          마지막 갱신 <span id="lastUpdated">불러오는 중…</span>
+        </p>
+      </div>
+    </section>
+
+    <form class="search" id="searchForm" autocomplete="off" role="search">
+      <span class="search-icon" aria-hidden="true">🔎</span>
+      <input id="searchInput" class="search-input" type="search" inputmode="search"
+             placeholder="@아이디로 내 좌석 찾기" aria-label="아이디로 좌석 찾기" enterkeyhint="search">
+      <button class="search-btn" type="submit">찾기</button>
+    </form>
+
+    <nav class="tabs" aria-label="호차 선택">
+      <div class="tab-row" id="tabRow" role="tablist"></div>
+      <button id="overviewBtn" class="overview-btn" type="button" aria-pressed="false">
+        <span class="ov-icon" aria-hidden="true">▦</span>
+        <span class="ov-label">전체 5호차 한눈에 보기</span>
+      </button>
+    </nav>
+
+    <section id="seatPanel" class="card seat-card" aria-live="polite">
+      <div class="seat-card-head">
+        <p class="seat-eyebrow"><span class="dash">—</span><span id="seatEyebrow">제1호차 · 좌석도</span><span class="dash">—</span></p>
+        <h2 id="seatTitle" class="seat-title">한 칸에 4좌석 · 15열</h2>
+        <p id="seatSub" class="seat-sub">창가 A · D / 복도 B · C</p>
+      </div>
+
+      <div id="seatBody" class="seat-body">
+        <div class="skeleton" aria-hidden="true">
+          <div class="sk-row"><span></span><span></span><span></span><span></span></div>
+          <div class="sk-row"><span></span><span></span><span></span><span></span></div>
+          <div class="sk-row"><span></span><span></span><span></span><span></span></div>
+          <div class="sk-row"><span></span><span></span><span></span><span></span></div>
+          <div class="sk-row"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+
+      <ul class="legend" id="legend">
+        <li><span class="lg lg-taken"></span>배정 완료</li>
+        <li><span class="lg lg-open"></span>선택 가능</li>
+        <li><span class="lg lg-hold"></span>보류</li>
+        <li><span class="lg lg-blocked"></span>배정 불가</li>
+      </ul>
+      <p class="legend-note">점선 = 팔로우 확인을 기다리는 자리 · 좌석을 누르면 골드 탑승권이 열려요.</p>
+    </section>
+
+    <section class="card guide" aria-labelledby="guideTitle">
+      <h2 id="guideTitle" class="guide-title">탑승 방법</h2>
+      <ol class="guide-steps">
+        <li><span class="step-no">1</span><p><b>팔로우</b> <span>@modurail_official</span></p></li>
+        <li><span class="step-no">2</span><p><b>영상 좋아요</b> <span>모든 릴스가 대상이에요</span></p></li>
+        <li><span class="step-no">3</span><p><b>댓글에 희망 좌석</b> <span>“3호차 7C”처럼 적어 주세요</span></p></li>
+      </ol>
+      <ul class="guide-rules">
+        <li>좌석 배정은 매일 <b>08:00–22:00 매시 정각</b>이에요.</li>
+        <li>릴스는 매일 <b>18:00</b>에 올라가고, 전날 18시부터 그날 17시까지 배정된 좌석까지 담겨요.</li>
+        <li><b>한 계정에 한 좌석</b>이에요. 새로 신청하면 기존 좌석은 새 좌석으로 옮겨져요.</li>
+        <li>“아무 데나”라고 적으시면 빈자리로 <b>랜덤 배정</b>해 드려요.</li>
+        <li><b>팔로우를 취소하면 즉시 하차</b>예요. 좌석도 유지되지 않아요.</li>
+        <li>4호차는 <b>마주 보는 가족석</b>이에요. 4호차 4D는 배정할 수 없어요.</li>
+      </ul>
+      <a class="guide-link" href="https://www.instagram.com/modurail_official/" target="_blank" rel="noopener">
+        인스타그램에서 신청하기 <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+  </main>
+
+  <!-- ================= 명예의 전당 뷰 ================= -->
+  <main id="viewHall" class="view view-hall" hidden>
+    <section class="card hall-card">
+      <div class="hall-head">
+        <h1 class="hall-title"><span aria-hidden="true">🏆</span> 종착역 생존자 명단</h1>
+        <p class="hall-sub">카드를 누르면 명예의 전당 탑승권을 확인할 수 있어요.</p>
+      </div>
+
+      <div id="hallSurvivors" class="hall-survivors"></div>
+
+      <div class="hall-divider"><span>명예의 전당 등재 기준</span></div>
+      <ul class="hall-rules">
+        <li>부산 종착역에 닿는 순간까지 <b>좌석을 지켜낸 탑승자</b></li>
+        <li>마지막 정차역까지 <b>팔로우 유지</b> (취소하면 즉시 하차예요)</li>
+        <li>정차역 이벤트에서 좌석을 잃지 않은 탑승자</li>
+      </ul>
+    </section>
+
+    <section class="card hall-card" aria-labelledby="earlyTitle">
+      <div class="hall-head">
+        <h2 id="earlyTitle" class="hall-title hall-title-sm"><span aria-hidden="true">🌅</span> 초기 탑승자</h2>
+        <p class="hall-sub">가장 먼저 자리를 잡은 탑승자들이에요. 눌러서 탑승권을 봐 주세요.</p>
+      </div>
+      <div id="hallEarly" class="hall-list"></div>
+    </section>
+
+    <p class="hall-foot">시즌 1이 부산에 닿으면 완주자 전원이 이곳에 등재돼요.</p>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-brand"><span class="brand-badge brand-badge-sm">MODURAIL</span> MRT-1 · 모두레일</p>
+    <p class="footer-line">서울 · 광명 · 천안아산 · 대전 · 김천구미 · 동대구 · 경주 · 울산(통도사) · 부산</p>
+    <p class="footer-line footer-dim">
+      <a href="https://www.instagram.com/modurail_official/" target="_blank" rel="noopener">@modurail_official</a>
+      <span class="notice-sep">·</span> 팔로우를 취소하면 즉시 하차예요
+    </p>
+  </footer>
+</div>
+
+<!-- 티켓 모달 -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="ticket" role="dialog" aria-modal="true" aria-labelledby="ticketKind" tabindex="-1">
+    <div class="ticket-head">
+      <span class="ticket-kind" id="ticketKind">MODURAIL BOARDING TICKET</span>
+      <button class="ticket-close" type="button" aria-label="닫기" data-close="1">×</button>
+    </div>
+    <div class="ticket-dash" aria-hidden="true"></div>
+    <div class="ticket-body">
+      <p class="ticket-seat" id="ticketSeat">—</p>
+      <p class="ticket-id" id="ticketId">—</p>
+      <dl class="ticket-detail" id="ticketDetail"></dl>
+      <p class="ticket-note" id="ticketNote" hidden></p>
+    </div>
+    <div class="ticket-foot">
+      <span class="ticket-foot-brand">MODURAIL · MRT-1</span>
+      <button class="ticket-copy" type="button" id="ticketCopy">링크 복사</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">좌석 현황을 보려면 자바스크립트를 켜 주세요.</p></noscript>
+<script src="./js/app.js"></script>
+</body>
+</html>

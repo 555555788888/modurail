@@ -1,0 +1,8 @@
+{
+  "season": 1,
+  "status": "running",
+  "route": "서울 → 부산",
+  "updated_at": "2026-11-30T07:20+09:00",
+  "note": "시즌 1 운행 중입니다. 부산 종착역 도착 후 완주자 전원을 survivors 배열에 추가하면 명예의 전당에 카드가 나타납니다.",
+  "survivors": []
+}
