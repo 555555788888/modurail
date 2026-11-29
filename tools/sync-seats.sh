@@ -17,6 +17,10 @@ fi
 cp "$SRC" "$SITE_DIR/data/seats.json"
 echo "복사 완료: $SRC → data/seats.json"
 
+# GitHub Pages는 gh-pages 브랜치를 배포 소스로 씁니다.
+# main(작업 사본)과 gh-pages(배포본) 두 곳에 같은 내용을 밀어 넣습니다.
+PUBLISH_REF="${PUBLISH_REF:-gh-pages}"
+
 cd "$SITE_DIR"
 if git rev-parse --git-dir >/dev/null 2>&1; then
   git add data/seats.json
@@ -24,8 +28,8 @@ if git rev-parse --git-dir >/dev/null 2>&1; then
     echo "바뀐 좌석이 없어요 (커밋 생략)"
   else
     git commit -q -m "seats: $(date '+%Y-%m-%d %H:%M')"
-    if git push -q; then
-      echo "푸시 완료 — 1~2분 뒤 사이트에 반영돼요"
+    if git push -q origin HEAD:$(git rev-parse --abbrev-ref HEAD) && git push -q origin HEAD:"$PUBLISH_REF"; then
+      echo "푸시 완료(main → $PUBLISH_REF) — 1~2분 뒤 사이트에 반영돼요"
     else
       echo "푸시 실패: 원격 저장소와 인증을 확인해 주세요" >&2
       exit 1

@@ -47,10 +47,13 @@ chmod +x tools/sync-seats.sh   # 처음 한 번만
 ```bash
 cp downloads/train-ep01/seats.json downloads/modurail-site/data/seats.json
 cd downloads/modurail-site && git add data/seats.json \
-  && git commit -m "seats: $(date '+%Y-%m-%d %H:%M')" && git push
+  && git commit -m "seats: $(date '+%Y-%m-%d %H:%M')" \
+  && git push origin main && git push origin main:gh-pages
 ```
 
 푸시 후 1~2분 안에 사이트에 반영됩니다. (`fetch('./data/seats.json?t=' + Date.now())`로 캐시를 피합니다.)
+
+> `tools/sync-seats.sh`는 커밋 후 `main`과 `gh-pages` 양쪽에 푸시합니다. Pages가 `gh-pages`에서 배포되기 때문에 두 곳을 함께 맞춰야 사이트에 반영됩니다.
 
 > Google 스프레드시트는 사이트에서 직접 읽지 않습니다. 시트는 열람용 집계이고, 사이트는 공개 가능한 `seats.json`만 사용합니다. 시트를 완전히 비공개로 유지할 수 있어서 이 방식이 안전합니다.
 
@@ -70,21 +73,19 @@ cd downloads/modurail-site && git add data/seats.json \
 
 `note`는 티켓의 **비고** 칸에 그대로 들어갑니다. (예: `무사 완주`, `극적 생존`, `마지막 좌석`)
 
-## GitHub Pages 배포
+## GitHub Pages 배포 (완료됨)
 
-1. GitHub에서 새 저장소를 만듭니다 (예: `modurail-site`).
-2. 이 폴더의 파일을 그대로 올립니다.
-   ```bash
-   cd downloads/modurail-site
-   git init
-   git add .
-   git commit -m "모두레일 공식 사이트"
-   git branch -M main
-   git remote add origin https://github.com/<계정>/modurail-site.git
-   git push -u origin main
-   ```
-3. 저장소 **Settings → Pages** 에서 Source를 `Deploy from a branch`, Branch를 `main / (root)` 로 지정합니다.
-4. 1~2분 뒤 `https://<계정>.github.io/modurail-site/` 주소가 열립니다. 인스타 프로필 링크에 이 주소를 넣으면 됩니다.
+- 공개 저장소: **https://github.com/555555788888/modurail** (`main` = 작업 사본)
+- 배포 주소: **https://555555788888.github.io/modurail/**
+- Pages 배포 소스: **`gh-pages` 브랜치 / (root)** — GitHub Pages가 `gh-pages` 브랜치를 자동으로 인식해 배포합니다.
+- 그래서 **`main`에 푸시하는 것만으로는 사이트가 바뀌지 않습니다.** `tools/sync-seats.sh`가 `main`과 `gh-pages` 두 곳에 모두 푸시하도록 맞춰 두었습니다.
+- 수동으로 배포하려면:
+  ```bash
+  cd downloads/modurail-site
+  git add -A && git commit -m "사이트 수정"
+  git push origin main && git push origin main:gh-pages
+  ```
+- Pages 소스를 `main / (root)`로 바꾸고 싶다면 저장소 Settings → Pages에서 직접 바꾸면 됩니다(앱 토큰에는 pages 권한이 없어 API로는 안 됩니다).
 
 ## 로컬에서 확인
 
@@ -98,6 +99,6 @@ python3 -m http.server 8080
 
 ## 참고
 
-- 배포 후 `index.html`의 `<meta property="og:image">` 값을 `https://<계정>.github.io/modurail-site/assets/mrt1-train.jpg` 처럼 전체 주소로 바꿔 두면 카톡·인스타 DM으로 링크를 보냈을 때 사진이 같이 떠요.
+- 배포 주소는 `https://555555788888.github.io/modurail/`이고, `index.html`의 `og:image`는 그 주소 기준 절대 URL로 넣어 두었습니다. 카톡·인스타 DM으로 링크를 보내면 사진이 같이 떠요.
 - 좌석 데이터가 이상하거나 열차 집계가 안 맞으면 `data/seats.json`의 `seats` · `reserved_seats` · `blocked_seats` 값을 확인하세요.
 - `seats.json`은 좌석 자동 배정 액션의 원본(`downloads/train-ep01/seats.json`)을 그대로 복사한 것입니다. 사이트 쪽에서 직접 고치지 마세요.
