@@ -107,7 +107,7 @@
     var k = kstNow();
     var h = k.getUTCHours();
     var m = k.getUTCMinutes();
-    var slots = [8, 12, 17, 18, 19, 20, 21, 22];
+    var slots = [8, 12, 17, 22]; // 매일 오전 8시 · 낮 12시 · 오후 5시 · 밤 10시
     var nextH = null;
     for (var i = 0; i < slots.length; i++) {
       if (slots[i] > h) { nextH = slots[i]; break; }
@@ -117,7 +117,7 @@
     var near = '';
     if (minsLeft <= 60) {
       near = ' · 약 ' + minsLeft + '분 뒤';
-    } else if (nextH !== null) {
+    } else {
       var lh = Math.floor(minsLeft / 60);
       var lm = minsLeft % 60;
       near = ' · 약 ' + (lm > 0 ? lh + '시간 ' + lm + '분 뒤' : lh + '시간 뒤');
