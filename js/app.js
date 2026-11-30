@@ -10,6 +10,13 @@
   var ROWS = 15;
   var TOTAL_SEATS = 300;
   var FAMILY_CAR = 4;
+  // 가족석 안내용 미니 아이콘 — 마주 보는 4석 + 가운데 테이블 (이모지 대신 SVG로 어느 기기에서나 같게 보이게)
+  var FAM_ICON = '<svg class="fam-icon" viewBox="0 0 18 14" aria-hidden="true">' +
+    '<rect x="1" y="1" width="7" height="4.4" rx="1.2"/>' +
+    '<rect x="10" y="1" width="7" height="4.4" rx="1.2"/>' +
+    '<rect class="fam-icon-bar" x="1" y="6.3" width="16" height="1.5" rx="0.75"/>' +
+    '<rect x="1" y="8.6" width="7" height="4.4" rx="1.2"/>' +
+    '<rect x="10" y="8.6" width="7" height="4.4" rx="1.2"/></svg>';
   var DATA_URL = './data/seats.json';
   var HALL_URL = './data/hall-of-fame.json';
   var REFRESH_MS = 180000; // 3분마다 조용히 다시 읽기
@@ -298,6 +305,44 @@
   }
 
   /* ---------------- 좌석도 렌더 ---------------- */
+  // 한 줄(1열 = A·B·복도·C·D)을 그대로 만든다. facing 은 가족석에서 좌석 등받이 방향.
+  function rowHTML(car, r, facing) {
+    return '<div class="row' + (facing ? ' is-face-' + facing : '') + '">' +
+      '<span class="row-no" aria-hidden="true">' + r + '</span>' +
+      seatHTML(car, r, 'A') + seatHTML(car, r, 'B') +
+      '<span class="aisle-cell" aria-hidden="true"></span>' +
+      seatHTML(car, r, 'C') + seatHTML(car, r, 'D') +
+    '</div>';
+  }
+
+  function plainRowsHTML(car) {
+    var rows = [];
+    for (var r = 1; r <= ROWS; r++) rows.push(rowHTML(car, r, ''));
+    return rows.join('');
+  }
+
+  // 마주 보는 가족석: 홀수 열 + 바로 다음 짝수 열이 테이블을 사이에 두고 마주 본다.
+  // (A·B 창가 쪽 / C·D 창가 쪽 각각 4인 1조 · 15열만 단독 줄)
+  function familyRowsHTML(car) {
+    var out = [];
+    for (var r = 1; r <= ROWS; r += 2) {
+      if (r + 1 <= ROWS) {
+        out.push(
+          '<div class="fam-block">' +
+            rowHTML(car, r, 'up') +
+            '<div class="fam-table" aria-hidden="true">' +
+              '<span class="ft-bar is-left"></span><span class="ft-bar is-right"></span>' +
+            '</div>' +
+            rowHTML(car, r + 1, 'down') +
+          '</div>'
+        );
+      } else {
+        out.push('<div class="fam-block is-solo">' + rowHTML(car, r, '') + '</div>');
+      }
+    }
+    return out.join('');
+  }
+
   function renderSeatPanel() {
     var car = state.car;
     var family = car === FAMILY_CAR;
@@ -312,44 +357,59 @@
     }
 
     el.seatPanel.classList.toggle('is-family', family);
-    el.seatEyebrow.textContent = '제' + car + '호차 · ' + (family ? '마주 보는 가족석' : '좌석도');
+    el.seatEyebrow.innerHTML = family
+      ? FAM_ICON + ' 제' + car + '호차 · 마주 보는 가족석'
+      : '제' + car + '호차 · 좌석도';
     el.seatTitle.textContent = assignedPerCar(car) + '석 배정 · ' + (usablePerCar(car) - assignedPerCar(car)) + '석 남음';
     el.seatSub.textContent = family
-      ? '2열이 서로 마주 봐요 · 친구 4명도, 1인도 좋아요'
+      ? '1·2열처럼 두 줄이 테이블을 사이에 두고 마주 봐요'
       : '창가 A · D / 복도 B · C';
 
-    var rows = [];
-    for (var r = 1; r <= ROWS; r++) {
-      rows.push(
-        '<div class="row">' +
-          '<span class="row-no" aria-hidden="true">' + r + '</span>' +
-          seatHTML(car, r, 'A') + seatHTML(car, r, 'B') +
-          '<span class="aisle-cell" aria-hidden="true"></span>' +
-          seatHTML(car, r, 'C') + seatHTML(car, r, 'D') +
-        '</div>'
-      );
-    }
-
     el.seatBody.innerHTML =
-      '<div class="map" role="group" aria-label="제' + car + '호차 좌석도">' +
+      '<div class="map' + (family ? ' is-family' : '') + '" role="group" aria-label="제' + car + '호차' +
+        (family ? ' 마주 보는 가족석' : '') + ' 좌석도">' +
         '<div class="map-head"><span>창가</span><span class="mh-center">복도</span><span>창가</span></div>' +
         '<div class="letters"><span class="lbl"></span><span>A</span><span>B</span>' +
           '<span class="aisle-cell" aria-hidden="true"></span><span>C</span><span>D</span></div>' +
-        '<div class="rows">' + rows.join('') + '</div>' +
+        '<div class="rows">' + (family ? familyRowsHTML(car) : plainRowsHTML(car)) + '</div>' +
+        (family
+          ? '<p class="fam-note"><span>같은 블록은 테이블을 사이에 두고 마주 보는 4인 가족석이에요</span>' +
+            '<span>15A~15D는 단독 줄이에요</span></p>'
+          : '') +
       '</div>';
+  }
+
+  function ovCellHTML(car, r, col) {
+    var info = cellInfo(car, r, col);
+    return '<button type="button" class="ov-seat is-' + info.type + '" data-seat="' + info.key +
+      '" data-type="' + info.type + '" aria-label="' + esc(car + '호차 ' + r + col) + '"></button>';
+  }
+  function ovLineHTML(car, r) {
+    return '<div class="ov-line">' + COLS.map(function (c) { return ovCellHTML(car, r, c); }).join('') + '</div>';
   }
 
   function renderOverview() {
     var cards = CARS.map(function (car) {
       var family = car === FAMILY_CAR;
       var cells = [];
-      for (var r = 1; r <= ROWS; r++) {
-        for (var i = 0; i < COLS.length; i++) {
-          var info = cellInfo(car, r, COLS[i]);
-          var label = r + COLS[i];
-          cells.push('<button type="button" class="ov-seat is-' + info.type + '" data-seat="' + info.key +
-            '" data-type="' + info.type + '" aria-label="' + esc(car + '호차 ' + label) + '"></button>');
+      var grid;
+      if (family) {
+        // 마주 보는 가족석: 홀수 열 + 짝수 열을 테이블로 묶어 미니 좌석도에도 그대로 보여 준다
+        var groups = [];
+        for (var g = 1; g <= ROWS; g += 2) {
+          if (g + 1 <= ROWS) {
+            groups.push('<div class="ov-group">' + ovLineHTML(car, g) +
+              '<div class="ov-table"></div>' + ovLineHTML(car, g + 1) + '</div>');
+          } else {
+            groups.push('<div class="ov-group is-solo">' + ovLineHTML(car, g) + '</div>');
+          }
         }
+        grid = '<div class="ov-grid is-family">' + groups.join('') + '</div>';
+      } else {
+        for (var r = 1; r <= ROWS; r++) {
+          for (var i = 0; i < COLS.length; i++) cells.push(ovCellHTML(car, r, COLS[i]));
+        }
+        grid = '<div class="ov-grid">' + cells.join('') + '</div>';
       }
       return '<div class="ov-card' + (family ? ' is-family' : '') + '">' +
         '<button type="button" class="ov-head" data-ov-car="' + car + '" aria-label="' + car + '호차 자세히 보기">' +
@@ -357,7 +417,7 @@
           '<span class="ov-sum">' + assignedPerCar(car) + '/' + usablePerCar(car) + '</span>' +
         '</button>' +
         (family ? '<span class="ov-tag">마주 보는 가족석</span>' : '') +
-        '<div class="ov-grid">' + cells.join('') + '</div>' +
+        grid +
         '</div>';
     }).join('');
 

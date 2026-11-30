@@ -296,6 +296,12 @@ ol,ul{list-style:none;}
 .seat-title{font-size:19px;font-weight:800;letter-spacing:-0.035em;margin-top:3px;}
 .seat-sub{font-size:11px;color:var(--txt-3);margin-top:2px;letter-spacing:-0.005em;}
 .seat-card.is-family .seat-sub{color:var(--gold-pale);}
+.fam-icon{
+  width:17px;height:13px;flex:0 0 auto;
+  fill:none;stroke:var(--gold);stroke-width:1.1;
+  opacity:.95;
+}
+.fam-icon .fam-icon-bar{fill:rgba(212,168,83,.6);stroke:none;}
 
 /* 좌석 그리드 */
 .map{--colLabel:20px;--gap:6px;--aisle:10px;}
@@ -412,6 +418,57 @@ ol,ul{list-style:none;}
 }
 .aisle-cell{pointer-events:none;}
 
+/* ---- 4호차 · 마주 보는 가족석 ---- */
+.map.is-family{--fam-inset:6px;}
+.map.is-family .map-head{padding:0 var(--fam-inset);}
+.map.is-family .letters{padding:0 var(--fam-inset);}
+.map.is-family .rows{gap:9px;}
+.fam-block{
+  position:relative;
+  padding:5px;
+  border-radius:14px;
+  border:1px solid rgba(212,168,83,.16);
+  background:linear-gradient(180deg,rgba(212,168,83,.055),rgba(212,168,83,.012));
+}
+.fam-block.is-solo{
+  border-style:dashed;
+  border-color:rgba(212,168,83,.13);
+  background:rgba(212,168,83,.015);
+}
+.fam-table{
+  display:grid;
+  grid-template-columns:var(--colLabel) 1fr 1fr var(--aisle) 1fr 1fr;
+  gap:var(--gap);
+  margin:4px 0;
+  align-items:center;
+}
+.fam-table .ft-bar{
+  position:relative;
+  height:7px;
+  border-radius:999px;
+  border:1px solid rgba(212,168,83,.22);
+  background:linear-gradient(180deg,rgba(236,209,160,.20),rgba(168,130,64,.10));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 2px 7px -5px rgba(0,0,0,.9);
+}
+.fam-table .ft-bar.is-left{grid-column:2 / span 2;}
+.fam-table .ft-bar.is-right{grid-column:5 / span 2;}
+/* 좌석 등받이 방향 — 테이블을 사이에 두고 서로 마주 본다 */
+.map.is-family .row.is-face-up .seat::before,
+.map.is-family .row.is-face-down .seat::before{
+  content:"";position:absolute;left:24%;right:24%;height:2px;border-radius:2px;
+  background:rgba(201,209,222,.30);
+}
+.map.is-family .row.is-face-up .seat::before{top:4px;}
+.map.is-family .row.is-face-down .seat::before{bottom:4px;}
+.fam-note{
+  margin-top:10px;padding-top:9px;
+  border-top:1px dashed rgba(212,168,83,.16);
+  font-size:10px;line-height:1.55;letter-spacing:-0.01em;
+  color:var(--txt-3);text-align:center;
+  word-break:keep-all;
+}
+.fam-note span{display:block;}
+
 /* 전체 보기 */
 .overview{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
 .ov-card:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 5px);}
@@ -439,6 +496,18 @@ ol,ul{list-style:none;}
 .ov-seat.is-hold{border-style:dashed;border-color:rgba(212,168,83,.4);background:rgba(212,168,83,.08);}
 .ov-seat.is-blocked{border-color:rgba(239,68,68,.75);background:rgba(239,68,68,.35);}
 .ov-legend{display:flex;align-items:center;gap:9px;font-size:9px;color:var(--txt-3);margin-top:10px;flex-wrap:wrap;}
+/* 마주 보는 가족석 미니 좌석도 */
+.ov-grid.is-family{display:flex;flex-direction:column;gap:3px;}
+.ov-line{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;}
+.ov-group{
+  display:flex;flex-direction:column;gap:1px;
+  padding:2px;border-radius:5px;
+  border:1px solid rgba(212,168,83,.16);
+  background:rgba(212,168,83,.04);
+}
+.ov-group.is-solo{border-style:dashed;border-color:rgba(212,168,83,.11);background:transparent;}
+.ov-table{height:1px;margin:0 2px;border-radius:2px;background:rgba(212,168,83,.38);}
+.ov-grid.is-family .ov-seat{height:8px;border-radius:2.5px;}
 
 /* 범례 */
 .legend{
