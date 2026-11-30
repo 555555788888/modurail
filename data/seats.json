@@ -43,7 +43,11 @@
     "2호차-1B": "@i.yapp_p",
     "5호차-7A": "@_17jeungbin",
     "1호차-4D": "@_x.jwo14",
-    "3호차-9D": "@423__locked"
+    "3호차-9D": "@423__locked",
+    "1호차-1B": "@huhwan0715",
+    "1호차-15C": "@ekzhsq",
+    "4호차-1A": "@unsnsz",
+    "3호차-14D": "@gy.31_eom"
   },
   "processed_comments": [
     {
@@ -597,6 +601,89 @@
       "replied_at": "2026-11-30T09:04+09:00",
       "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
       "note": "28분 전 댓글. 신규 팔로워(42명 목록에 포함). 희망 좌석 3호차-9D가 빈자리여서 그대로 배정."
+    },
+    {
+      "comment_id": null,
+      "author": "@huhwan0715",
+      "text": "1호차 1A",
+      "following": true,
+      "result": "reassigned_soldout",
+      "requested": "1호차 1A",
+      "seat": "1호차-1B",
+      "reply": "@huhwan0715 1호차 1A번은 이미 매진돼서, 빈자리인 1호차 1B번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgV4oWuOd5t/",
+      "note": "공식 탑승 안내 릴스에 3시간 전 달린 댓글. 1호차-1A는 @_w.sek13 배정분이라 1호차 1B로 재배정. 팔로워 47명 목록에 huhwan0715 포함(팔로우 확인)."
+    },
+    {
+      "comment_id": null,
+      "author": "@shirayuki_sestuna",
+      "text": "D131",
+      "following": true,
+      "result": "unclear_request",
+      "seat": null,
+      "reply": "@shirayuki_sestuna 호차와 좌석 번호를 정확하게 입력해 주세요! (예: 1호차 1A, 또는 '창가 아무데나') 🚂 다시 댓글 남겨 주시면 바로 배정해 드릴게요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgV4oWuOd5t/",
+      "note": "2시간 전 댓글. 'D131'로 호차·좌석을 특정할 수 없어 임의 배정하지 않고 정확 입력 안내. 팔로워 47명 목록에 포함(팔로우 확인)."
+    },
+    {
+      "comment_id": null,
+      "author": "@ekzhsq",
+      "text": "1호차 15D",
+      "following": true,
+      "result": "reassigned_soldout",
+      "requested": "1호차 15D",
+      "seat": "1호차-15C",
+      "reply": "@ekzhsq 1호차 15D번은 이미 매진돼서, 빈자리인 1호차 15C번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgV4oWuOd5t/",
+      "note": "2시간 전 댓글. 1호차-15D는 @yurricaw10 배정분이라 같은 15줄 빈자리 1호차 15C로 재배정. 팔로워 47명 목록에 포함(팔로우 확인)."
+    },
+    {
+      "comment_id": null,
+      "author": "@meow__dhe",
+      "text": "3호차 14D",
+      "following": false,
+      "result": "follow_not_confirmed",
+      "requested": "3호차 14D",
+      "seat": null,
+      "reply": "@meow__dhe 팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "1시간 전 댓글. 팔로워 47명 목록에 없어 팔로우 미확인으로 안내만. 희망 좌석 3호차-14D는 먼저 신청했던 @gy.31_eom(팔로우 확인)에게 배정되어 예약 불가 — 예약 좌석 등록하지 않음."
+    },
+    {
+      "comment_id": null,
+      "author": "@unsnsz",
+      "text": "4호차 1A",
+      "following": true,
+      "result": "seated",
+      "requested": "4호차 1A",
+      "seat": "4호차-1A",
+      "reply": "@unsnsz 4호차 1A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "1시간 전 댓글. 희망 좌석 4호차-1A가 빈자리여서 그대로 배정. 팔로워 47명 목록에 포함(팔로우 확인)."
+    },
+    {
+      "comment_id": null,
+      "author": "@gy.31_eom",
+      "text": "3호차 14D",
+      "following": true,
+      "result": "seated_after_follow",
+      "requested": "3호차 14D",
+      "seat": "3호차-14D",
+      "reply": "@gy.31_eom 3호차 14D번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T12:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "47분 전 재댓글. 이전(05:05) 댓글은 팔로우 미확인으로 안내만 하고 3호차-14D를 예약해 둔 상태 → 팔로워 47명 목록에 포함 확인되어 예약 좌석 그대로 배정."
     }
   ],
   "notes": [
@@ -623,12 +710,12 @@
     "2026-11-30T07:12+09:00 아침 팔로워 대조: 팔로워 39명 전체 확인. 언팔로우 1건 — @__mxh.n(3호차-15A) 팔로워 목록에 없음(검색 결과 없음) → 좌석 취소·빈자리 전환. 현재 배정 30석, 남은 270석(1호차 51·2호차 56·3호차 55·4호차 58·5호차 50). episode 2로 갱신.",
     "2026-11-30T07:2x 수동 처리: @_17jeungbin(팔로우 확인) — \"아무데나 앉혀주시면 안되겠습니까 전 창가자리를 선호합다\" → 새 규칙대로 1~5호차 빈 창가석(A/D, reserved·blocked 4-4D 제외) 122석 중 무작위로 5호차-7A 배정. 스프레드시트 좌석배정 E266:G266 갱신. 기존 \"호차와 좌석 번호를 정확하게 입력해 주세요!...\" 스레드 답글 삭제 후 새 답글 게시(프로필 그리드→모달 경로). 총 배정 31석.",
     "2026-11-30 08:00~08:10 실행: 게시물 3개(댓글열차 1화 · 공식 탑승 안내 07:19 게시 · MRT-1 소개) 모달에서 전체 댓글 확인. 1화 최상위 댓글 42건 전부 처리 완료 상태(신규 0건), 나머지 두 게시물은 댓글 0건. 다만 @_x.jwo14이 07:50경 스레드에 '했어요!' 답글을 남겨 팔로우 완료 → 예약해 둔 1호차-4D 배정, 스레드 답글 게시. 총 배정 32석. 팔로워 40명 전원 대조 — 좌석 배정자 중 언팔로우 없음.",
-    "2026-11-30 09:00~09:05 실행: 게시물 3개(공식 탑승 안내 · MRT-1 소개 · 댓글열차 1화) 모달 전체 확인. 신규 미처리 댓글 2건 처리 — @423__locked 3호차 9D 배정(신규 팔로워), @zxcv1m44 'A617'(탑승 안내 릴스)은 호차·좌석 불분명으로 정확 입력 안내만. MRT-1 소개는 댓글 0건. 팔로워 42명 전체 대조 — 좌석 배정자 중 언팔로우 없음. 팔로우 대기(reserved_seats) 6명 스레드 모두 후속 답글 없음(안내 답글 1개씩). 스레드 후속 확인: @you974_ '있나요'·@hgusea_ '헤헤'·@sy16_0923 '넵'·@h4xxjxn '그걸로 할게영' — 모두 단순 응답으로 좌석 변경 없음. 총 배정 33석. 실행 중 팔로워 42→43으로 증가."
+    "2026-11-30 09:00~09:05 실행: 게시물 3개(공식 탑승 안내 · MRT-1 소개 · 댓글열차 1화) 모달 전체 확인. 신규 미처리 댓글 2건 처리 — @423__locked 3호차 9D 배정(신규 팔로워), @zxcv1m44 'A617'(탑승 안내 릴스)은 호차·좌석 불분명으로 정확 입력 안내만. MRT-1 소개는 댓글 0건. 팔로워 42명 전체 대조 — 좌석 배정자 중 언팔로우 없음. 팔로우 대기(reserved_seats) 6명 스레드 모두 후속 답글 없음(안내 답글 1개씩). 스레드 후속 확인: @you974_ '있나요'·@hgusea_ '헤헤'·@sy16_0923 '넵'·@h4xxjxn '그걸로 할게영' — 모두 단순 응답으로 좌석 변경 없음. 총 배정 33석. 실행 중 팔로워 42→43으로 증가.",
+    "2026-11-30 12:00~12:05 실행: 팔로워 47명 전체 대조(언팔로우 0건, 배정자 33명 전원 유지). 게시물 3개 모두 모달 확인 — 신규 미처리 댓글 6건 전부 처리. 신규 배정 4석 — @huhwan0715 1호차-1B(1A 매진), @ekzhsq 1호차-15C(15D 매진), @unsnsz 4호차-1A, @gy.31_eom 3호차-14D(팔로우 후 재신청, 예약분). 안내만 2건 — @shirayuki_sestuna 'D131'(불분명), @meow__dhe(팔로우 미확인). MRT-1 소개 게시물은 댓글 0건. 총 배정 37석."
   ],
   "pending_comments": [],
   "reserved_seats": {
     "3호차-5C": "@jixw.o13",
-    "3호차-14D": "@gy.31_eom",
     "4호차-3A": "@west0jxn",
     "4호차-7D": "@mm0362026",
     "4호차-14A": "@sieun.116",
