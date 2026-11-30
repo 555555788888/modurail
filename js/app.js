@@ -615,6 +615,12 @@
 
   /* ---------------- 뷰 전환 ---------------- */
   function syncView() {
+    // 관리자 모드가 열려 있으면 일반 뷰를 건드리지 않는다 (js/admin.js 가 body.is-admin 을 토글)
+    if (document.body.classList.contains('is-admin')) {
+      el.viewSeats.hidden = true;
+      el.viewHall.hidden = true;
+      return;
+    }
     var seats = state.view === 'seats';
     el.viewSeats.hidden = !seats;
     el.viewHall.hidden = seats;
@@ -749,6 +755,13 @@
       if (!document.hidden) loadData(true);
     });
   }
+
+  // 관리자 모드(js/admin.js)가 공홈 화면을 다시 읽을 수 있게 작은 훅만 노출한다.
+  window.MODURAIL = {
+    reload: function () { return loadData(true); },
+    applyLocal: function (json) { buildState(json); renderAll(); },
+    showSeats: function () { state.view = 'seats'; syncView(); renderSeatPanel(); }
+  };
 
   init();
 })();

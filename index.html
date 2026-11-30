@@ -164,12 +164,103 @@
     <p class="hall-foot">시즌 1이 부산에 닿으면 완주자 전원이 이곳에 등재돼요.</p>
   </main>
 
+  <!-- ================= 관리자 모드 뷰 ================= -->
+  <main id="viewAdmin" class="view view-admin" hidden>
+    <section class="adm-head card">
+      <div class="adm-head-top">
+        <div>
+          <p class="adm-kicker">ADMIN · SEAT CONTROL</p>
+          <h1 class="adm-title">관리자 모드</h1>
+        </div>
+        <button id="adminClose" class="adm-close" type="button">닫기</button>
+      </div>
+      <p class="adm-sub">좌석을 확정하면 <b>gh-pages</b> · <b>main</b> 두 브랜치의 <code>data/seats.json</code>에 바로 반영돼요.</p>
+
+      <div class="adm-conn" id="admConn" data-state="idle">
+        <span class="adm-dot" aria-hidden="true"></span>
+        <span class="adm-conn-text" id="admConnText">GitHub 연결 확인 중…</span>
+        <button id="admTest" class="adm-mini" type="button">테스트</button>
+      </div>
+
+      <div class="adm-pat">
+        <label class="adm-label" for="admPat">GitHub Fine-grained PAT</label>
+        <div class="adm-pat-row">
+          <input id="admPat" class="adm-input" type="password" placeholder="github_pat_…" autocomplete="new-password" spellcheck="false" autocapitalize="off" aria-label="GitHub 개인 액세스 토큰">
+          <button id="admPatSave" class="adm-btn-sm" type="button">저장</button>
+          <button id="admPatClear" class="adm-btn-sm is-ghost" type="button">삭제</button>
+        </div>
+        <p class="adm-hint">토큰은 이 브라우저(localStorage)에만 저장되고 페이지 코드에는 들어가지 않아요. 권한은 <b>Contents: Read and write</b>, 저장소는 <b>555555788888/modurail</b> 하나면 충분해요.</p>
+      </div>
+    </section>
+
+    <section class="adm-card card">
+      <h2 class="adm-h2">배정 현황</h2>
+      <div class="adm-stats" id="admStats"></div>
+      <div class="adm-car-tabs" id="admCarTabs" role="tablist" aria-label="호차 선택"></div>
+      <div class="adm-map" id="admMap"></div>
+      <ul class="legend adm-legend">
+        <li><span class="lg lg-taken"></span>배정 완료</li>
+        <li><span class="lg lg-open"></span>선택 가능</li>
+        <li><span class="lg lg-hold"></span>보류</li>
+        <li><span class="lg lg-blocked"></span>배정 불가</li>
+      </ul>
+    </section>
+
+    <section class="adm-card card">
+      <h2 class="adm-h2"><span class="adm-step">1</span>아이디 입력</h2>
+      <div class="adm-field">
+        <span class="adm-at" aria-hidden="true">@</span>
+        <input id="admHandle" class="adm-input" type="text" placeholder="instagram_id" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="text" aria-label="인스타그램 아이디">
+      </div>
+      <p class="adm-msg" id="admHandleMsg" aria-live="polite"></p>
+    </section>
+
+    <section class="adm-card card">
+      <h2 class="adm-h2"><span class="adm-step">2</span>좌석 선택</h2>
+      <div class="adm-pick" id="admPick" aria-live="polite"></div>
+      <div class="adm-direct">
+        <select id="admCarSel" class="adm-select" aria-label="직접 입력할 호차">
+          <option value="1">1호차</option>
+          <option value="2">2호차</option>
+          <option value="3">3호차</option>
+          <option value="4">4호차</option>
+          <option value="5">5호차</option>
+        </select>
+        <input id="admSeatInput" class="adm-input" type="text" placeholder="좌석 (예: 7C)" autocomplete="off" spellcheck="false" aria-label="좌석 번호 직접 입력">
+        <button id="admDirectApply" class="adm-btn-sm" type="button">적용</button>
+      </div>
+      <div class="adm-actions">
+        <button id="admRandomBtn" class="adm-btn is-ghost" type="button">형식오류 (빈자리 랜덤 배정)</button>
+        <button id="admReroll" class="adm-btn is-ghost" type="button" hidden>다른 빈자리로 다시 뽑기</button>
+      </div>
+    </section>
+
+    <section class="adm-card card">
+      <h2 class="adm-h2"><span class="adm-step">3</span>좌석 확정</h2>
+      <button id="admConfirm" class="adm-btn is-primary" type="button">좌석 확정 및 공홈 반영</button>
+      <div class="adm-result" id="admResult" hidden></div>
+    </section>
+
+    <section class="adm-card card" id="admStep4" hidden>
+      <h2 class="adm-h2"><span class="adm-step">4</span>댓글 복사하기</h2>
+      <div class="adm-ctabs" id="admCommentTabs" role="tablist" aria-label="댓글 유형"></div>
+      <div class="adm-comment">
+        <p id="admCommentText" class="adm-comment-text"></p>
+        <button id="admCommentCopy" class="adm-copy" type="button">복사</button>
+      </div>
+      <p class="adm-hint" id="admCommentHint"></p>
+    </section>
+  </main>
+
   <footer class="footer">
     <p class="footer-brand"><span class="brand-badge brand-badge-sm">MODURAIL</span> MRT-1 · 모두레일</p>
     <p class="footer-line">서울 · 광명 · 천안아산 · 대전 · 김천구미 · 동대구 · 경주 · 울산(통도사) · 부산</p>
     <p class="footer-line footer-dim">
       <a href="https://www.instagram.com/modurail_official/" target="_blank" rel="noopener">@modurail_official</a>
       <span class="notice-sep">·</span> 팔로우를 취소하면 즉시 하차예요
+    </p>
+    <p class="footer-admin">
+      <button id="adminBtn" class="admin-btn" type="button" aria-haspopup="dialog">관리자 전용</button>
     </p>
   </footer>
 </div>
@@ -196,8 +287,25 @@
   </div>
 </div>
 
+<!-- 관리자 비밀번호 모달 -->
+<div class="modal" id="adminLogin" hidden>
+  <div class="modal-backdrop" data-adm-close="1"></div>
+  <form class="adm-login" id="admLoginForm" role="dialog" aria-modal="true" aria-labelledby="admLoginTitle" novalidate>
+    <div class="adm-login-head">
+      <span class="adm-login-kicker">MODURAIL ADMIN</span>
+      <button class="ticket-close" type="button" data-adm-close="1" aria-label="닫기">×</button>
+    </div>
+    <h2 class="adm-login-title" id="admLoginTitle">관리자 전용</h2>
+    <p class="adm-login-sub">비밀번호를 입력하면 좌석 배정 모드가 열려요.</p>
+    <input id="admPw" class="adm-input adm-login-input" type="password" placeholder="비밀번호" autocomplete="current-password" aria-label="관리자 비밀번호">
+    <p class="adm-login-err" id="admLoginErr" role="alert" hidden>비밀번호가 맞지 않아요.</p>
+    <button class="adm-btn is-primary" type="submit">열기</button>
+  </form>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <noscript><p class="noscript">좌석 현황을 보려면 자바스크립트를 켜 주세요.</p></noscript>
 <script src="./js/app.js"></script>
+<script src="./js/admin.js"></script>
 </body>
 </html>
