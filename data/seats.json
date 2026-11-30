@@ -57,7 +57,10 @@
     "1호차-4B": "@secret._.hx2zn",
     "1호차-4A": "@do.ye0._.13",
     "3호차-9A": "@chaeriend12",
-    "3호차-12C": "@yeojunsu_"
+    "3호차-12C": "@yeojunsu_",
+    "3호차-14C": "@meow__dhe",
+    "4호차-7A": "@seyooniee_z",
+    "5호차-8A": "@raven_seol"
   },
   "processed_comments": [
     {
@@ -850,6 +853,49 @@
       "replied_at": "2026-11-30T18:23+09:00",
       "post_url": "https://www.instagram.com/p/DgV4oWuOd5t/",
       "note": "18:09 댓글(공식 탑승 안내 릴스). 'A132'는 호차를 특정할 수 없어 형식 미준수 → 빈자리 3호차-12C 랜덤 배정. 신규 팔로워."
+    },
+    {
+      "comment_id": null,
+      "author": "@meow__dhe",
+      "text": "3호차 14D",
+      "following": true,
+      "result": "reassigned_soldout",
+      "requested": "3호차 14D",
+      "seat": "3호차-14C",
+      "reply": "@meow__dhe 3호차 14D번은 이미 매진돼서, 빈자리인 3호차 14C번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T19:03+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "6시간 전 재댓글. 12:05 때는 팔로우 미확인으로 안내만 했고, 이번엔 팔로워 59명 목록에 포함 확인. 3호차-14D는 @gy.31_eom 배정분이라 같은 14줄 빈자리 14C로 재배정."
+    },
+    {
+      "comment_id": null,
+      "author": "@seyooniee_z",
+      "text": "4호차 7A",
+      "following": true,
+      "result": "seated",
+      "requested": "4호차 7A",
+      "seat": "4호차-7A",
+      "reply": "@seyooniee_z 4호차 7A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T19:04+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "26분 전 댓글(1화). 신규 팔로우(59명 목록 포함). 희망 좌석 4호차-7A가 빈자리여서 그대로 배정."
+    },
+    {
+      "comment_id": null,
+      "author": "@raven_seol",
+      "text": "그냥 창문자리 아무거나 주세요",
+      "following": true,
+      "result": "seated_random_window",
+      "condition": "창가자리",
+      "requested": null,
+      "seat": "5호차-8A",
+      "reply": "@raven_seol 요청하신 조건(창가자리)에 맞춰 5호차 8A번으로 랜덤 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-11-30T19:05+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "18분 전 댓글(1화). 신규 팔로우. 창가(A/D) 빈자리 중 5호차-8A 배정."
     }
   ],
   "notes": [
@@ -883,7 +929,9 @@
     "팔로우 대기(reserved_seats) 잔여 4석: 3호차-5C @jixw.o13, 4호차-3A @west0jxn, 4호차-14A @sieun.116, 5호차-4A @cheoleon_cheolhuy — 4호차-7D는 @mm0362026 배정으로 해제.",
     "2026-11-30 18:16~18:25 실행(18시 지연분): 팔로워 57명 전체 대조 — 좌석 배정자 43명 중 언팔로우 0건. 게시물 3개(공식 탑승 안내 · MRT-1 소개 · 댓글열차 1화) 모두 모달 확인, MRT-1 소개는 댓글 0건. 신규 미처리 댓글 4건 전부 처리 — @chaeriend12 3호차-9A(희망대로), @do.ye0._.13 4호차-4C(5호차 5A 매진), @secret._.hx2zn 1호차-4B(5호차 5B 매진), @yeojunsu_ 3호차-12C('A132' 형식 미준수 랜덤). 총 배정 47석.",
     "2026-11-30 18:16 기준 팔로워 57명. 신규 팔로우: yeojunsu_, chaeriend12, secret._.hx2zn, do.ye0._.13, uttv_tp.istp16, kim_jyn_yeong(기존 팔로우 미확인 → 팔로우 완료). @kim_jyn_yeong은 2호차 3A를 희망했으나 재신청 댓글이 없어 좌석 미배정(2호차-3A는 빈자리 유지). @meow__dhe도 팔로우 상태지만 새 신청 댓글 없어 추가 배정 없음.",
-    "2026-11-30 18:2x 사용자 요청: 서로 친구인 @secret._.hx2zn·@do.ye0._.13 나란히 배정. 1호차-4A가 비어 있어 @secret._.hx2zn은 1호차-4B 유지, @do.ye0._.13을 4호차-4C → 1호차-4A로 이동(4호차-4C 삭제). 스프레드시트 좌석배정·인스타 스레드 답글 반영. 총 배정 47석 유지."
+    "2026-11-30 18:2x 사용자 요청: 서로 친구인 @secret._.hx2zn·@do.ye0._.13 나란히 배정. 1호차-4A가 비어 있어 @secret._.hx2zn은 1호차-4B 유지, @do.ye0._.13을 4호차-4C → 1호차-4A로 이동(4호차-4C 삭제). 스프레드시트 좌석배정·인스타 스레드 답글 반영. 총 배정 47석 유지.",
+    "2026-11-30 19:00~19:05 실행: 팔로워 59명 전체 대조 — 좌석 배정자 47명 중 언팔로우 0건(실행 말미 60명으로 증가). 게시물 4개(2화 저녁 좌석 현황 18:55 게시 · 공식 탑승 안내 · MRT-1 소개 · 1화) 모두 프로필 그리드→모달로 확인. 2화 저녁 좌석 현황과 MRT-1 소개는 댓글 0건. 신규 미처리 댓글 3건 전부 처리 — @seyooniee_z 4호차-7A, @raven_seol 5호차-8A(창가 랜덤), @meow__dhe 3호차-14C(14D 매진). 총 배정 50석.",
+    "2026-11-30 19:05 사용자 요청: @do.ye0._.13이 공식 탑승 안내 릴스 스레드에 '@modurail_official 5호차5A랑 5B에요 저 5A'라고 추가 답글을 남김 → 같은 스레드에 '5호차 5A·5B는 이미 먼저 탑승하신 분들이 계셔서 매진이에요! 😅 대신 두 분 나란히 앉으실 수 있게 1호차 4A·4B번으로 모셔 드렸어요! 🚂' 답글 게시. 좌석 변경 없음(1호차-4A·4B 유지)."
   ],
   "pending_comments": [],
   "reserved_seats": {
