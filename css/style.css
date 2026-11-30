@@ -475,23 +475,23 @@ ol,ul{list-style:none;}
 .fam-note span{display:block;}
 
 /* 전체 보기 */
-.overview{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
-.ov-card:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 4.5px);}
+.overview{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.ov-card:last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 4px);}
 .ov-card{
   border:1px solid var(--line);
   border-radius:13px;
-  padding:7px 8px 8px;
+  padding:6px 7px 7px;
   background:linear-gradient(180deg,rgba(23,31,50,.72),rgba(14,20,33,.72));
 }
 .ov-card.is-family{border-color:rgba(212,168,83,.3);background:linear-gradient(180deg,rgba(30,34,54,.6),rgba(15,19,32,.78));}
-.ov-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:4px;width:100%;text-align:left;}
+.ov-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:3px;width:100%;text-align:left;}
 .ov-name{font-size:11.5px;font-weight:800;letter-spacing:-0.02em;}
 .ov-sum{font-size:9px;font-weight:600;color:var(--txt-3);font-variant-numeric:tabular-nums;}
 .ov-tag{display:block;font-size:8.5px;color:var(--gold-pale);font-weight:600;margin-top:-3px;margin-bottom:4px;}
-.ov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;}
+.ov-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;}
 .ov-seat{
-  height:9px;
-  border-radius:3px;
+  height:7px;
+  border-radius:2.5px;
   border:1px solid rgba(255,255,255,.06);
   background:#182031;
   padding:0;
@@ -500,14 +500,14 @@ ol,ul{list-style:none;}
 .ov-seat.is-open{border-color:rgba(34,197,94,.55);background:rgba(34,197,94,.14);}
 .ov-seat.is-hold{border-style:dashed;border-color:rgba(167,139,250,.42);background:rgba(167,139,250,.1);}
 .ov-seat.is-blocked{border-color:rgba(239,68,68,.75);background:rgba(239,68,68,.35);}
-.ov-legend{display:flex;align-items:center;gap:9px;font-size:9px;color:var(--txt-3);margin-top:8px;flex-wrap:wrap;}
+.ov-legend{display:flex;align-items:center;gap:9px;font-size:9px;color:var(--txt-3);margin-top:6px;flex-wrap:wrap;}
 .ovk{display:inline-block;width:8px;height:8px;border-radius:2.5px;margin-right:4px;vertical-align:-1px;border:1px solid transparent;}
 .ovk-taken{border-color:rgba(167,139,250,.9);background:rgba(167,139,250,.62);}
 .ovk-open{border-color:rgba(34,197,94,.55);background:rgba(34,197,94,.14);}
 .ovk-blocked{border-color:rgba(239,68,68,.75);background:rgba(239,68,68,.35);}
 /* 마주 보는 가족석 미니 좌석도 */
 .ov-grid.is-family{display:flex;flex-direction:column;gap:2px;}
-.ov-line{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;}
+.ov-line{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;}
 .ov-group{
   display:flex;flex-direction:column;gap:1px;
   padding:2px;border-radius:5px;
@@ -516,7 +516,7 @@ ol,ul{list-style:none;}
 }
 .ov-group.is-solo{border-style:dashed;border-color:rgba(212,168,83,.11);background:transparent;}
 .ov-table{height:1px;margin:0 2px;border-radius:2px;background:rgba(212,168,83,.38);}
-.ov-grid.is-family .ov-seat{height:7px;border-radius:2.5px;}
+.ov-grid.is-family .ov-seat{height:6px;border-radius:2px;}
 
 /* 범례 */
 .legend{
