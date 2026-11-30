@@ -56,7 +56,8 @@ def seat_map(doc):
 def merge(local, remote):
     """local 을 기준으로 remote 를 합친 새 dict 를 돌려준다."""
     out = json.loads(json.dumps(local))  # deep copy
-    stats = {'remote_only': [], 'conflicts': [], 'dup_handles': [], 'cleared_blocked': [], 'comments_added': 0}
+    stats = {'remote_only': [], 'conflicts': [], 'dup_handles': [], 'cleared_blocked': [],
+             'cancelled_kept': [], 'comments_added': 0}
     if not isinstance(remote, dict):
         remote = {}
 
@@ -71,6 +72,23 @@ def merge(local, remote):
         elif norm_handle(merged[k]) != norm_handle(v):
             stats['conflicts'].append((k, merged[k], v))
             merged[k] = v  # 원격(관리자 수동 배정) 우선
+
+    # 이미 취소된 좌석은 원격에 남아 있는 예전 배정으로 되살리지 않는다.
+    # (언팔로우·좌석 변경으로 비운 좌석을, 아직 갱신되지 않은 원격 사본이 다시 채우는 것을 막는다.
+    #  원격에서 같은 좌석에 다른 아이디가 새로 배정된 경우에는 그대로 살린다.)
+    cancelled_by_seat = {}
+    for field, who_key in (('cancellations', 'passenger'), ('unfollow_cancelled', 'author')):
+        for c in (out.get(field) or []):
+            if not isinstance(c, dict):
+                continue
+            nk = norm_seat(c.get('seat'))
+            h = norm_handle(c.get(who_key))
+            if nk and h:
+                cancelled_by_seat.setdefault(nk, set()).add(h)
+    for k, v in list(stats['remote_only']):
+        if norm_handle(v) in cancelled_by_seat.get(k, ()):
+            merged.pop(k, None)
+            stats['cancelled_kept'].append((k, v))
 
     # 4호차 4D 등 배정 불가 좌석은 비운다
     blocked = set()
@@ -155,8 +173,8 @@ def merge(local, remote):
             local_cancel.append(c)
     out['cancellations'] = local_cancel
 
-    # notes · pending_comments — 문자열 합집합(순서 유지)
-    for field in ('notes', 'pending_comments'):
+    # notes · pending_comments · unfollow_cancelled — 문자열 합집합(순서 유지)
+    for field in ('notes', 'pending_comments', 'unfollow_cancelled'):
         local_list = list(out.get(field) or [])
         have = {json.dumps(x, ensure_ascii=False, sort_keys=True) for x in local_list}
         for x in (remote.get(field) or []):
@@ -208,6 +226,8 @@ def main():
         print('  · 1계정 1좌석: %s 의 %s 취소 (%s 유지)' % (dropped, seat_label(k), seat_label(keep)))
     for k, v in s['cleared_blocked']:
         print('  · 배정 불가 좌석 비움: %s (%s)' % (seat_label(k), v))
+    for k, v in s['cancelled_kept']:
+        print('  · 취소된 좌석이라 되살리지 않음: %s (%s)' % (seat_label(k), v))
     if s['comments_added']:
         print('  · 원격 처리기록 %d건 합침' % s['comments_added'])
     return 0
