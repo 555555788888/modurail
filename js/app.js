@@ -99,11 +99,22 @@
   function nextUpdateText() {
     var k = kstNow();
     var h = k.getUTCHours();
-    var label;
-    if (h < 8) label = '오늘 08:00';
-    else if (h < 22) label = '오늘 ' + pad(h + 1) + ':00';
-    else label = '내일 08:00';
-    var near = (h >= 8 && h < 22) ? ' · 약 ' + (60 - k.getUTCMinutes()) + '분 뒤' : '';
+    var m = k.getUTCMinutes();
+    var slots = [8, 12, 17, 18, 19, 20, 21, 22];
+    var nextH = null;
+    for (var i = 0; i < slots.length; i++) {
+      if (slots[i] > h) { nextH = slots[i]; break; }
+    }
+    var label = nextH !== null ? '오늘 ' + pad(nextH) + ':00' : '내일 08:00';
+    var minsLeft = nextH !== null ? (nextH - h - 1) * 60 + (60 - m) : (24 - h + 8 - 1) * 60 + (60 - m);
+    var near = '';
+    if (minsLeft <= 60) {
+      near = ' · 약 ' + minsLeft + '분 뒤';
+    } else if (nextH !== null) {
+      var lh = Math.floor(minsLeft / 60);
+      var lm = minsLeft % 60;
+      near = ' · 약 ' + (lm > 0 ? lh + '시간 ' + lm + '분 뒤' : lh + '시간 뒤');
+    }
     return '다음 갱신 ' + label + near;
   }
 
