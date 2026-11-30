@@ -59,7 +59,6 @@
     seatSub: $('#seatSub'),
     seatBody: $('#seatBody'),
     hallSurvivors: $('#hallSurvivors'),
-    hallEarly: $('#hallEarly'),
     modal: $('#modal'),
     ticket: $('.ticket'),
     ticketKind: $('#ticketKind'),
@@ -86,13 +85,6 @@
     if (!m) return String(iso);
     return m[1] + '.' + m[2] + '.' + m[3] + ' ' + m[4] + ':' + m[5];
   }
-  function fmtShort(iso) {
-    if (!iso) return '';
-    var m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
-    if (!m) return '';
-    return m[2] + '.' + m[3] + ' ' + m[4] + ':' + m[5];
-  }
-
   function parseSeatKey(k) {
     var m = String(k).match(/^(\d+)\s*(?:호차)?\s*-\s*(\d+)\s*([A-Da-d])$/);
     if (!m) return null;
@@ -424,20 +416,11 @@
     el.seatBody.innerHTML =
       '<div class="overview">' + cards + '</div>' +
       '<div class="ov-legend">' +
-        '<span>금색 = 배정 완료</span><span>초록 = 선택 가능</span><span>빨강 = 배정 불가</span>' +
+        '<span><i class="ovk ovk-taken"></i>배정 완료</span><span><i class="ovk ovk-open"></i>선택 가능</span><span><i class="ovk ovk-blocked"></i>배정 불가</span>' +
       '</div>';
   }
 
   /* ---------------- 명예의 전당 ---------------- */
-  function earlyRiders(limit) {
-    var list = [];
-    state.seats.forEach(function (v, k) {
-      if (v.at) list.push({ key: k, id: v.id, at: v.at });
-    });
-    list.sort(function (a, b) { return String(a.at) < String(b.at) ? -1 : 1; });
-    return list.slice(0, limit || 6);
-  }
-
   function riderCardHTML(key, id, note, cta) {
     var p = key.split('-');
     var seatNo = p[1];
@@ -465,19 +448,6 @@
           '<p class="hall-empty-title">아직 등재된 완주자가 없어요</p>' +
           '<p class="hall-empty-desc">시즌 1이 부산 종착역에 닿는 순간,<br>그때까지 자리를 지킨 탑승자가 이곳에 등재돼요.</p>' +
         '</div>';
-    }
-
-    var early = earlyRiders(6);
-    if (!early.length) {
-      el.hallEarly.innerHTML = '<div class="hall-empty"><p class="hall-empty-desc">아직 탑승자가 없어요.</p></div>';
-    } else {
-      el.hallEarly.innerHTML = early.map(function (r, i) {
-        var p = r.key.split('-');
-        var col = p[1].slice(-1);
-        var windowish = (col === 'A' || col === 'D') ? '창가석' : '복도석';
-        var note = (i === 0 ? '가장 먼저 탑승 · ' : '') + p[0] + '호차 ' + windowish + ' · ' + fmtShort(r.at);
-        return riderCardHTML(r.key, r.id, note, '탑승권');
-      }).join('');
     }
   }
 
@@ -512,6 +482,7 @@
     var seat = state.seats.get(key);
 
     if (opts.kind === 'survivor') {
+      el.ticket.classList.add('is-survivor');
       el.ticketKind.textContent = 'MODURAIL SURVIVOR TICKET';
       el.ticketSeat.textContent = seatNo;
       el.ticketId.textContent = opts.id || (seat && seat.id) || '';
@@ -523,6 +494,7 @@
       el.ticketNote.hidden = !opts.footNote;
       if (opts.footNote) el.ticketNote.textContent = opts.footNote;
     } else {
+      el.ticket.classList.remove('is-survivor');
       el.ticketKind.textContent = 'MODURAIL BOARDING TICKET';
       el.ticketSeat.textContent = seatNo;
       el.ticketId.textContent = (seat && seat.id) || opts.id || '';
@@ -713,13 +685,6 @@
       e.preventDefault();
       searchId(el.searchInput.value);
       el.searchInput.blur();
-    });
-
-    el.hallEarly.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-rider]');
-      if (!btn) return;
-      var key = btn.getAttribute('data-rider');
-      openTicket({ key: key, kind: 'boarding', note: '초기 탑승자예요. 부산 종착역까지 좌석을 지키면 명예의 전당에 등재돼요.' });
     });
 
     el.hallSurvivors.addEventListener('click', function (e) {
