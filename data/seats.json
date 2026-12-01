@@ -80,7 +80,8 @@
     "5호차-6A": "@h4xxjxn",
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
-    "5호차-8A": "@raven_seol"
+    "5호차-8A": "@raven_seol",
+    "1호차-2C": "@kimjunginfan"
   },
   "processed_comments": [
     {
@@ -1252,6 +1253,19 @@
       "replied_at": "2026-12-01T08:11+09:00",
       "post_url": "https://www.instagram.com/p/DgXTwQiuv_G/",
       "comment_time_utc": "2026-11-30T22:47:09Z"
+    },
+    {
+      "comment_id": null,
+      "author": "@kimjunginfan",
+      "text": "1호차 2C번",
+      "following": true,
+      "result": "seated",
+      "seat": "1호차-2C",
+      "reply": "1호차 2C번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-01T09:12+09:00",
+      "source": "admin_web",
+      "note": "관리자 모드에서 수동 배정"
     }
   ],
   "notes": [
@@ -1294,7 +1308,8 @@
     "2026-12-01 08:00~08:11 실행: 팔로워 80명 전체 확인(신규 81명) — 좌석 배정자 전원 유지, 언팔로우 0건. 게시물 5개(모두레일 공식 사이트 안내 신규 · 2화 저녁 좌석 현황 · 공식 탑승 안내 · MRT-1 소개 · 1화)를 프로필 그리드→모달로 확인, MRT-1 소개는 댓글 0건. 미처리 댓글 17건 전부 처리(댓글 입력 시간순 배정). 신규 배정 15석 — @ssinyunho973 1호차-2D, @jun.wzsu 1호차-8A, @j.s_prk 1호차-8B, @2ncx_ser 1호차-7D, @tjy_fg 1호차-7C(7D 선점), @jx._a0n 2호차-8A, @h3e.won 3호차-3D, @hamxm1n 3호차-5A, @gyeom_s.21 3호차-14B(14D 선점), @ibrstudio_ 4호차-4C, @kor._.minlife 4호차-3D, @ghkdlxld__00 4호차-7B(7D 선점), @lukjun0819 5호차-1C(1A 선점), @teaxo2 1호차-15B, @tndkdmlrmrrnrqlrpdlqslek 5호차-12A(5호차 30A 없는 좌석). 팔로우 미확인 2건(@kimjunginfan·@jeon.uch)은 좌석 없이 안내 답글. 총 배정 71석.",
     "2026-12-01 08:00 실행 시점 팔로워 80명(실행 중 81명). @kim_jin_young_10은 관리자 웹에서 2호차 4A 수동 배정된 상태라 1화·탑승 안내의 '2호차 3A'(기존 안내 완료분)와 2화의 '2호차 4A'(관리자 처리분) 모두 중복 답글 없이 건너뜀. @ssinyunho973·@hamxm1n은 같은 신청을 두 게시물에 남겨 답글은 먼저 남긴 게시물(공식 사이트 안내 / 공식 사이트 안내)에만 달았음.",
     "참고: 인스타 댓글 DOM 순서가 작성시각 순과 다르게 섞여 나오는 경우가 있어(예: 15:41 → 14:17 → 14:09 …), <time datetime> 원본 UTC 시각을 읽어 선착순을 판정했다.",
-    "2026-12-01 08:32 사용자 지시: @gy.31_eom 언팔로우 확인으로 3호차-14D 배정 취소 (총 70석)"
+    "2026-12-01 08:32 사용자 지시: @gy.31_eom 언팔로우 확인으로 3호차-14D 배정 취소 (총 70석)",
+    "2026-12-01 09:12 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번"
   ],
   "pending_comments": [],
   "reserved_seats": {
