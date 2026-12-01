@@ -1,6 +1,6 @@
 /* =========================================================
    모두레일 MRT-1 · app.js
-   데이터: ./data/seats.json (매시 정각 좌석 자동 배정이 갱신)
+   데이터: ./data/seats.json (정기 배정 07:30 · 17:00 · 20:00 · 22:00, 그 사이에도 수시 반영)
    ========================================================= */
 (function () {
   'use strict';
@@ -95,17 +95,19 @@
   function kstNow() {
     return new Date(Date.now() + 9 * 3600 * 1000); // getUTC* 로 KST 벽시계를 읽는다
   }
+  var UPDATE_SLOTS = [[7, 30], [17, 0], [20, 0], [22, 0]]; // 정기 배정: 오전 7시 30분 · 오후 5시 · 저녁 8시 · 밤 10시 (그 사이 수시 반영)
   function nextUpdateText() {
     var k = kstNow();
-    var h = k.getUTCHours();
-    var m = k.getUTCMinutes();
-    var slots = [8, 12, 17, 22]; // 매일 오전 8시 · 낮 12시 · 오후 5시 · 밤 10시
-    var nextH = null;
-    for (var i = 0; i < slots.length; i++) {
-      if (slots[i] > h) { nextH = slots[i]; break; }
+    var nowMin = k.getUTCHours() * 60 + k.getUTCMinutes();
+    var slot = null;
+    for (var i = 0; i < UPDATE_SLOTS.length; i++) {
+      if (UPDATE_SLOTS[i][0] * 60 + UPDATE_SLOTS[i][1] > nowMin) { slot = UPDATE_SLOTS[i]; break; }
     }
-    var label = nextH !== null ? '오늘 ' + pad(nextH) + ':00' : '내일 08:00';
-    var minsLeft = nextH !== null ? (nextH - h - 1) * 60 + (60 - m) : (24 - h + 8 - 1) * 60 + (60 - m);
+    var day = '오늘';
+    if (slot === null) { slot = UPDATE_SLOTS[0]; day = '내일'; }
+    var slotMin = slot[0] * 60 + slot[1];
+    var label = day + ' ' + pad(slot[0]) + ':' + pad(slot[1]);
+    var minsLeft = (slotMin - nowMin + 1440) % 1440;
     var near = '';
     if (minsLeft <= 60) {
       near = ' · 약 ' + minsLeft + '분 뒤';
