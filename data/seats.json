@@ -82,7 +82,9 @@
     "5호차-6A": "@h4xxjxn",
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
-    "5호차-8A": "@raven_seol"
+    "5호차-8A": "@raven_seol",
+    "5호차-6B": "@_urjspo11",
+    "2호차-4C": "@jeon.uch"
   },
   "processed_comments": [
     {
@@ -1323,6 +1325,35 @@
       "replied_at": "2026-12-01T09:12+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": null,
+      "author": "@_urjspo11",
+      "text": "@h4xxjxn 이친구 옆자리 5호차 6B할게용",
+      "following": true,
+      "result": "seated",
+      "requested": "5호차 6B",
+      "seat": "5호차-6B",
+      "reply": "@_urjspo11 5호차 6B번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-01T17:26+09:00",
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "note": "@h4xxjxn 댓글 스레드에 남긴 답글(17시간 전). 팔로워 84명 목록에 포함(팔로우 확인). 희망 좌석 5호차-6B가 빈자리여서 그대로 배정(6A @h4xxjxn 옆자리)."
+    },
+    {
+      "comment_id": null,
+      "author": "@jeon.uch",
+      "text": "@modurail_official 10호차 c",
+      "following": true,
+      "result": "reassigned_unopened_car",
+      "requested": "10호차 C",
+      "seat": "2호차-4C",
+      "reply": "@jeon.uch 신청하신 10호차는 아직 오픈되지 않아서, 빈자리인 2호차 4C번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-01T17:28+09:00",
+      "post_url": "https://www.instagram.com/p/DgXTwQiuv_G/",
+      "comment_time_utc": "2026-11-30T23:08:21Z",
+      "note": "08:07 팔로우 안내 뒤 08:08에 남긴 재신청(10호차 미오픈 호차). 팔로워 84명 목록에 포함 확인. C열 희망 반영해 빈 C석(64석) 중 무작위 2호차-4C 배정."
     }
   ],
   "notes": [
@@ -1369,7 +1400,8 @@
     "2026-12-01 09:11 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번",
     "2026-12-01 09:13 관리자 모드: @suy.n9819 좌석 신청 완료 → 1호차 6A번",
     "2026-12-01 09:12 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번",
-    "2026-12-01 12:11 사용자 지시: 팔로우 미확인 보류 4석(3호차-5C, 4호차-3A, 4호차-14A, 5호차-4A) 빈자리 해제"
+    "2026-12-01 12:11 사용자 지시: 팔로우 미확인 보류 4석(3호차-5C, 4호차-3A, 4호차-14A, 5호차-4A) 빈자리 해제",
+    "2026-12-01 17:00~17:30 실행: 팔로워 84명 전체 대조 — 좌석 배정자 72명 전원 팔로우 유지(언팔로우 취소 0건). 게시물 5개(모두레일 공식 사이트 · 2화 저녁 좌석 현황 · 공식 탑승 안내 · MRT-1 소개 · 1화)를 프로필 그리드→모달로 열어 '댓글 더 읽어들이기'·'숨겨진 댓글 보기'까지 끝까지 펼쳐 확인. 최상위 댓글은 전부 처리 완료 상태였고, 스레드 답글에서 미처리 2건 발견 — @_urjspo11 5호차-6B 배정(h4xxjxn 스레드), @jeon.uch 10호차 c → 2호차-4C 임의 배정. 총 배정 74석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
