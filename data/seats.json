@@ -23,12 +23,14 @@
     "1호차-1D": "@pico_bella98",
     "1호차-2A": "@sy16_0923",
     "1호차-2B": "@lilso1ls",
+    "1호차-2C": "@kimjunginfan",
     "1호차-2D": "@ssinyunho973",
     "1호차-3A": "@melodylis__",
     "1호차-3B": "@lt._.hong2",
     "1호차-4D": "@_x.jwo14",
     "1호차-5A": "@do.ye0._.13",
     "1호차-5B": "@secret._.hx2zn",
+    "1호차-6A": "@suy.n9819",
     "1호차-6B": "@se.4oa20",
     "1호차-6D": "@jxe.zh",
     "1호차-7C": "@tjy_fg",
@@ -80,9 +82,7 @@
     "5호차-6A": "@h4xxjxn",
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
-    "5호차-8A": "@raven_seol",
-    "1호차-2C": "@kimjunginfan",
-    "1호차-6A": "@suy.n9819"
+    "5호차-8A": "@raven_seol"
   },
   "processed_comments": [
     {
@@ -1264,7 +1264,7 @@
       "seat": "1호차-2C",
       "reply": "1호차 2C번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
       "reply_type": "thread",
-      "replied_at": "2026-12-01T09:12+09:00",
+      "replied_at": "2026-12-01T09:11+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
     },
@@ -1278,6 +1278,49 @@
       "reply": "1호차 6A번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
       "reply_type": "thread",
       "replied_at": "2026-12-01T09:13+09:00",
+      "source": "admin_web",
+      "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": null,
+      "author": "@kim_jin_young_10",
+      "text": "2호차 3A",
+      "following": true,
+      "result": "kept_current_seat",
+      "requested": "2호차 3A",
+      "seat": "2호차-4A",
+      "reply": "@kim_jin_young_10 지금 2호차 4A번 좌석으로 배정돼 있어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-01T12:20+09:00",
+      "post_url": "https://www.instagram.com/p/DgV4oWuOd5t/",
+      "comment_time_utc": "2026-11-30T07:04:01Z",
+      "note": "2호차 3A 중복 신청(11-30 07:02 ep01 / 07:04 안내 영상). 이후 11-30 11:41 저녁 현황 릴스에서 2호차 4A를 신청해 이미 2호차-4A로 배정된 상태라 좌석은 옮기지 않고 현재 좌석만 안내."
+    },
+    {
+      "comment_id": null,
+      "author": "@kim_jin_young_10",
+      "text": "2호차 3A",
+      "following": true,
+      "result": "duplicate_request_no_change",
+      "requested": "2호차 3A",
+      "seat": "2호차-4A",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgUVRyqORt-/",
+      "comment_time_utc": "2026-11-30T07:02:57Z",
+      "note": "같은 신청이 안내 영상 댓글에도 있어 그쪽에만 답글. 좌석 변경 없음."
+    },
+    {
+      "comment_id": null,
+      "author": "@kimjunginfan",
+      "text": "1호차 2C번",
+      "following": true,
+      "result": "seated",
+      "seat": "1호차-2C",
+      "reply": "1호차 2C번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-01T09:12+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
     }
@@ -1323,8 +1366,9 @@
     "2026-12-01 08:00 실행 시점 팔로워 80명(실행 중 81명). @kim_jin_young_10은 관리자 웹에서 2호차 4A 수동 배정된 상태라 1화·탑승 안내의 '2호차 3A'(기존 안내 완료분)와 2화의 '2호차 4A'(관리자 처리분) 모두 중복 답글 없이 건너뜀. @ssinyunho973·@hamxm1n은 같은 신청을 두 게시물에 남겨 답글은 먼저 남긴 게시물(공식 사이트 안내 / 공식 사이트 안내)에만 달았음.",
     "참고: 인스타 댓글 DOM 순서가 작성시각 순과 다르게 섞여 나오는 경우가 있어(예: 15:41 → 14:17 → 14:09 …), <time datetime> 원본 UTC 시각을 읽어 선착순을 판정했다.",
     "2026-12-01 08:32 사용자 지시: @gy.31_eom 언팔로우 확인으로 3호차-14D 배정 취소 (총 70석)",
-    "2026-12-01 09:12 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번",
-    "2026-12-01 09:13 관리자 모드: @suy.n9819 좌석 신청 완료 → 1호차 6A번"
+    "2026-12-01 09:11 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번",
+    "2026-12-01 09:13 관리자 모드: @suy.n9819 좌석 신청 완료 → 1호차 6A번",
+    "2026-12-01 09:12 관리자 모드: @kimjunginfan 좌석 신청 완료 → 1호차 2C번"
   ],
   "pending_comments": [],
   "reserved_seats": {
