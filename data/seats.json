@@ -85,7 +85,8 @@
     "5호차-6B": "@_urjspo11",
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
-    "5호차-8A": "@raven_seol"
+    "5호차-8A": "@raven_seol",
+    "4호차-5D": "@boukeda"
   },
   "processed_comments": [
     {
@@ -1486,6 +1487,36 @@
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정",
       "previous_seat": "1호차-2B"
+    },
+    {
+      "comment_id": null,
+      "author": "@boukeda",
+      "text": "4호차 5D요",
+      "following": true,
+      "result": "seated",
+      "requested": "4호차 5D",
+      "seat": "4호차-5D",
+      "reply": "@boukeda 4호차 5D번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-03T20:05+09:00",
+      "post_url": "https://www.instagram.com/p/Dgew9QDON6n/",
+      "comment_time_utc": "2026-12-03T10:05:00Z",
+      "note": "5화 릴스(18:04 게시) 댓글. 팔로워 86명 목록에 포함(팔로우 확인). 희망 좌석 4호차 5D가 빈자리여서 그대로 배정. 댓글 작성 1시간 전(19시경)."
+    },
+    {
+      "comment_id": null,
+      "author": "@dobinworld",
+      "text": "출발좀합시다제발",
+      "following": true,
+      "follow_checked_at": "2026-12-03T20:05+09:00",
+      "result": "no_action",
+      "seat": "5호차-5A",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/Dgew9QDON6n/",
+      "comment_time_utc": "2026-12-03T10:05:00Z",
+      "note": "5화 릴스에 남긴 응원 댓글(좌석 신청 아님)이라 답글 없이 기록만 남김. 기존 좌석 5호차-5A 유지."
     }
   ],
   "notes": [
