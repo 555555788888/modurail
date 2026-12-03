@@ -23,6 +23,7 @@
     "1호차-1C": "@s.taeyang._.040106",
     "1호차-1D": "@pico_bella98",
     "1호차-2A": "@sy16_0923",
+    "1호차-2B": "@m1.xn9_",
     "1호차-2C": "@kimjunginfan",
     "1호차-2D": "@ssinyunho973",
     "1호차-3A": "@melodylis__",
@@ -60,6 +61,7 @@
     "3호차-9A": "@chaeriend12",
     "3호차-9D": "@423__locked",
     "4호차-13A": "@ooovjehehz",
+    "4호차-15A": "@j_h1301",
     "4호차-15D": "@tnrud_07",
     "4호차-1A": "@unsnsz",
     "4호차-3D": "@kor._.minlife",
@@ -87,8 +89,7 @@
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
     "5호차-8A": "@raven_seol",
-    "1호차-2B": "@m1.xn9_",
-    "4호차-15A": "@j_h1301"
+    "2호차-13C": "@kimjunyoung08"
   },
   "processed_comments": [
     {
@@ -1580,6 +1581,56 @@
       "replied_at": "2026-12-03T23:17+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": null,
+      "author": "@kimjunyoung08",
+      "text": "2호차 13c",
+      "following": true,
+      "follow_checked_at": "2026-12-04T07:40+09:00",
+      "result": "seated",
+      "requested": "2호차 13C",
+      "seat": "2호차-13C",
+      "reply": "@kimjunyoung08 2호차 13C번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-04T07:41+09:00",
+      "post_url": "https://www.instagram.com/p/Dgew9QDON6n/",
+      "comment_time_utc": "2026-12-03T15:57:14Z",
+      "note": "5화 릴스 댓글(12-04 00:57 KST 작성). 07:38 팔로워 89명 목록에 kimjunyoung08 확인 → 희망 좌석 2호차 13C가 빈자리여서 그대로 배정."
+    },
+    {
+      "comment_id": null,
+      "author": "@lilso1ls",
+      "text": "1호차 1B 저주세욤",
+      "following": true,
+      "result": "already_replied_admin",
+      "seat": "1호차-1B",
+      "replied_at": "2026-12-03T11:00+09:00",
+      "post_url": "https://www.instagram.com/p/DgcMad4Owc7/",
+      "comment_time_utc": "2026-12-02T23:14:00Z",
+      "note": "4화 릴스 숨겨진 댓글. 계정에 이미 '좌석 변경 반영되어 1호차 1B번으로 이동되었어요!' 답글이 달려 있어 중복 답글 없이 기록만(2026-12-04 07:44 확인)."
+    },
+    {
+      "comment_id": null,
+      "author": "@suy.n9819",
+      "text": "1호차 6A",
+      "following": true,
+      "result": "already_seated_admin",
+      "seat": "1호차-6A",
+      "post_url": "https://www.instagram.com/p/DgXILZtuhUW/",
+      "comment_time_utc": "2026-11-30T23:06:38Z",
+      "note": "관리자 모드로 1호차 6A번 배정 완료된 신청(별칭 기록)."
+    },
+    {
+      "comment_id": null,
+      "author": "@kim_jin_young_10",
+      "text": "2호차 4A",
+      "following": true,
+      "result": "already_seated_admin",
+      "seat": "2호차-4A",
+      "post_url": "https://www.instagram.com/p/DgXILZtuhUW/",
+      "comment_time_utc": "2026-11-30T11:41:06Z",
+      "note": "관리자 모드로 2호차 4A번 배정된 신청(별칭 기록)."
     }
   ],
   "notes": [
@@ -1636,7 +1687,8 @@
     "2026-12-03 07:30 실행: 팔로워 85명 전체 대조 결과 언팔로우 0명. 프로필 게시물 7개 전수 모달 확인(4화 DgcMad4Owc7·3화 DgZnv93uDLx·공식사이트 안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승 안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) + 댓글 더 읽어들이기·숨겨진 댓글 보기까지 펼침 → 미처리 좌석 신청 댓글 0건(신규·변경·언팔 취소 0건, 총 75/299석 유지). 참고: 이 회차는 git fetch/push가 502로 실패해 원격은 GitHub API(gh-pages data/seats.json, 75석)로 확인했고 로컬과 좌석이 완전히 일치했다.",
     "2026-12-03 11:00 관리자 모드: @lilso1ls 좌석변경 → 1호차 1B번 · 이전 1호차-2B",
     "2026-12-03 22:00 실행: 팔로워 87명(실행 중 86→87) 전체 대조 — 기존 배정자 76명 중 언팔로우 0명. 8개 게시물 모달 전수 확인, 미처리 댓글은 5화 2건(@m1.xn9_, @j_h1301)이었고 이 2건에는 22:07경 계정에서 팔로우 안내 답글이 이미 달려 있어 중복 없이 기록. 이후 @m1.xn9_ 팔로우 확인 → 1호차 2B 신규 배정(22:18 답글). 총 77석.",
-    "2026-12-03 23:17 관리자 모드: @j_h1301 좌석 신청 완료 → 4호차 15A번"
+    "2026-12-03 23:17 관리자 모드: @j_h1301 좌석 신청 완료 → 4호차 15A번",
+    "2026-12-04 07:30 실행: 관리자 병합으로 @j_h1301 4호차 15A 유지(77→78석). 팔로워 89명 전체 대조 결과 좌석 배정자 중 언팔 0명. 8개 게시물 모달 전체 댓글(1화 56·2화 12·3화 5·사이트안내 10·탑승안내 11·4화 3·5화 6) 확인, 미처리 신규 1건 @kimjunyoung08(2호차 13C) 배정·스레드 답글 완료."
   ],
   "pending_comments": [],
   "reserved_seats": {},
