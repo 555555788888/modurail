@@ -97,7 +97,8 @@
     "5호차-8A": "@raven_seol",
     "5호차-8C": "@mataepung8",
     "5호차-8D": "@junu_lifestyle",
-    "1호차-11D": "@sunday_seoul_blues"
+    "1호차-11D": "@sunday_seoul_blues",
+    "4호차-1D": "@wwwitsmylifecokr_"
   },
   "processed_comments": [
     {
@@ -1822,6 +1823,19 @@
       "reply_type": "thread",
       "replied_at": "2026-12-05T22:15+09:00",
       "post_url": "https://www.instagram.com/p/Dgj6Ehbu9lh/"
+    },
+    {
+      "comment_id": null,
+      "author": "@wwwitsmylifecokr_",
+      "text": "4호차 1D번",
+      "following": true,
+      "result": "seated",
+      "seat": "4호차-1D",
+      "reply": "4호차 1D번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-05T23:18+09:00",
+      "source": "admin_web",
+      "note": "관리자 모드에서 수동 배정"
     }
   ],
   "notes": [
@@ -1888,7 +1902,8 @@
     "2026-12-05 14:33 관리자 모드: @bat.78546591 좌석변경 → 1호차 13B번 · 이전 1호차-13D",
     "2026-12-05 17:00 실행: 관리자 병합으로 @bat.78546591 1호차 13B 유지(82석). 팔로워 92명 전체 대조 결과 배정자 82명 중 @bat.78546591만 팔로워 목록에 없음(검색 결과 없음). 다만 이 좌석은 당일 14:33~14:34 관리자 모드에서 사용자가 직접 넣은 배정이고 6화 댓글 @chocobi.love_9('1호차 13b', 13:03)에 '@bat.78546591 1호차 13B번 좌석 신청 완료' 답글이 달려 있어, 규칙(언팔 즉시 취소) 적용 여부를 메인에 확인 요청하고 이번 회차에는 취소하지 않고 유지. 게시물 9개(6화 DghUpuwuaru·4화 Dgew9QDON6n·5화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인(댓글 56·8·3·5·10·12·11·0·56=106건) + '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 펼침. 미처리 신규 좌석 신청 0건 — 새로 확인된 것은 6화 @chocobi.love_9 1건(이미 관리자 답글 있음)과 4화 @wonx.ea1 '2호차 1C'(관리자 배정분과 동일 요청)뿐. 스레드 답글도 4화 @j_h1301(3개)·6화 @chocobi.love_9(1개) 등 펼쳐 확인, 새 요청 없음. 좌석 변동 0건, 총 82/299석.",
     "2026-12-05 20:00 실행: 관리자 병합(원격 4191fa7, 82석) → 팔로워 95명 전체 로드 대조, 배정자 82명 중 목록에 없는 사람 @bat.78546591(1호차 13B) 1명뿐이며 브리프 예외대로 유지. 게시물 10개(7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 댓글은 7화의 3건뿐 → 신규 배정 2건(@sunday_seoul_blues 1호차 13A, @m.j.3__ 3호차 12A), 팔로우 미확인 안내 1건(@mataepung8, 좌석 미배정). 총 84/299석.",
-    "2026-12-05 22:00 실행: 관리자 병합(원격 84석) 후 팔로워 98명 전체 로드·대조 → 배정자 중 목록에 없는 사람 @bat.78546591(1호차 13B) 1명뿐이며 브리프 예외대로 유지(취소 0건). 게시물 10개(7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 4건 처리: @sunday_seoul_blues 좌석변경(13A→11D), @mataepung8(팔로우 완료 확인 후 5호차 8C 랜덤), @_sseung_i3(3호차 3A), @junu_lifestyle(5호차 8D). 총 87/299석."
+    "2026-12-05 22:00 실행: 관리자 병합(원격 84석) 후 팔로워 98명 전체 로드·대조 → 배정자 중 목록에 없는 사람 @bat.78546591(1호차 13B) 1명뿐이며 브리프 예외대로 유지(취소 0건). 게시물 10개(7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 4건 처리: @sunday_seoul_blues 좌석변경(13A→11D), @mataepung8(팔로우 완료 확인 후 5호차 8C 랜덤), @_sseung_i3(3호차 3A), @junu_lifestyle(5호차 8D). 총 87/299석.",
+    "2026-12-05 23:18 관리자 모드: @wwwitsmylifecokr_ 좌석 신청 완료 → 4호차 1D번"
   ],
   "pending_comments": [],
   "reserved_seats": {},
