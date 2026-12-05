@@ -14,6 +14,7 @@
     "1호차-10C": "@jeon.uch",
     "1호차-11A": "@j_uan0822",
     "1호차-12D": "@dkauan2137",
+    "1호차-13B": "@bat.78546591",
     "1호차-15A": "@s.9uex",
     "1호차-15B": "@teaxo2",
     "1호차-15C": "@ekzhsq",
@@ -40,6 +41,7 @@
     "1호차-8B": "@j.s_prk",
     "2호차-13C": "@kimjunyoung08",
     "2호차-15A": "@rofbsl",
+    "2호차-15D": "@master_diro",
     "2호차-1A": "@h.nx_o15",
     "2호차-1B": "@i.yapp_p",
     "2호차-1C": "@wonx.ea1",
@@ -91,8 +93,8 @@
     "5호차-6C": "@sxv0m_n",
     "5호차-7A": "@_17jeungbin",
     "5호차-8A": "@raven_seol",
-    "2호차-15D": "@master_diro",
-    "1호차-13B": "@bat.78546591"
+    "1호차-13A": "@sunday_seoul_blues",
+    "3호차-12A": "@m.j.3__"
   },
   "processed_comments": [
     {
@@ -1689,6 +1691,75 @@
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정",
       "previous_seat": "1호차-13D"
+    },
+    {
+      "comment_id": null,
+      "author": "@chocobi.love_9",
+      "text": "1호차 13b",
+      "following": true,
+      "result": "already_replied",
+      "seat": "1호차-13B",
+      "post_url": "https://www.instagram.com/p/DghUpuwuaru/",
+      "comment_time_utc": "2026-12-05T04:03:04Z",
+      "replied_at": "2026-12-05T14:34+09:00",
+      "reply_type": "thread",
+      "reply": "@bat.78546591 1호차 13B번 좌석 신청 완료!🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "source": "admin_web",
+      "note": "관리자 모드(14:34)에서 이미 스레드 답글이 달려 있어 중복 답글 없이 기록만 함. 답글·배정 대상 계정은 @bat.78546591이며, 이 계정은 17:00 팔로워 92명 대조에서 목록에 없음. 2시간 전 사용자가 직접 넣은 배정이라 취소 여부를 메인에 확인 요청(대기)."
+    },
+    {
+      "comment_id": null,
+      "author": "@wonx.ea1",
+      "text": "2호차 1C",
+      "following": true,
+      "result": "already_seated_admin",
+      "seat": "2호차-1C",
+      "post_url": "https://www.instagram.com/p/Dgew9QDON6n/",
+      "comment_time_utc": "2026-12-03T23:05:21Z",
+      "source": "admin_web",
+      "note": "2026-12-04 10:37 관리자 모드로 2호차 1C 배정된 신청(같은 요청의 4화 댓글). 2026-12-05 17:00 회차에서 중복 처리 방지를 위해 기록."
+    },
+    {
+      "comment_id": null,
+      "author": "@sunday_seoul_blues",
+      "text": "1호차 13a",
+      "following": true,
+      "result": "assigned",
+      "seat": "1호차-13A",
+      "post_url": "https://www.instagram.com/p/Dgj6Ehbu9lh/",
+      "comment_time_utc": "2026-12-05T10:13:00Z",
+      "replied_at": "2026-12-05T20:06:13+09:00",
+      "reply_type": "thread",
+      "reply": "1호차 13A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "note": "7화 릴스 댓글(모달 스레드 답글). 상대 시각 '54분' 기준 추정 시각."
+    },
+    {
+      "comment_id": null,
+      "author": "@mataepung8",
+      "text": "5호차 23a",
+      "following": false,
+      "result": "not_following",
+      "seat": null,
+      "post_url": "https://www.instagram.com/p/Dgj6Ehbu9lh/",
+      "comment_time_utc": "2026-12-05T10:44:00Z",
+      "replied_at": "2026-12-05T20:06:13+09:00",
+      "reply_type": "thread",
+      "reply": "팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+      "note": "팔로워 95명 전체 대조 결과 목록에 없음 → 좌석 미배정. 요청 좌석(5호차 23a)은 없는 번호이기도 함."
+    },
+    {
+      "comment_id": null,
+      "author": "@m.j.3__",
+      "text": "3호차 12a",
+      "following": true,
+      "result": "assigned",
+      "seat": "3호차-12A",
+      "post_url": "https://www.instagram.com/p/Dgj6Ehbu9lh/",
+      "comment_time_utc": "2026-12-05T10:45:00Z",
+      "replied_at": "2026-12-05T20:06:13+09:00",
+      "reply_type": "thread",
+      "reply": "3호차 12A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "note": "7화 릴스 댓글(모달 스레드 답글)."
     }
   ],
   "notes": [
@@ -1750,8 +1821,11 @@
     "2026-12-04 10:37 관리자 모드: @wonx.ea1 좌석 신청 완료 → 2호차 1C번",
     "2026-12-04 17:00 실행: 관리자 병합으로 @wonx.ea1 2호차 1C 반영(80석 유지). 팔로워 91명 전체 대조 결과 좌석 배정자 80명 전원 팔로우 유지(언팔로우 취소 0건). 게시물 8개 프로필 그리드→모달 전수 확인(1화 56·2화 12·3화 5·사이트안내 10·탑승안내 11·4화 3·MRT-1 소개 0·5화 7) + '댓글 더 읽어들이기'·'숨겨진 댓글 보기'까지 펼침 → 미처리 신규 댓글 0건. 5화 스레드 6개 전부 펼쳐 확인, 새 좌석 요청·변경 없음. 신규·변경·언팔 취소 0건.",
     "2026-12-04 20:00 실행: 팔로워 92명 전수 대조 → 언팔 취소 0건. 9개 게시물 모달 전수 확인(6화는 20:20 기준 댓글 0건), 신규 1건 @master_diro(\"2호차 15D\", 17:43) → 2호차 15D 배정 + 스레드 답글 완료. 총 81/299석.",
+    "2026-12-04 22:00 실행: 팔로워 92명 전체 대조 → 언팔 0건(81석 유지). 게시물 9개 전수 확인(댓글 105건) → 미처리 신규 댓글 0건, 팔로우 미확인 안내 0건. 변동 없음(총 81석).",
     "2026-12-05 14:33 관리자 모드: @bat.78546591 좌석 신청 완료 → 1호차 13D번",
-    "2026-12-05 14:33 관리자 모드: @bat.78546591 좌석변경 → 1호차 13B번 · 이전 1호차-13D"
+    "2026-12-05 14:33 관리자 모드: @bat.78546591 좌석변경 → 1호차 13B번 · 이전 1호차-13D",
+    "2026-12-05 17:00 실행: 관리자 병합으로 @bat.78546591 1호차 13B 유지(82석). 팔로워 92명 전체 대조 결과 배정자 82명 중 @bat.78546591만 팔로워 목록에 없음(검색 결과 없음). 다만 이 좌석은 당일 14:33~14:34 관리자 모드에서 사용자가 직접 넣은 배정이고 6화 댓글 @chocobi.love_9('1호차 13b', 13:03)에 '@bat.78546591 1호차 13B번 좌석 신청 완료' 답글이 달려 있어, 규칙(언팔 즉시 취소) 적용 여부를 메인에 확인 요청하고 이번 회차에는 취소하지 않고 유지. 게시물 9개(6화 DghUpuwuaru·4화 Dgew9QDON6n·5화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인(댓글 56·8·3·5·10·12·11·0·56=106건) + '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 펼침. 미처리 신규 좌석 신청 0건 — 새로 확인된 것은 6화 @chocobi.love_9 1건(이미 관리자 답글 있음)과 4화 @wonx.ea1 '2호차 1C'(관리자 배정분과 동일 요청)뿐. 스레드 답글도 4화 @j_h1301(3개)·6화 @chocobi.love_9(1개) 등 펼쳐 확인, 새 요청 없음. 좌석 변동 0건, 총 82/299석.",
+    "2026-12-05 20:00 실행: 관리자 병합(원격 4191fa7, 82석) → 팔로워 95명 전체 로드 대조, 배정자 82명 중 목록에 없는 사람 @bat.78546591(1호차 13B) 1명뿐이며 브리프 예외대로 유지. 게시물 10개(7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 댓글은 7화의 3건뿐 → 신규 배정 2건(@sunday_seoul_blues 1호차 13A, @m.j.3__ 3호차 12A), 팔로우 미확인 안내 1건(@mataepung8, 좌석 미배정). 총 84/299석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
