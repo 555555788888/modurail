@@ -14,7 +14,6 @@
     "1호차-10C": "@jeon.uch",
     "1호차-11A": "@j_uan0822",
     "1호차-12D": "@dkauan2137",
-    "1호차-13A": "@sunday_seoul_blues",
     "1호차-13B": "@bat.78546591",
     "1호차-15A": "@s.9uex",
     "1호차-15B": "@teaxo2",
@@ -97,7 +96,8 @@
     "5호차-7A": "@_17jeungbin",
     "5호차-8A": "@raven_seol",
     "5호차-8C": "@mataepung8",
-    "5호차-8D": "@junu_lifestyle"
+    "5호차-8D": "@junu_lifestyle",
+    "1호차-11D": "@sunday_seoul_blues"
   },
   "processed_comments": [
     {
@@ -1927,6 +1927,12 @@
       "reason": "seat_change_admin",
       "checked_at": "2026-12-05T14:33+09:00",
       "note": "관리자 모드에서 1호차 13B번(으)로 좌석 변경"
+    },
+    {
+      "seat": "1호차-13A",
+      "passenger": "@sunday_seoul_blues",
+      "checked_at": "2026-12-05T22:15+09:00",
+      "reason": "좌석 변경 요청(1호차 아무 창가자리) → 1호차 11D로 이동, 13A 빈자리 전환"
     }
   ],
   "unfollow_cancelled": [
