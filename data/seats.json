@@ -16,10 +16,10 @@
     "1호차-11D": "@sunday_seoul_blues",
     "1호차-12D": "@dkauan2137",
     "1호차-13B": "@bat.78546591",
+    "1호차-15A": "@cw_90m",
     "1호차-15B": "@teaxo2",
     "1호차-15C": "@ekzhsq",
     "1호차-15D": "@yurricaw10",
-    "1호차-1A": "@_w.sek13",
     "1호차-1B": "@lilso1ls",
     "1호차-1C": "@s.taeyang._.040106",
     "1호차-1D": "@pico_bella98",
@@ -29,6 +29,8 @@
     "1호차-2D": "@ssinyunho973",
     "1호차-3A": "@melodylis__",
     "1호차-3B": "@lt._.hong2",
+    "1호차-3C": "@lilywhites18820905",
+    "1호차-4A": "@d3adstock_3",
     "1호차-4D": "@_x.jwo14",
     "1호차-5A": "@do.ye0._.13",
     "1호차-5B": "@secret._.hx2zn",
@@ -53,7 +55,7 @@
     "3호차-12A": "@m.j.3__",
     "3호차-12C": "@yeojunsu_",
     "3호차-14B": "@gyeom_s.21",
-    "3호차-14C": "@meow__dhe",
+    "3호차-15A": "@imgmltj_",
     "3호차-15D": "@y._.7129",
     "3호차-1A": "@dkssudskshstndkdi",
     "3호차-1D": "@you974_",
@@ -77,6 +79,7 @@
     "4호차-7A": "@seyooniee_z",
     "4호차-7B": "@ghkdlxld__00",
     "4호차-7D": "@mm0362026",
+    "4호차-9A": "@kxlyeon",
     "5호차-10C": "@shirayuki_sestuna",
     "5호차-11D": "@i63ty4",
     "5호차-12A": "@tndkdmlrmrrnrqlrpdlqslek",
@@ -97,9 +100,7 @@
     "5호차-7A": "@_17jeungbin",
     "5호차-8A": "@raven_seol",
     "5호차-8C": "@mataepung8",
-    "5호차-8D": "@junu_lifestyle",
-    "1호차-15A": "@cw_90m",
-    "3호차-15A": "@imgmltj_"
+    "5호차-8D": "@junu_lifestyle"
   },
   "processed_comments": [
     {
@@ -1863,6 +1864,66 @@
       "replied_at": "2026-12-07T00:43+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": null,
+      "author": "@d3adstock_3",
+      "text": "1호차 4A",
+      "following": true,
+      "follow_checked_at": "2026-12-07T07:38+09:00",
+      "result": "assigned",
+      "requested": "1호차 4A",
+      "seat": "1호차-4A",
+      "reply": "@d3adstock_3 1호차 4A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-07T07:43+09:00",
+      "post_url": "https://www.instagram.com/p/Dgme3Jyu2Bb/",
+      "comment_time": "2026-12-06T18:07:39.000Z"
+    },
+    {
+      "comment_id": null,
+      "author": "@kxlyeon",
+      "text": "4호차 9A",
+      "following": true,
+      "follow_checked_at": "2026-12-07T07:38+09:00",
+      "result": "assigned",
+      "requested": "4호차 9A",
+      "seat": "4호차-9A",
+      "reply": "@kxlyeon 4호차 9A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-07T07:43+09:00",
+      "post_url": "https://www.instagram.com/p/Dgme3Jyu2Bb/",
+      "comment_time": "2026-12-06T18:09:55.000Z"
+    },
+    {
+      "comment_id": null,
+      "author": "@lilywhites18820905",
+      "text": "1호차 3C",
+      "following": true,
+      "follow_checked_at": "2026-12-07T07:38+09:00",
+      "result": "assigned",
+      "requested": "1호차 3C",
+      "seat": "1호차-3C",
+      "reply": "@lilywhites18820905 1호차 3C번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-07T07:43+09:00",
+      "post_url": "https://www.instagram.com/p/Dgme3Jyu2Bb/",
+      "comment_time": "2026-12-06T18:26:28.000Z"
+    },
+    {
+      "comment_id": null,
+      "author": "@choijoowon5",
+      "text": "3호차 2D요",
+      "following": false,
+      "follow_checked_at": "2026-12-07T07:38+09:00",
+      "result": "follow_not_confirmed",
+      "requested": "3호차 2D",
+      "reply": "@choijoowon5 팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-07T07:41+09:00",
+      "post_url": "https://www.instagram.com/p/Dgme3Jyu2Bb/",
+      "comment_time": "2026-12-06T17:27:44.000Z",
+      "note": "팔로워 103명 명단에 없음(팔로우 미확인) — 좌석 배정 없이 안내 답글만. 희망 3호차 2D는 비워 둠."
     }
   ],
   "notes": [
@@ -1933,8 +1994,10 @@
     "2026-12-05 23:18 관리자 모드: @wwwitsmylifecokr_ 좌석 신청 완료 → 4호차 1D번",
     "2026-12-06 07:30 회차: 관리자 병합으로 원격의 4호차 1D @wwwitsmylifecokr_(12-05 23:18 관리자 배정) 살림. 팔로워 99명 전체 대조 결과 배정자 중 미팔로우는 1호차 13B @bat.78546591 1건뿐이며 사용자 판단 대기 건이라 유지(취소 안 함). 10개 게시물 전체 모달 확인 결과 미처리 신규 댓글 0건(모든 댓글에 답글 존재). 신규·변경·언팔 취소 0건, 총 88/299석.",
     "2026-12-06 17:00 회차: 관리자 병합(원격 88석) 후 팔로워 98명 전체 로드·대조 → 배정자 중 목록에 없는 사람 @bat.78546591(1호차 13B, 사용자 판단 대기 예외로 유지)과 @s.9uex(1호차 15A, 언팔) 2명. @s.9uex 좌석 취소 → 87석. 게시물 10개(7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·사이트안내 DgXTwQiuv_G·2화 DgXILZtuhUW·탑승안내 DgV4oWuOd5t·MRT-1 소개 DgU3c1sytVa·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 신규 좌석 신청 0건(7화 @mataepung8 '그냥 내자리 만들어주셈'은 이미 5호차 8C 배정 상태). 신규·변경 0건, 언팔 취소 1건. 총 87/299석.",
+    "2026-12-06 22:00 회차: 원격 gh-pages 병합(로컬 87 + 원격 87 → 87석, 관리자 신규 배정 없음). 팔로워 98명 전수 대조 결과 언팔로우 취소 0건 — 팔로워 명단에 없는 탑승객은 예외 건 1호차 13B @bat.78546591 하나뿐이라 유지. 게시물 11개 전수 모달 확인(8화 Dgme3Jyu2Bb 포함, 댓글 더 읽어들이기·숨겨진 댓글 보기 끝까지 펼침) 결과 미처리·신규 댓글 0건. 신규·변경·언팔 취소 0건, 총 87/299석 유지. 8화는 22:00 기준 좋아요 4·댓글 0.",
     "2026-12-06 23:22 관리자 모드: @cw_90m 좌석 신청 완료 → 1호차 15A번",
-    "2026-12-07 00:43 관리자 모드: @imgmltj_ 좌석 신청 완료 → 3호차 15A번"
+    "2026-12-07 00:43 관리자 모드: @imgmltj_ 좌석 신청 완료 → 3호차 15A번",
+    "2026-12-07 07:30 실행: 팔로워 103명 전수 대조 → 언팔 2건 취소(@_w.sek13 1호차 1A, @meow__dhe 3호차 14C). 8화 신규 댓글 4건 처리 → @d3adstock_3 1호차 4A, @kxlyeon 4호차 9A, @lilywhites18820905 1호차 3C 배정, @choijoowon5는 팔로우 미확인으로 안내만. 1호차 13B(@bat.78546591)는 브리프 예외로 유지. 총 90석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -1986,6 +2049,20 @@
       "reason": "unfollow",
       "checked_at": "2026-12-06T17:15+09:00",
       "note": "2026-12-06 17:00 회차: 팔로워 98명 전수 대조에서 @s.9uex 없음 → 1호차 15A 취소(빈자리)."
+    },
+    {
+      "seat": "1호차-1A",
+      "passenger": "@_w.sek13",
+      "reason": "unfollow",
+      "checked_at": "2026-12-07T07:45+09:00",
+      "note": "2026-12-07 07:30 회차: 팔로워 103명 전수 대조 결과 @_w.sek13이 팔로워 목록에 없어(검색 결과 없음) 좌석 취소. 1호차 1A 빈자리 전환."
+    },
+    {
+      "seat": "3호차-14C",
+      "passenger": "@meow__dhe",
+      "reason": "unfollow",
+      "checked_at": "2026-12-07T07:45+09:00",
+      "note": "2026-12-07 07:30 회차: 팔로워 103명 전수 대조 결과 @meow__dhe가 팔로워 목록에 없어 좌석 취소. 3호차 14C 빈자리 전환."
     }
   ],
   "unfollow_cancelled": [
@@ -2005,9 +2082,22 @@
       "author": "@s.9uex",
       "cancelled_at": "2026-12-06T17:15+09:00",
       "note": "2026-12-06 17:00 회차 팔로워 98명 전체 대조 결과 @s.9uex가 팔로워 목록에 없어(검색 결과 없음, 07:30 회차 99명 → 98명) 좌석 취소. 1호차 15A 빈자리 전환."
+    },
+    {
+      "seat": "1호차-1A",
+      "author": "@_w.sek13",
+      "cancelled_at": "2026-12-07T07:45+09:00",
+      "note": "2026-12-07 07:30 회차: 팔로워 103명 전수 대조 결과 @_w.sek13이 팔로워 목록에 없어(검색 결과 없음) 좌석 취소. 1호차 1A 빈자리 전환."
+    },
+    {
+      "seat": "3호차-14C",
+      "author": "@meow__dhe",
+      "cancelled_at": "2026-12-07T07:45+09:00",
+      "note": "2026-12-07 07:30 회차: 팔로워 103명 전수 대조 결과 @meow__dhe가 팔로워 목록에 없어 좌석 취소. 3호차 14C 빈자리 전환."
     }
   ],
   "blocked_seats": [
     "4-4D"
-  ]
+  ],
+  "last_checked": "2026-12-07T07:45+09:00"
 }
