@@ -19,7 +19,6 @@
     "1호차-15C": "@ekzhsq",
     "1호차-15D": "@yurricaw10",
     "1호차-1D": "@pico_bella98",
-    "1호차-2A": "@sy16_0923",
     "1호차-3B": "@lt._.hong2",
     "1호차-5A": "@do.ye0._.13",
     "1호차-5B": "@secret._.hx2zn",
@@ -54,7 +53,8 @@
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle",
-    "5호차-15A": "@xozwun_"
+    "5호차-15A": "@xozwun_",
+    "1호차-1A": "@sy16_0923"
   },
   "processed_comments": [
     {
@@ -2536,6 +2536,20 @@
       "replied_at": "2026-12-08T19:27+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": null,
+      "author": "@sy16_0923",
+      "text": "1호차 1A번",
+      "following": true,
+      "result": "changed_admin",
+      "seat": "1호차-1A",
+      "reply": "좌석 변경 반영되어 1호차 1A번으로 이동되었어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T19:28+09:00",
+      "source": "admin_web",
+      "note": "관리자 모드에서 수동 배정",
+      "previous_seat": "1호차-2A"
     }
   ],
   "notes": [
@@ -2617,7 +2631,8 @@
     "2026-12-08 18:05 실행(객실청소 미참여자 일괄취소): 청소 릴스 DgpDp9xOfkO 댓글 46건 전수(더 읽어들이기·숨김 없음) — 청소 참여 고유 계정 41명(그중 @uzsc1n=@wu1zero 동일인, @2ncx_ser는 12-08 07:30 언팔로우로 이미 좌석 취소). 팔로워 105명 전수 대조 결과 좌석 탑승객 중 미팔로우는 관리자 예외 1호차 13B @bat.78546591 1명뿐 → 언팔로우 추가 취소 0건. 알림 탭 확인 결과 17:00 회차 이후 새 댓글 0건(다른 게시물 신규 좌석 신청 0건). 기존 탑승객 미참여 49석 일괄 취소(빈자리 전환) → 총 41/299석(유지 40명 + 신규 1명). 취소 명단은 cleaning_cancelled.seats 참고.",
     "2026-12-08 18:14 예외 복구: @rofbsl(2호차 15A)·@myeongdo_official(3호차 8A) 좌석 유지 — 청소 미참여 취소 대상에서 제외. 영구 예외 계정(자동 취소 금지): @myeongdo_official·@ggiryuntoday·@rofbsl.",
     "2026-12-08 18:55 영구 예외 계정 5개로 확장: @dobinworld·@myeongdo_official·@ggiryuntoday·@rice.thief_unit·@rofbsl — 팔로우 여부·청소/이벤트 참여 여부와 무관하게 자동 취소하지 않고 좌석을 유지한다. 현재 좌석 보유: 5호차 5A @dobinworld, 3호차 8A @myeongdo_official, 2호차 15A @rofbsl. @ggiryuntoday·@rice.thief_unit은 기존 배정 내역이 없어 exemptions 목록에만 등록(좌석 추가 없음).",
-    "2026-12-08 19:27 관리자 모드: @xozwun_ 형식오류 → 5호차 15A번"
+    "2026-12-08 19:27 관리자 모드: @xozwun_ 형식오류 → 5호차 15A번",
+    "2026-12-08 19:28 관리자 모드: @sy16_0923 좌석변경 → 1호차 1A번 · 이전 1호차-2A"
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -3019,6 +3034,13 @@
       "reason": "cleaning_no_comment",
       "checked_at": "2026-12-08T18:15+09:00",
       "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-2A",
+      "passenger": "@sy16_0923",
+      "reason": "seat_change_admin",
+      "checked_at": "2026-12-08T19:28+09:00",
+      "note": "관리자 모드에서 1호차 1A번(으)로 좌석 변경"
     }
   ],
   "unfollow_cancelled": [
