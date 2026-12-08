@@ -54,7 +54,8 @@
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle",
     "5호차-15A": "@xozwun_",
-    "1호차-1A": "@sy16_0923"
+    "1호차-1A": "@sy16_0923",
+    "4호차-12A": "@ggiryuntoday"
   },
   "processed_comments": [
     {
@@ -2550,6 +2551,19 @@
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정",
       "previous_seat": "1호차-2A"
+    },
+    {
+      "comment_id": null,
+      "author": "@ggiryuntoday",
+      "text": "4호차 12A번",
+      "following": true,
+      "result": "seated",
+      "seat": "4호차-12A",
+      "reply": "4호차 12A번 좌석 신청 완료!🚂\n팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T19:28+09:00",
+      "source": "admin_web",
+      "note": "관리자 모드에서 수동 배정"
     }
   ],
   "notes": [
@@ -2632,7 +2646,8 @@
     "2026-12-08 18:14 예외 복구: @rofbsl(2호차 15A)·@myeongdo_official(3호차 8A) 좌석 유지 — 청소 미참여 취소 대상에서 제외. 영구 예외 계정(자동 취소 금지): @myeongdo_official·@ggiryuntoday·@rofbsl.",
     "2026-12-08 18:55 영구 예외 계정 5개로 확장: @dobinworld·@myeongdo_official·@ggiryuntoday·@rice.thief_unit·@rofbsl — 팔로우 여부·청소/이벤트 참여 여부와 무관하게 자동 취소하지 않고 좌석을 유지한다. 현재 좌석 보유: 5호차 5A @dobinworld, 3호차 8A @myeongdo_official, 2호차 15A @rofbsl. @ggiryuntoday·@rice.thief_unit은 기존 배정 내역이 없어 exemptions 목록에만 등록(좌석 추가 없음).",
     "2026-12-08 19:27 관리자 모드: @xozwun_ 형식오류 → 5호차 15A번",
-    "2026-12-08 19:28 관리자 모드: @sy16_0923 좌석변경 → 1호차 1A번 · 이전 1호차-2A"
+    "2026-12-08 19:28 관리자 모드: @sy16_0923 좌석변경 → 1호차 1A번 · 이전 1호차-2A",
+    "2026-12-08 19:28 관리자 모드: @ggiryuntoday 좌석 신청 완료 → 4호차 12A번"
   ],
   "pending_comments": [],
   "reserved_seats": {},
