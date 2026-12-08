@@ -34,6 +34,7 @@
     "2호차-4A": "@kim_jin_young_10",
     "3호차-12A": "@m.j.3__",
     "3호차-15D": "@y._.7129",
+    "3호차-2A": "@_081610100907",
     "3호차-3A": "@_sseung_i3",
     "3호차-3C": "@yu.6xn1",
     "3호차-3D": "@h3e.won",
@@ -54,6 +55,7 @@
     "5호차-2A": "@jihoo.y_0312",
     "5호차-5A": "@dobinworld",
     "5호차-5B": "@rrryunnn",
+    "5호차-5C": "@kmqwer_0650",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle"
@@ -2594,6 +2596,77 @@
       "replied_at": "2026-12-08T21:59+09:00",
       "source": "admin_web",
       "note": "관리자 모드에서 수동 배정"
+    },
+    {
+      "comment_id": "17935447710161934",
+      "author": "@kmqwer_0650",
+      "text": "5호차 5A 부탁드립니당",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "reassigned_soldout",
+      "requested": "5호차 5A",
+      "seat": "5호차-5C",
+      "reply": "@kmqwer_0650 5호차 5A번은 이미 매진돼서, 빈자리인 5호차 5C번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-09T07:47+09:00",
+      "post_url": "https://www.instagram.com/p/DgrthhUOZJj/",
+      "note": "9화 릴스 댓글. 희망 5호차 5A는 영구 예외 @dobinworld 좌석이라 매진 처리, 바로 옆 빈자리 5호차 5C로 배정. 2026-12-09 07:30 회차."
+    },
+    {
+      "comment_id": "18101276654671294",
+      "author": "@_081610100907",
+      "text": "3호차 2A",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "seated",
+      "requested": "3호차 2A",
+      "seat": "3호차-2A",
+      "reply": "@_081610100907 3호차 2A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-09T07:47+09:00",
+      "post_url": "https://www.instagram.com/p/DgrthhUOZJj/",
+      "note": "9화 릴스 댓글(1시간 전). 희망 좌석 그대로 배정. 2026-12-09 07:30 회차."
+    },
+    {
+      "comment_id": "17958369111318786",
+      "author": "@funpic.099",
+      "text": "저 청소 직원 하고싶어요",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "duplicate_record",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/",
+      "note": "청소 릴스 댓글은 2026-12-07 22:15에 이미 skipped_non_seat_comment로 기록됨(중복 확인, 재처리 안 함). 현재는 4호차 4C 탑승객."
+    },
+    {
+      "comment_id": null,
+      "author": "@esh._629",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "skipped_non_seat_comment",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/",
+      "note": "청소 릴스에 \"청소\"만 남김. 좌석이 없는 계정이고 좌석 신청 댓글도 아니라 답글 없이 기록만. 2026-12-09 07:30 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@ssinyunho973",
+      "text": "1호차2D",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "no_action",
+      "requested": "1호차 2D",
+      "seat": null,
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgXILZtuhUW/",
+      "note": "2화 릴스의 1주 전 댓글. 같은 문구의 댓글이 공식사이트 안내 게시물(DgXTwQiuv_G)에서 이미 2026-12-01 1호차-2D로 처리됐고, 그 좌석은 2026-12-08 18:15 청소 미참여로 취소된 상태. 새 신청이 아닌 중복 과거 댓글이라 재배정하지 않음(사용자 판단 필요 시 보고)."
     }
   ],
   "notes": [
@@ -2680,7 +2753,8 @@
     "2026-12-08 19:28 관리자 모드: @ggiryuntoday 좌석 신청 완료 → 4호차 12A번",
     "2026-12-08 21:59 관리자 모드: @funpic.099 좌석 신청 완료 → 4호차 4C번",
     "2026-12-08 22:00 회차(22:14 실행): 원격 gh-pages 병합(4fa60c8, 47석) → 관리자 신규 배정 1석 반영 (@funpic.099 4호차 4C, 21:59 관리자 모드). 팔로워 104명 전수 로드·대조 — 20:00 회차 105명에서 1명 감소. 좌석 보유자 47명 중 팔로워 목록에 없는 사람은 @xozwun_(5호차 15A) 1명. 이 좌석은 19:27 관리자 모드 수동 배정석이고 직전 회차(20:08)에는 팔로워 명단에 있었으므로 20:10~22:15 사이 언팔로우로 판단되나, 사용자가 직접 넣은 관리자 배정석이라 12-05 @bat.78546591 선례(관리자 지정석 자동 취소 금지)에 따라 이번 회차에는 취소하지 않고 사용자 확인 대기로 남김. 나머지 좌석 보유자 전원 팔로우 유지. 프로필 그리드 13개 게시물 전수 모달 확인(9화 DgrthhUOZJj, 청소 릴스 DgpDp9xOfkO 포함, 댓글 더 읽어들이기·숨겨진 댓글 모두 펼침) 및 알림 탭 대조 — 20:08 회차 이후 새로 달린 미처리 댓글 0건. 9화 댓글 4건(@funpic.099·@ggiryuntoday·@rice.thief_unit·@sy16_0923)은 모두 관리자 배정/20:08 회차로 처리 완료 상태. 좌석 변동 없음, 총 47/299석.",
-    "2026-12-08 22:00 회차(22:14 실행) 추가: @xozwun_(5호차 15A) 팔로워 명단 이탈 확인(20:08 105명 → 22:15 104명, 잔여 좌석보유자 중 유일 미팔로우) → 언팔로우 즉시 취소 규칙으로 5호차 15A 빈자리 전환, unfollow_cancelled 기록. 관리자 모드 배정석이었으나 영구 예외 5개 계정에 없어 자동 취소 대상. 총 46/299석."
+    "2026-12-08 22:00 회차(22:14 실행) 추가: @xozwun_(5호차 15A) 팔로워 명단 이탈 확인(20:08 105명 → 22:15 104명, 잔여 좌석보유자 중 유일 미팔로우) → 언팔로우 즉시 취소 규칙으로 5호차 15A 빈자리 전환, unfollow_cancelled 기록. 관리자 모드 배정석이었으나 영구 예외 5개 계정에 없어 자동 취소 대상. 총 46/299석.",
+    "2026-12-09 07:30 회차: 팔로워 104명 전수 대조 결과 언팔로우 취소 0건(46석 전원 팔로워 명단에 있음). 9화 릴스 미처리 댓글 2건 처리 — @kmqwer_0650 5호차-5C(5A 매진 임의배정), @_081610100907 3호차-2A(희망대로). 청소 릴스 @esh._629 \"청소\"는 좌석 없는 계정·좌석 신청 아님으로 기록만. 2화 @ssinyunho973 \"1호차2D\"는 과거 중복 댓글(이미 처리·청소 취소된 좌석)이라 재배정하지 않음. 총 48석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -2930,13 +3004,6 @@
       "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
     },
     {
-      "seat": "3호차-2A",
-      "passenger": "@_081610100907",
-      "reason": "cleaning_no_comment",
-      "checked_at": "2026-12-08T18:15+09:00",
-      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
-    },
-    {
       "seat": "3호차-5A",
       "passenger": "@hamxm1n",
       "reason": "cleaning_no_comment",
@@ -3137,7 +3204,7 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-08T22:22:00+09:00",
+  "last_checked": "2026-12-09T07:47+09:00",
   "cleaning_cancelled": {
     "date": "2026-12-08",
     "deadline": "2026-12-08T18:00+09:00",
