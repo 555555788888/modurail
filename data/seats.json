@@ -11,96 +11,47 @@
     5
   ],
   "seats": {
-    "1호차-10C": "@jeon.uch",
+    "1호차-10A": "@xx_hyuun.xx",
     "1호차-11A": "@j_uan0822",
-    "1호차-11D": "@sunday_seoul_blues",
     "1호차-12D": "@dkauan2137",
-    "1호차-13B": "@bat.78546591",
     "1호차-15A": "@cw_90m",
     "1호차-15B": "@teaxo2",
     "1호차-15C": "@ekzhsq",
     "1호차-15D": "@yurricaw10",
-    "1호차-1B": "@lilso1ls",
-    "1호차-1C": "@s.taeyang._.040106",
     "1호차-1D": "@pico_bella98",
     "1호차-2A": "@sy16_0923",
-    "1호차-2B": "@m1.xn9_",
-    "1호차-2C": "@kimjunginfan",
-    "1호차-2D": "@ssinyunho973",
-    "1호차-3A": "@melodylis__",
     "1호차-3B": "@lt._.hong2",
-    "1호차-3C": "@lilywhites18820905",
-    "1호차-4A": "@d3adstock_3",
-    "1호차-4D": "@_x.jwo14",
     "1호차-5A": "@do.ye0._.13",
     "1호차-5B": "@secret._.hx2zn",
     "1호차-6A": "@suy.n9819",
     "1호차-6B": "@se.4oa20",
-    "1호차-6D": "@jxe.zh",
-    "1호차-7C": "@tjy_fg",
     "1호차-8A": "@jun.wzsu",
     "1호차-8B": "@j.s_prk",
     "2호차-13C": "@kimjunyoung08",
-    "2호차-15A": "@rofbsl",
-    "2호차-15D": "@master_diro",
-    "2호차-1A": "@h.nx_o15",
-    "2호차-1B": "@i.yapp_p",
-    "2호차-1C": "@wonx.ea1",
-    "2호차-2A": "@iupgrade.jadoo",
     "2호차-2B": "@wu1zero",
     "2호차-3D": "@u_sagi_0717",
     "2호차-4A": "@kim_jin_young_10",
-    "2호차-8A": "@jx._a0n",
     "3호차-12A": "@m.j.3__",
-    "3호차-12C": "@yeojunsu_",
-    "3호차-14B": "@gyeom_s.21",
-    "3호차-15A": "@imgmltj_",
     "3호차-15D": "@y._.7129",
-    "3호차-1A": "@dkssudskshstndkdi",
-    "3호차-1D": "@you974_",
-    "3호차-2A": "@_081610100907",
     "3호차-3A": "@_sseung_i3",
     "3호차-3C": "@yu.6xn1",
     "3호차-3D": "@h3e.won",
-    "3호차-5A": "@hamxm1n",
-    "3호차-7D": "@ecuoecuoe",
-    "3호차-8A": "@myeongdo_official",
     "3호차-9A": "@chaeriend12",
     "3호차-9D": "@423__locked",
-    "4호차-13A": "@ooovjehehz",
-    "4호차-15A": "@j_h1301",
     "4호차-15D": "@tnrud_07",
-    "4호차-1A": "@unsnsz",
-    "4호차-1D": "@wwwitsmylifecokr_",
-    "4호차-3D": "@kor._.minlife",
-    "4호차-4C": "@ibrstudio_",
     "4호차-5D": "@boukeda",
-    "4호차-7A": "@seyooniee_z",
     "4호차-7B": "@ghkdlxld__00",
     "4호차-7D": "@mm0362026",
-    "4호차-9A": "@kxlyeon",
-    "5호차-10C": "@shirayuki_sestuna",
-    "5호차-11D": "@i63ty4",
-    "5호차-12A": "@tndkdmlrmrrnrqlrpdlqslek",
-    "5호차-15A": "@overyoo",
     "5호차-15D": "@s_x9r1n",
-    "5호차-1A": "@hyun_soo_go",
     "5호차-1B": "@joyjoy7872hh",
     "5호차-1C": "@lukjun0819",
     "5호차-1D": "@eat_.axxle",
     "5호차-2A": "@jihoo.y_0312",
-    "5호차-2B": "@m.na_0",
     "5호차-5A": "@dobinworld",
     "5호차-5B": "@rrryunnn",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
-    "5호차-6B": "@_urjspo11",
-    "5호차-6C": "@sxv0m_n",
-    "5호차-7A": "@_17jeungbin",
-    "5호차-8A": "@raven_seol",
-    "5호차-8C": "@mataepung8",
-    "5호차-8D": "@junu_lifestyle",
-    "1호차-10A": "@xx_hyuun.xx"
+    "5호차-8D": "@junu_lifestyle"
   },
   "processed_comments": [
     {
@@ -2646,7 +2597,8 @@
     "2026-12-07 17:00 실행: 팔로워 103명 전체 대조 → 언팔로우 취소 0건(@bat.78546591은 관리자 지정 좌석이라 예외 유지). 게시물 11개 전부 모달로 열어 '댓글 더 읽어들이기'·'숨긴 댓글'까지 펼쳐 확인 → 미처리 댓글 0건. 신규·변경·취소 0건, 총 90/299석 유지.",
     "2026-12-07 22:00 실행: 원격 gh-pages 병합(66247b4, 90석) → 관리자 신규 배정 없음. 팔로워 104명 전체 로드·대조 결과 언팔로우 취소 0건(목록에 없는 탑승객은 예외 건 1호차 13B @bat.78546591 하나뿐이라 브리프대로 유지). 게시물 12개 전부 모달로 열어 '댓글 더 읽어들이기'·'숨긴 댓글'까지 펼쳐 확인 — 새 댓글은 18:00 객실 청소 릴스의 '청소' 17건(3시간 5·2시간 10·1시간 1·46분 1)과 funpic.099의 '저 청소 직원 하고싶어요' 1건. 기존 탑승객 17명 전원 좌석 유지 답글 완료(17건, 20건 한도 이내), funpic.099는 좌석 없는 신규라 답글 없이 기록. 8화·7화·6화·5화·4화·3화·사이트안내·2화·탑승안내·MRT-1 소개·1화는 미처리 신규 0건. 좌석 변동 없음, 총 90/299석.",
     "2026-12-08 07:30 실행: 팔로워 103명 전수 대조 → @2ncx_ser 언팔로우로 1호차-7D 취소(빈자리), @uzsc1n→@wu1zero 아이디 변경 확인(2호차-2B 유지·표기 정정), 1호차-13B @bat.78546591 관리자 예외 유지. 객실 청소 릴스(DgpDp9xOfkO) 미처리 청소 댓글 6건(@ghkdlxld__00·@chaeriend12·@jihoo.y_0312·@s_x9r1n·@ys_jun.13·@423__locked) 좌석 유지 답글 완료. 그 외 12개 게시물 미처리 댓글 0건.",
-    "2026-12-08 17:00 회차: 팔로워 105명 전수 대조 → 좌석 탑승객 중 팔로워 목록에 없는 사람은 관리자 예외 좌석 1호차 13B @bat.78546591 뿐이라 언팔로우 취소 0건. 프로필 그리드 12개 게시물 모달 전체 확인, 다른 게시물은 모두 처리 완료 상태였고 청소 릴스에서 미처리 6건 처리(청소 참여 4명 좌석 유지 답글, 신규 @xx_hyuun.xx 1호차 10A 배정, @xozwun_ '청소'만 남겨 기록만)."
+    "2026-12-08 17:00 회차: 팔로워 105명 전수 대조 → 좌석 탑승객 중 팔로워 목록에 없는 사람은 관리자 예외 좌석 1호차 13B @bat.78546591 뿐이라 언팔로우 취소 0건. 프로필 그리드 12개 게시물 모달 전체 확인, 다른 게시물은 모두 처리 완료 상태였고 청소 릴스에서 미처리 6건 처리(청소 참여 4명 좌석 유지 답글, 신규 @xx_hyuun.xx 1호차 10A 배정, @xozwun_ '청소'만 남겨 기록만).",
+    "2026-12-08 18:05 실행(객실청소 미참여자 일괄취소): 청소 릴스 DgpDp9xOfkO 댓글 46건 전수(더 읽어들이기·숨김 없음) — 청소 참여 고유 계정 41명(그중 @uzsc1n=@wu1zero 동일인, @2ncx_ser는 12-08 07:30 언팔로우로 이미 좌석 취소). 팔로워 105명 전수 대조 결과 좌석 탑승객 중 미팔로우는 관리자 예외 1호차 13B @bat.78546591 1명뿐 → 언팔로우 추가 취소 0건. 알림 탭 확인 결과 17:00 회차 이후 새 댓글 0건(다른 게시물 신규 좌석 신청 0건). 기존 탑승객 미참여 49석 일괄 취소(빈자리 전환) → 총 41/299석(유지 40명 + 신규 1명). 취소 명단은 cleaning_cancelled.seats 참고."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -2719,6 +2671,349 @@
       "reason": "unfollow",
       "checked_at": "2026-12-08T07:52+09:00",
       "note": "2026-12-08 07:30 회차 팔로워 대조 → 언팔로우 확인, 1호차 7D 취소(빈자리)."
+    },
+    {
+      "seat": "1호차-10C",
+      "passenger": "@jeon.uch",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-11D",
+      "passenger": "@sunday_seoul_blues",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-13B",
+      "passenger": "@bat.78546591",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글 없음 → 좌석 배정 취소. ※ 관리자 모드로 직접 넣은 예외 좌석(원 신청 댓글 6화 @chocobi.love_9 \"1호차 13b\")이고 이 계정은 팔로워 명단에도 없어, 사용자가 관리자 모드로 다시 넣으면 즉시 복구됩니다."
+    },
+    {
+      "seat": "1호차-1B",
+      "passenger": "@lilso1ls",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-1C",
+      "passenger": "@s.taeyang._.040106",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-2B",
+      "passenger": "@m1.xn9_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-2C",
+      "passenger": "@kimjunginfan",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-2D",
+      "passenger": "@ssinyunho973",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-3A",
+      "passenger": "@melodylis__",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-3C",
+      "passenger": "@lilywhites18820905",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-4A",
+      "passenger": "@d3adstock_3",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-4D",
+      "passenger": "@_x.jwo14",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-6D",
+      "passenger": "@jxe.zh",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "1호차-7C",
+      "passenger": "@tjy_fg",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-15A",
+      "passenger": "@rofbsl",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-15D",
+      "passenger": "@master_diro",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-1A",
+      "passenger": "@h.nx_o15",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-1B",
+      "passenger": "@i.yapp_p",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-1C",
+      "passenger": "@wonx.ea1",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-2A",
+      "passenger": "@iupgrade.jadoo",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "2호차-8A",
+      "passenger": "@jx._a0n",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-12C",
+      "passenger": "@yeojunsu_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-14B",
+      "passenger": "@gyeom_s.21",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-15A",
+      "passenger": "@imgmltj_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-1A",
+      "passenger": "@dkssudskshstndkdi",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-1D",
+      "passenger": "@you974_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-2A",
+      "passenger": "@_081610100907",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-5A",
+      "passenger": "@hamxm1n",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-7D",
+      "passenger": "@ecuoecuoe",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "3호차-8A",
+      "passenger": "@myeongdo_official",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-13A",
+      "passenger": "@ooovjehehz",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-15A",
+      "passenger": "@j_h1301",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-1A",
+      "passenger": "@unsnsz",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-1D",
+      "passenger": "@wwwitsmylifecokr_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-3D",
+      "passenger": "@kor._.minlife",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-4C",
+      "passenger": "@ibrstudio_",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-7A",
+      "passenger": "@seyooniee_z",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "4호차-9A",
+      "passenger": "@kxlyeon",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-10C",
+      "passenger": "@shirayuki_sestuna",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-11D",
+      "passenger": "@i63ty4",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-12A",
+      "passenger": "@tndkdmlrmrrnrqlrpdlqslek",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-15A",
+      "passenger": "@overyoo",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-1A",
+      "passenger": "@hyun_soo_go",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-2B",
+      "passenger": "@m.na_0",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-6B",
+      "passenger": "@_urjspo11",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-6C",
+      "passenger": "@sxv0m_n",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-7A",
+      "passenger": "@_17jeungbin",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-8A",
+      "passenger": "@raven_seol",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
+    },
+    {
+      "seat": "5호차-8C",
+      "passenger": "@mataepung8",
+      "reason": "cleaning_no_comment",
+      "checked_at": "2026-12-08T18:15+09:00",
+      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
     }
   ],
   "unfollow_cancelled": [
@@ -2761,5 +3056,212 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-08T17:15+09:00"
+  "last_checked": "2026-12-08T18:15+09:00",
+  "cleaning_cancelled": {
+    "date": "2026-12-08",
+    "deadline": "2026-12-08T18:00+09:00",
+    "processed_at": "2026-12-08T18:15+09:00",
+    "reel": "https://www.instagram.com/p/DgpDp9xOfkO/",
+    "count": 49,
+    "participants": 41,
+    "seats": [
+      {
+        "seat": "1호차-10C",
+        "passenger": "@jeon.uch"
+      },
+      {
+        "seat": "1호차-11D",
+        "passenger": "@sunday_seoul_blues"
+      },
+      {
+        "seat": "1호차-13B",
+        "passenger": "@bat.78546591"
+      },
+      {
+        "seat": "1호차-1B",
+        "passenger": "@lilso1ls"
+      },
+      {
+        "seat": "1호차-1C",
+        "passenger": "@s.taeyang._.040106"
+      },
+      {
+        "seat": "1호차-2B",
+        "passenger": "@m1.xn9_"
+      },
+      {
+        "seat": "1호차-2C",
+        "passenger": "@kimjunginfan"
+      },
+      {
+        "seat": "1호차-2D",
+        "passenger": "@ssinyunho973"
+      },
+      {
+        "seat": "1호차-3A",
+        "passenger": "@melodylis__"
+      },
+      {
+        "seat": "1호차-3C",
+        "passenger": "@lilywhites18820905"
+      },
+      {
+        "seat": "1호차-4A",
+        "passenger": "@d3adstock_3"
+      },
+      {
+        "seat": "1호차-4D",
+        "passenger": "@_x.jwo14"
+      },
+      {
+        "seat": "1호차-6D",
+        "passenger": "@jxe.zh"
+      },
+      {
+        "seat": "1호차-7C",
+        "passenger": "@tjy_fg"
+      },
+      {
+        "seat": "2호차-15A",
+        "passenger": "@rofbsl"
+      },
+      {
+        "seat": "2호차-15D",
+        "passenger": "@master_diro"
+      },
+      {
+        "seat": "2호차-1A",
+        "passenger": "@h.nx_o15"
+      },
+      {
+        "seat": "2호차-1B",
+        "passenger": "@i.yapp_p"
+      },
+      {
+        "seat": "2호차-1C",
+        "passenger": "@wonx.ea1"
+      },
+      {
+        "seat": "2호차-2A",
+        "passenger": "@iupgrade.jadoo"
+      },
+      {
+        "seat": "2호차-8A",
+        "passenger": "@jx._a0n"
+      },
+      {
+        "seat": "3호차-12C",
+        "passenger": "@yeojunsu_"
+      },
+      {
+        "seat": "3호차-14B",
+        "passenger": "@gyeom_s.21"
+      },
+      {
+        "seat": "3호차-15A",
+        "passenger": "@imgmltj_"
+      },
+      {
+        "seat": "3호차-1A",
+        "passenger": "@dkssudskshstndkdi"
+      },
+      {
+        "seat": "3호차-1D",
+        "passenger": "@you974_"
+      },
+      {
+        "seat": "3호차-2A",
+        "passenger": "@_081610100907"
+      },
+      {
+        "seat": "3호차-5A",
+        "passenger": "@hamxm1n"
+      },
+      {
+        "seat": "3호차-7D",
+        "passenger": "@ecuoecuoe"
+      },
+      {
+        "seat": "3호차-8A",
+        "passenger": "@myeongdo_official"
+      },
+      {
+        "seat": "4호차-13A",
+        "passenger": "@ooovjehehz"
+      },
+      {
+        "seat": "4호차-15A",
+        "passenger": "@j_h1301"
+      },
+      {
+        "seat": "4호차-1A",
+        "passenger": "@unsnsz"
+      },
+      {
+        "seat": "4호차-1D",
+        "passenger": "@wwwitsmylifecokr_"
+      },
+      {
+        "seat": "4호차-3D",
+        "passenger": "@kor._.minlife"
+      },
+      {
+        "seat": "4호차-4C",
+        "passenger": "@ibrstudio_"
+      },
+      {
+        "seat": "4호차-7A",
+        "passenger": "@seyooniee_z"
+      },
+      {
+        "seat": "4호차-9A",
+        "passenger": "@kxlyeon"
+      },
+      {
+        "seat": "5호차-10C",
+        "passenger": "@shirayuki_sestuna"
+      },
+      {
+        "seat": "5호차-11D",
+        "passenger": "@i63ty4"
+      },
+      {
+        "seat": "5호차-12A",
+        "passenger": "@tndkdmlrmrrnrqlrpdlqslek"
+      },
+      {
+        "seat": "5호차-15A",
+        "passenger": "@overyoo"
+      },
+      {
+        "seat": "5호차-1A",
+        "passenger": "@hyun_soo_go"
+      },
+      {
+        "seat": "5호차-2B",
+        "passenger": "@m.na_0"
+      },
+      {
+        "seat": "5호차-6B",
+        "passenger": "@_urjspo11"
+      },
+      {
+        "seat": "5호차-6C",
+        "passenger": "@sxv0m_n"
+      },
+      {
+        "seat": "5호차-7A",
+        "passenger": "@_17jeungbin"
+      },
+      {
+        "seat": "5호차-8A",
+        "passenger": "@raven_seol"
+      },
+      {
+        "seat": "5호차-8C",
+        "passenger": "@mataepung8"
+      }
+    ],
+    "note": "기존 탑승객(청소 릴스 업로드 2026-12-07 18:00 이전 배정) 중 청소 댓글 미참여 좌석 일괄 취소. 2026-12-08 17:00 이후 신규 탑승 @xx_hyuun.xx(1호차 10A)는 대상 제외."
+  }
 }
