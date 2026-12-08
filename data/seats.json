@@ -99,7 +99,8 @@
     "5호차-7A": "@_17jeungbin",
     "5호차-8A": "@raven_seol",
     "5호차-8C": "@mataepung8",
-    "5호차-8D": "@junu_lifestyle"
+    "5호차-8D": "@junu_lifestyle",
+    "1호차-10A": "@xx_hyuun.xx"
   },
   "processed_comments": [
     {
@@ -2493,6 +2494,81 @@
       "replied_at": "2026-12-08T07:44+09:00",
       "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/",
       "note": "객실 청소 안내 릴스(2026-12-07 18:00) 청소 참여 댓글 — 기존 좌석 유지 안내 답글."
+    },
+    {
+      "comment_id": "17911370802434775",
+      "author": "@xx_hyuun.xx",
+      "text": "1호차 10A 타고싶어요",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "seated",
+      "seat": "1호차-10A",
+      "reply": "@xx_hyuun.xx 1호차 10A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T17:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/",
+      "note": "객실 청소 안내 릴스(2026-12-07 18:00)에 남긴 신규 좌석 신청. 팔로워 명단(105명)에 있음 확인 후 희망 좌석 1호차 10A가 비어 있어 그대로 배정."
+    },
+    {
+      "comment_id": "18151781506577336",
+      "author": "@xozwun_",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "skipped_non_seat_comment",
+      "note": "청소 릴스에 '청소'만 남김. 좌석이 없는 신규 계정이고 좌석 신청 댓글도 아니라 답글 없이 기록만."
+    },
+    {
+      "comment_id": "17917240224474392",
+      "author": "@lt._.hong2",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "cleaning_seat_kept",
+      "seat": "1호차-3B",
+      "reply": "1호차 3B번 좌석 유지 완료! 객실 청소 도와주셔서 감사해요 🚂",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T17:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/"
+    },
+    {
+      "comment_id": "18099911048404173",
+      "author": "@dkauan2137",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "cleaning_seat_kept",
+      "seat": "1호차-12D",
+      "reply": "1호차 12D번 좌석 유지 완료! 객실 청소 도와주셔서 감사해요 🚂",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T17:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/"
+    },
+    {
+      "comment_id": "18122839750786146",
+      "author": "@joyjoy7872hh",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "cleaning_seat_kept",
+      "seat": "5호차-1B",
+      "reply": "5호차 1B번 좌석 유지 완료! 객실 청소 도와주셔서 감사해요 🚂",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T17:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/"
+    },
+    {
+      "comment_id": "18120561074327756",
+      "author": "@mm0362026",
+      "text": "청소",
+      "following": true,
+      "follow_checked_at": "2026-12-08T17:05+09:00",
+      "result": "cleaning_seat_kept",
+      "seat": "4호차-7D",
+      "reply": "4호차 7D번 좌석 유지 완료! 객실 청소 도와주셔서 감사해요 🚂",
+      "reply_type": "thread",
+      "replied_at": "2026-12-08T17:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/"
     }
   ],
   "notes": [
@@ -2569,7 +2645,8 @@
     "2026-12-07 07:30 실행: 팔로워 103명 전수 대조 → 언팔 2건 취소(@_w.sek13 1호차 1A, @meow__dhe 3호차 14C). 8화 신규 댓글 4건 처리 → @d3adstock_3 1호차 4A, @kxlyeon 4호차 9A, @lilywhites18820905 1호차 3C 배정, @choijoowon5는 팔로우 미확인으로 안내만. 1호차 13B(@bat.78546591)는 브리프 예외로 유지. 총 90석.",
     "2026-12-07 17:00 실행: 팔로워 103명 전체 대조 → 언팔로우 취소 0건(@bat.78546591은 관리자 지정 좌석이라 예외 유지). 게시물 11개 전부 모달로 열어 '댓글 더 읽어들이기'·'숨긴 댓글'까지 펼쳐 확인 → 미처리 댓글 0건. 신규·변경·취소 0건, 총 90/299석 유지.",
     "2026-12-07 22:00 실행: 원격 gh-pages 병합(66247b4, 90석) → 관리자 신규 배정 없음. 팔로워 104명 전체 로드·대조 결과 언팔로우 취소 0건(목록에 없는 탑승객은 예외 건 1호차 13B @bat.78546591 하나뿐이라 브리프대로 유지). 게시물 12개 전부 모달로 열어 '댓글 더 읽어들이기'·'숨긴 댓글'까지 펼쳐 확인 — 새 댓글은 18:00 객실 청소 릴스의 '청소' 17건(3시간 5·2시간 10·1시간 1·46분 1)과 funpic.099의 '저 청소 직원 하고싶어요' 1건. 기존 탑승객 17명 전원 좌석 유지 답글 완료(17건, 20건 한도 이내), funpic.099는 좌석 없는 신규라 답글 없이 기록. 8화·7화·6화·5화·4화·3화·사이트안내·2화·탑승안내·MRT-1 소개·1화는 미처리 신규 0건. 좌석 변동 없음, 총 90/299석.",
-    "2026-12-08 07:30 실행: 팔로워 103명 전수 대조 → @2ncx_ser 언팔로우로 1호차-7D 취소(빈자리), @uzsc1n→@wu1zero 아이디 변경 확인(2호차-2B 유지·표기 정정), 1호차-13B @bat.78546591 관리자 예외 유지. 객실 청소 릴스(DgpDp9xOfkO) 미처리 청소 댓글 6건(@ghkdlxld__00·@chaeriend12·@jihoo.y_0312·@s_x9r1n·@ys_jun.13·@423__locked) 좌석 유지 답글 완료. 그 외 12개 게시물 미처리 댓글 0건."
+    "2026-12-08 07:30 실행: 팔로워 103명 전수 대조 → @2ncx_ser 언팔로우로 1호차-7D 취소(빈자리), @uzsc1n→@wu1zero 아이디 변경 확인(2호차-2B 유지·표기 정정), 1호차-13B @bat.78546591 관리자 예외 유지. 객실 청소 릴스(DgpDp9xOfkO) 미처리 청소 댓글 6건(@ghkdlxld__00·@chaeriend12·@jihoo.y_0312·@s_x9r1n·@ys_jun.13·@423__locked) 좌석 유지 답글 완료. 그 외 12개 게시물 미처리 댓글 0건.",
+    "2026-12-08 17:00 회차: 팔로워 105명 전수 대조 → 좌석 탑승객 중 팔로워 목록에 없는 사람은 관리자 예외 좌석 1호차 13B @bat.78546591 뿐이라 언팔로우 취소 0건. 프로필 그리드 12개 게시물 모달 전체 확인, 다른 게시물은 모두 처리 완료 상태였고 청소 릴스에서 미처리 6건 처리(청소 참여 4명 좌석 유지 답글, 신규 @xx_hyuun.xx 1호차 10A 배정, @xozwun_ '청소'만 남겨 기록만)."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -2684,5 +2761,5 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-08T07:55+09:00"
+  "last_checked": "2026-12-08T17:15+09:00"
 }
