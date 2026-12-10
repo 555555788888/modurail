@@ -67,7 +67,8 @@
     "5호차-5B": "@rrryunnn",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
-    "5호차-8D": "@junu_lifestyle"
+    "5호차-8D": "@junu_lifestyle",
+    "2호차-7C": "@sun_shiny_justice"
   },
   "processed_comments": [
     {
@@ -2873,6 +2874,79 @@
       "replied_at": null,
       "post_url": "https://www.instagram.com/p/DgZnv93uDLx/",
       "note": "친구 태그 댓글 → 답글 없이 기록만."
+    },
+    {
+      "comment_id": null,
+      "author": "@sun_shiny_justice",
+      "text": "2호차 7c부탁해요",
+      "result": "seated",
+      "seat": "2호차-7C",
+      "reply": "2호차 7C번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-11T07:40+09:00",
+      "following": true,
+      "follow_checked_at": "2026-12-11T07:40+09:00",
+      "post_url": "https://www.instagram.com/p/DgvriNOhMWB/",
+      "note": "10화 릴스 신규 신청. 팔로워 109명 명단에 있음. 희망 좌석 2호차 7C가 빈자리라 그대로 배정. 07:37 실행.",
+      "source": "auto_07:30"
+    },
+    {
+      "comment_id": null,
+      "author": "@gyul1._.1",
+      "text": "2호차 4D 부탁드립니당",
+      "result": "seated",
+      "seat": "2호차-4D",
+      "reply": null,
+      "reply_type": "thread",
+      "replied_at": "2026-12-10T22:35+09:00",
+      "following": true,
+      "follow_checked_at": "2026-12-11T07:40+09:00",
+      "post_url": "https://www.instagram.com/p/DgvriNOhMWB/",
+      "note": "10화 댓글. 기존 배정 좌석 유지, 스레드 답글은 기존 게시분 확인됨(문구 차이로 미매칭이던 건 정리).",
+      "source": "auto_07:30_recheck"
+    },
+    {
+      "comment_id": null,
+      "author": "@sy16_0923",
+      "text": "1호차 1A요",
+      "result": "seated",
+      "seat": "1호차-1A",
+      "reply": null,
+      "reply_type": "thread",
+      "replied_at": "2026-12-10T22:35+09:00",
+      "following": true,
+      "follow_checked_at": "2026-12-11T07:40+09:00",
+      "post_url": "https://www.instagram.com/p/DgrthhUOZJj/",
+      "note": "9화 댓글. 기존 배정 좌석 유지, 스레드 답글은 기존 게시분 확인됨(문구 차이로 미매칭이던 건 정리).",
+      "source": "auto_07:30_recheck"
+    },
+    {
+      "comment_id": null,
+      "author": "@funpic.099",
+      "text": "저 4호차 4C번이요",
+      "result": "seated",
+      "seat": "4호차-4C",
+      "reply": null,
+      "reply_type": "thread",
+      "replied_at": "2026-12-10T22:35+09:00",
+      "following": true,
+      "follow_checked_at": "2026-12-11T07:40+09:00",
+      "post_url": "https://www.instagram.com/p/DgrthhUOZJj/",
+      "note": "9화 댓글. 기존 배정 좌석 유지, 스레드 답글은 기존 게시분 확인됨(문구 차이로 미매칭이던 건 정리).",
+      "source": "auto_07:30_recheck"
+    },
+    {
+      "comment_id": null,
+      "author": "@wu1zero",
+      "text": "청소",
+      "result": "skipped_non_seat_comment",
+      "seat": null,
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgpDp9xOfkO/",
+      "note": "객실 청소 캠페인(12-08 18:00 마감) 참여 댓글. 캠페인 종료로 좌석 신청 아님 → 답글 없이 기록만. 좌석(2호차 2B) 유지.",
+      "source": "auto_07:30"
     }
   ],
   "notes": [
@@ -2968,7 +3042,8 @@
     "2026-12-10 09:55 관리자 모드: @sunwoo7766 형식오류 → 3호차 9C번",
     "2026-12-10 09:56 관리자 모드: @imgmltj_ 좌석 신청 완료 → 3호차 15A번",
     "2026-12-10 09:57 관리자 모드: @gyul1._.1 좌석 신청 완료 → 2호차 4D번",
-    "2026-12-10 22:20~22:35 22시 회차(17·20시 밀린 분 통합): 팔로워 106명 전체 대조 → 언팔 취소 1석(3호차 9C @sunwoo7766). 신규 배정 6석(wonx.ea1 1-1B, sunwoo7765 1-7D, hotdogsky86 1-2B, alstjr0305 4-3D, tra_in5678 2-15D, djcod11 2-10A), 미팔로우 안내 1건(@bae_sh140323). 14개 게시물 모달 전부 확인."
+    "2026-12-10 22:20~22:35 22시 회차(17·20시 밀린 분 통합): 팔로워 106명 전체 대조 → 언팔 취소 1석(3호차 9C @sunwoo7766). 신규 배정 6석(wonx.ea1 1-1B, sunwoo7765 1-7D, hotdogsky86 1-2B, alstjr0305 4-3D, tra_in5678 2-15D, djcod11 2-10A), 미팔로우 안내 1건(@bae_sh140323). 14개 게시물 모달 전부 확인.",
+    "2026-12-11 07:30 회차: 팔로워 109명 전수 대조(좌석 보유 57명 전원 팔로우 유지, 취소 0건). 프로필 그리드 15개 게시물 전부 모달로 열고 댓글 더 읽어들이기·숨겨진 댓글까지 펼쳐 182개 댓글 확인. 미처리 신규 댓글 1건(@sun_shiny_justice 2호차 7c → 2호차 7C 배정, 스레드 답글 완료). 11화 릴스는 댓글 0개."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -3423,7 +3498,7 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-10T22:35+09:00",
+  "last_checked": "2026-12-11T07:40+09:00",
   "cleaning_cancelled": {
     "date": "2026-12-08",
     "deadline": "2026-12-08T18:00+09:00",
@@ -3631,8 +3706,9 @@
     "@rofbsl"
   ],
   "followers_checked": {
-    "at": "2026-12-10T22:35+09:00",
-    "count": 106,
-    "unfollow_cancelled": 1
+    "at": "2026-12-11T07:40+09:00",
+    "count": 109,
+    "seat_holders_checked": 57,
+    "unfollow_cancelled": 0
   }
 }
