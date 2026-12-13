@@ -81,7 +81,8 @@
   "5호차-8D": "@junu_lifestyle",
   "1호차-3A": "@ilkzxx_.y",
   "4호차-1A": "@seosllo",
-  "2호차-2A": "@rtui_rtiu"
+  "2호차-2A": "@rtui_rtiu",
+  "3호차-3B": "@mataepung8"
  },
  "processed_comments": [
   {
@@ -3310,6 +3311,86 @@
    "replied_at": "2026-12-13T19:11+09:00",
    "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
    "note": "직원 공개채용 릴스 댓글(약 19:11). 기존 탑승객(5호차 8D) — 정상 직무라 좌석 유지 + 지원 완료 답글. 팔로워 명단에 포함(팔로우 확인)."
+  },
+  {
+   "comment_id": null,
+   "author": "@u_sagi_0717",
+   "text": "안내방송 승무원",
+   "following": true,
+   "follow_checked_at": "2026-12-13T19:17+09:00",
+   "result": "job_applied_existing",
+   "seat": "2호차-3D",
+   "reply": "@u_sagi_0717 2호차 3D번 탑승객님, 안내방송 승무원 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-13T19:17+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "직원 공개채용 릴스 댓글(약 19:16). 기존 탑승객(2호차 3D, 12-01 2호차 3E→3D 임의배정분) — 정상 직무라 좌석 유지 + 지원 완료 답글. 팔로워 명단에 포함(팔로우 확인).",
+   "job": "안내방송 승무원",
+   "job_raw": "안내방송 승무원"
+  },
+  {
+   "comment_id": null,
+   "author": "@cw_90m",
+   "text": "카트 직원",
+   "following": true,
+   "follow_checked_at": "2026-12-13T19:25+09:00",
+   "result": "job_applied_existing",
+   "seat": "1호차-15A",
+   "reply": "@cw_90m 1호차 15A번 탑승객님, 카트직원 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-13T19:24+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "직원 공개채용 릴스 댓글(약 19:22). 기존 탑승객(1호차 15A) — '카트 직원' 띄어쓰기만 다르고 공식 직무와 같은 뜻이라 카트직원으로 정규화해 접수(되묻지 않음).",
+   "job": "카트직원",
+   "job_raw": "카트 직원"
+  },
+  {
+   "comment_id": null,
+   "author": "@j_uan0822",
+   "text": "보안관",
+   "following": true,
+   "follow_checked_at": "2026-12-13T19:25+09:00",
+   "result": "job_applied_existing",
+   "seat": "1호차-11A",
+   "reply": "@j_uan0822 1호차 11A번 탑승객님, 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-13T19:25+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "직원 공개채용 릴스 댓글(약 19:23). 기존 탑승객(1호차 11A) — '보안관'은 공식 직무가 하나뿐이라 4호차 4D 보안관으로 정규화해 접수(되묻지 않음).",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관"
+  },
+  {
+   "comment_id": null,
+   "author": "@xx_hyuun.xx",
+   "text": "호차별 승무원",
+   "following": true,
+   "follow_checked_at": "2026-12-13T19:28+09:00",
+   "result": "job_applied_existing",
+   "seat": "1호차-10A",
+   "reply": "@xx_hyuun.xx 1호차 10A번 탑승객님, 호차별 승무원 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-13T19:27+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "직원 공개채용 릴스 댓글(약 19:24). 기존 탑승객(1호차 10A) — 정상 직무라 좌석 유지 + 지원 완료 답글.",
+   "job": "호차별 승무원",
+   "job_raw": "호차별 승무원"
+  },
+  {
+   "comment_id": null,
+   "author": "@mataepung8",
+   "text": "저보안관이요",
+   "following": true,
+   "follow_checked_at": "2026-12-13T19:28+09:00",
+   "result": "job_applied_new_seat",
+   "seat": "3호차-3B",
+   "reply": "@mataepung8 3호차 3B번 좌석 등록과 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 팔로우를 유지해야 좌석과 지원이 유지돼요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-13T19:28+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "직원 공개채용 릴스의 Instagram 숨김 댓글(약 19:24, 숨겨진 댓글 보기에서 확인). 12-08 청소 미참여로 좌석이 없던 팔로워가 좌석 없이 직무(보안관)만 남김 → 릴스 캡션(좌석 없으면 좌석 등록과 지원이 한 번에 완료) 방식으로 빈자리 3호차 3B를 랜덤 배정하고 보안관 지원 접수. '보안관'은 공식 직무가 하나뿐이라 4호차 4D 보안관으로 정규화.",
+   "job": "4호차 4D 보안관",
+   "job_raw": "저보안관이요"
   }
  ],
  "notes": [
@@ -3863,7 +3944,7 @@
  "blocked_seats": [
   "4-4D"
  ],
- "last_checked": "2026-12-13T19:12+09:00",
+ "last_checked": "2026-12-13T19:28+09:00",
  "cleaning_cancelled": {
   "date": "2026-12-08",
   "deadline": "2026-12-08T18:00+09:00",
@@ -4117,6 +4198,66 @@
    "comment_time_kst": "2026-12-13T19:11+09:00",
    "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
    "replied_at": "2026-12-13T19:11+09:00"
+  },
+  {
+   "author": "@u_sagi_0717",
+   "job": "안내방송 승무원",
+   "job_raw": "안내방송 승무원",
+   "status": "applied",
+   "seat": "2호차-3D",
+   "seat_holder": true,
+   "comment_text": "안내방송 승무원",
+   "comment_time_kst": "2026-12-13T19:16+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:17+09:00"
+  },
+  {
+   "author": "@cw_90m",
+   "job": "카트직원",
+   "job_raw": "카트 직원",
+   "status": "applied",
+   "seat": "1호차-15A",
+   "seat_holder": true,
+   "comment_text": "카트 직원",
+   "comment_time_kst": "2026-12-13T19:22+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:24+09:00"
+  },
+  {
+   "author": "@j_uan0822",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관",
+   "status": "applied",
+   "seat": "1호차-11A",
+   "seat_holder": true,
+   "comment_text": "보안관",
+   "comment_time_kst": "2026-12-13T19:23+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:25+09:00"
+  },
+  {
+   "author": "@xx_hyuun.xx",
+   "job": "호차별 승무원",
+   "job_raw": "호차별 승무원",
+   "status": "applied",
+   "seat": "1호차-10A",
+   "seat_holder": true,
+   "comment_text": "호차별 승무원",
+   "comment_time_kst": "2026-12-13T19:24+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:27+09:00"
+  },
+  {
+   "author": "@mataepung8",
+   "job": "4호차 4D 보안관",
+   "job_raw": "저보안관이요",
+   "status": "applied",
+   "seat": "3호차-3B",
+   "seat_holder": true,
+   "comment_text": "저보안관이요",
+   "comment_time_kst": "2026-12-13T19:24+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:28+09:00"
   }
  ]
 }
