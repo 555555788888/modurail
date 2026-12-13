@@ -26,6 +26,7 @@
     "1호차-1D": "@pico_bella98",
     "1호차-2A": "@lilso1ls",
     "1호차-2B": "@hotdogsky86",
+    "1호차-2D": "@ssinyunho973",
     "1호차-3B": "@lt._.hong2",
     "1호차-3D": "@tjy_fg",
     "1호차-5A": "@do.ye0._.13",
@@ -64,6 +65,7 @@
     "4호차-5D": "@boukeda",
     "4호차-7B": "@ghkdlxld__00",
     "4호차-7D": "@mm0362026",
+    "5호차-11C": "@n.1ouv",
     "5호차-11D": "@dbdbbip",
     "5호차-12A": "@rice.thief_unit",
     "5호차-15A": "@kmqwer_0650",
@@ -76,8 +78,7 @@
     "5호차-5B": "@rrryunnn",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
-    "5호차-8D": "@junu_lifestyle",
-    "5호차-11C": "@n.1ouv"
+    "5호차-8D": "@junu_lifestyle"
   },
   "processed_comments": [
     {
@@ -2678,14 +2679,16 @@
       "text": "1호차2D",
       "following": true,
       "follow_checked_at": "2026-12-09T07:47+09:00",
-      "result": "no_action",
+      "result": "restored_by_user",
       "requested": "1호차 2D",
-      "seat": null,
+      "seat": "1호차-2D",
       "reply": null,
       "reply_type": null,
       "replied_at": null,
       "post_url": "https://www.instagram.com/p/DgXILZtuhUW/",
-      "note": "2화 릴스의 1주 전 댓글. 같은 문구의 댓글이 공식사이트 안내 게시물(DgXTwQiuv_G)에서 이미 2026-12-01 1호차-2D로 처리됐고, 그 좌석은 2026-12-08 18:15 청소 미참여로 취소된 상태. 새 신청이 아닌 중복 과거 댓글이라 재배정하지 않음(사용자 판단 필요 시 보고)."
+      "note": "2화 릴스의 옛 댓글(1호차2D). 2026-12-08 18:15 청소 미참여로 취소됐던 좌석을 2026-12-13 11:12 사용자 지시로 1호차-2D에 복구. 답글은 새로 달지 않음.",
+      "restored_at": "2026-12-13T11:12+09:00",
+      "restored_by": "user"
     },
     {
       "comment_id": null,
@@ -3163,6 +3166,21 @@
       "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
       "comment_time_utc": "2026-12-12T13:23:44Z",
       "note": "13화 릴스 댓글(12-12 22:23 KST). 팔로워 111명 전수 대조 명단에 포함 → 팔로우 확인. 희망 5호차 11C가 빈자리라 그대로 배정. 모달 스레드 답글 게시 확인. 2026-12-13 07:30 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@ssinyunho973",
+      "text": "1호차2D",
+      "following": true,
+      "follow_checked_at": "2026-12-09T07:47+09:00",
+      "result": "no_action",
+      "requested": "1호차 2D",
+      "seat": null,
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgXILZtuhUW/",
+      "note": "2화 릴스의 1주 전 댓글. 같은 문구의 댓글이 공식사이트 안내 게시물(DgXTwQiuv_G)에서 이미 2026-12-01 1호차-2D로 처리됐고, 그 좌석은 2026-12-08 18:15 청소 미참여로 취소된 상태. 새 신청이 아닌 중복 과거 댓글이라 재배정하지 않음(사용자 판단 필요 시 보고)."
     }
   ],
   "notes": [
@@ -3265,7 +3283,9 @@
     "2026-12-12 13:38 관리자 모드: @lilso1ls 좌석 신청 완료 → 1호차 2A번",
     "2026-12-12 17:00 회차: 팔로워 112명 표기/111개 렌더 전수 스크롤 → 좌석 보유자 63명 전원 팔로워 명단에 있음(언팔 취소 0건). 게시물 16개 전부 모달로 열어 댓글 끝까지 확인(⊕·숨겨진 댓글 포함). 미처리 댓글은 12화(DgzWzAQObAZ) 2건 — @dolphin.2310040 3호차 1B(09:47), @dbdbbip 5호차 11D(13:49) 배정 완료. @lilso1ls '1호차 2A해주세요'(숨김 댓글)는 13:38 관리자 모드 배정과 스레드 답글이 이미 게시돼 있어 중복 처리하지 않음. 나머지 게시물 댓글은 모두 1주 전 이전으로 기처리 상태.",
     "2026-12-12 20:00 회차: 관리자 병합(원격 65석, 17:13 이후 변동 없음). 팔로워 111 표기/110개 렌더 전체 로드·대조 → 배정자 65명 전원 팔로워 명단에 있어 언팔로우 취소 0건. 게시물 17개(13화 Dg15t5pOso7·12화 DgzWzAQObAZ·11화 DgxR6-suId0·10화 DgvriNOhMWB·9화 DgrthhUOZJj·청소 DgpDp9xOfkO·8화 Dgme3Jyu2Bb·7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·2화 DgXTwQiuv_G·탑승안내 DgXILZtuhUW·MRT소개 DgV4oWuOd5t·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 1건 처리 — 13화 @i63ty4 \"내 자리 왜 엎ㅅ어짐 3호차 2A\" → 빈자리 3호차 2A 배정. 13화 @se.4oa20 \"1빠🙌\", 청소 릴스 @esh._629 \"청소\"(좌석 없는 계정)·@funpic.099 \"청소 직원 하고싶어요\", 3화 @kor._.minlife·@sy16_0923 태그/이모지 댓글은 좌석 신청이 아니어서 답글 없이 넘김. 총 66/299석.",
-    "2026-12-12 22:00 회차: 팔로워 111명(렌더 110명) 전수 대조 — 좌석 보유자 중 팔로워 아님 없음(언팔 취소 0건). 프로필 그리드 17개 게시물 전부 모달로 열어 댓글 더 읽어들이기·숨겨진 댓글 끝까지 펼쳐 확인 — 20:06 회차 이후 신규 좌석 신청 댓글 없음. 13화 @se.4oa20 \"1빠🙌\"만 비좌석 댓글로 기록. 총 66/299석 유지."
+    "2026-12-12 22:00 회차: 팔로워 111명(렌더 110명) 전수 대조 — 좌석 보유자 중 팔로워 아님 없음(언팔 취소 0건). 프로필 그리드 17개 게시물 전부 모달로 열어 댓글 더 읽어들이기·숨겨진 댓글 끝까지 펼쳐 확인 — 20:06 회차 이후 신규 좌석 신청 댓글 없음. 13화 @se.4oa20 \"1빠🙌\"만 비좌석 댓글로 기록. 총 66/299석 유지.",
+    "2026-12-13 07:30 회차: 프로필 그리드 17개 게시물 모달 전수 확인(댓글 더 읽어들이기·숨겨진 댓글 펼침). 팔로워 111명 전수 대조 결과 좌석 보유자 66명 전원 팔로우 유지(언팔 취소 0). 신규 댓글 1건 @n.1ouv(13화 '5호차 11c') → 5호차 11C 배정 + 스레드 답글. 나머지 게시물 댓글은 모두 처리 완료 상태.",
+    "2026-12-13 11:12 사용자 지시로 @ssinyunho973 1호차-2D 복구 (총 68/299석)"
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -3377,13 +3397,6 @@
     {
       "seat": "1호차-2C",
       "passenger": "@kimjunginfan",
-      "reason": "cleaning_no_comment",
-      "checked_at": "2026-12-08T18:15+09:00",
-      "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
-    },
-    {
-      "seat": "1호차-2D",
-      "passenger": "@ssinyunho973",
       "reason": "cleaning_no_comment",
       "checked_at": "2026-12-08T18:15+09:00",
       "note": "2026-12-07 18:00 객실 청소 안내 릴스(DgpDp9xOfkO)에 2026-12-08 18:00까지 청소 댓글을 남기지 않아 좌석 배정 취소(빈자리 전환)."
@@ -3758,7 +3771,10 @@
       },
       {
         "seat": "1호차-2D",
-        "passenger": "@ssinyunho973"
+        "passenger": "@ssinyunho973",
+        "restored": true,
+        "restored_at": "2026-12-13T11:12+09:00",
+        "note": "2026-12-13 11:12 사용자 지시로 좌석 복구(취소 철회)."
       },
       {
         "seat": "1호차-3A",
@@ -3917,7 +3933,7 @@
         "passenger": "@mataepung8"
       }
     ],
-    "note": "기존 탑승객(청소 릴스 업로드 2026-12-07 18:00 이전 배정) 중 청소 댓글 미참여 좌석 일괄 취소. 2026-12-08 17:00 이후 신규 탑승 @xx_hyuun.xx(1호차 10A)는 대상 제외. | 2026-12-08 18:14 사용자 지시로 예외 계정 복구: 2호차 15A @rofbsl, 3호차 8A @myeongdo_official 좌석 유지. (사용자는 'rofnsl'로 적었으나 취소 명단의 실제 계정은 @rofbsl) @dobinworld @myeongdo_official @ggiryuntoday @rice.thief_unit @rofbsl 5개는 팔로우·청소 참여 여부와 무관하게 자동 취소하지 않는 영구 예외."
+    "note": "기존 탑승객(청소 릴스 업로드 2026-12-07 18:00 이전 배정) 중 청소 댓글 미참여 좌석 일괄 취소. 2026-12-08 17:00 이후 신규 탑승 @xx_hyuun.xx(1호차 10A)는 대상 제외. | 2026-12-08 18:14 사용자 지시로 예외 계정 복구: 2호차 15A @rofbsl, 3호차 8A @myeongdo_official 좌석 유지. (사용자는 'rofnsl'로 적었으나 취소 명단의 실제 계정은 @rofbsl) @dobinworld @myeongdo_official @ggiryuntoday @rice.thief_unit @rofbsl 5개는 팔로우·청소 참여 여부와 무관하게 자동 취소하지 않는 영구 예외. 2026-12-13 11:12 사용자 지시로 @ssinyunho973 1호차-2D는 복구되어 이 취소는 철회되었습니다."
   },
   "exempt_accounts": [
     "@dobinworld",
