@@ -78,7 +78,10 @@
     "5호차-5B": "@rrryunnn",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
-    "5호차-8D": "@junu_lifestyle"
+    "5호차-8D": "@junu_lifestyle",
+    "1호차-3A": "@ilkzxx_.y",
+    "4호차-1A": "@seosllo",
+    "2호차-2A": "@rtui_rtiu"
   },
   "processed_comments": [
     {
@@ -3166,6 +3169,101 @@
       "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
       "comment_time_utc": "2026-12-12T13:23:44Z",
       "note": "13화 릴스 댓글(12-12 22:23 KST). 팔로워 111명 전수 대조 명단에 포함 → 팔로우 확인. 희망 5호차 11C가 빈자리라 그대로 배정. 모달 스레드 답글 게시 확인. 2026-12-13 07:30 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@jj.gxxn_love",
+      "text": "5호차 1A",
+      "following": false,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "follow_required",
+      "requested": "5호차 1A",
+      "seat": null,
+      "reply": "@jj.gxxn_love 팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-13T17:35+09:00",
+      "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
+      "comment_time_utc": null,
+      "note": "13화 릴스 댓글(약 6시간 전 ≈ 11:20 KST). 팔로워 115명 명단에 없음 + 팔로워 검색창 'jj.gxxn_love' 결과 없음 → 팔로우 미확인. 좌석 배정 없이 팔로우 안내 스레드 답글만 게시. 희망 5호차 1A는 임의 배정 후보에서 비워 둠. 2026-12-13 17:00 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@seosllo",
+      "text": "4호차 1A @znxyao 얘랑나란히앉게해쥬세요",
+      "following": true,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "seated",
+      "requested": "4호차 1A",
+      "seat": "4호차-1A",
+      "reply": "@seosllo 4호차 1A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-13T17:35+09:00",
+      "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
+      "comment_time_utc": null,
+      "note": "13화 릴스 댓글(약 5시간 전 ≈ 12:20 KST). 팔로워 명단 포함 → 팔로우 확인. 희망 4호차 1A가 빈자리라 그대로 배정. 함께 태그한 @znxyao는 팔로워 아님(좌석 없음) → znxyao의 '저앉을래요' 답글에 팔로우 안내 답글 시도했으나 '댓글을 게시할 수 없습니다' 2회 실패로 미게시. 2026-12-13 17:00 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@rtui_rtiu",
+      "text": "저 바로 사라진 2A 탈래요 / @rtui_rtiu 2호차로다가",
+      "following": true,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "seated_random",
+      "requested": "2호차 아무데나",
+      "seat": "2호차-2A",
+      "reply": "@rtui_rtiu 요청하신 조건에 맞춰 2호차 2A번으로 랜덤 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-13T17:35+09:00",
+      "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
+      "comment_time_utc": null,
+      "note": "13화 릴스 댓글(약 3시간 전 ≈ 14:20 KST) + 같은 스레드 자기 답글 '2호차로다가'. 원래 13화 캡션의 3호차 2A를 가리킨 발언이지만 그 자리는 12-12 20:06 @i63ty4가 이미 배정 → 조건(2호차)에 맞는 창가 빈자리 2호차 2A로 랜덤 배정. 2026-12-13 17:00 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@ilkzxx_.y",
+      "text": "1호차 3A",
+      "following": true,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "seated",
+      "requested": "1호차 3A",
+      "seat": "1호차-3A",
+      "reply": "@ilkzxx_.y 1호차 3A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-13T17:35+09:00",
+      "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
+      "comment_time_utc": null,
+      "note": "13화 릴스 댓글(약 40분 전 ≈ 16:50 KST). 팔로워 명단 포함 → 팔로우 확인. 희망 1호차 3A가 빈자리라 그대로 배정. 2026-12-13 17:00 회차."
+    },
+    {
+      "comment_id": null,
+      "author": "@znxyao",
+      "text": "@seosllo 아개웃겨저요!저앉을래요",
+      "following": false,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "follow_not_confirmed_no_reply",
+      "seat": null,
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/Dg15t5pOso7/",
+      "comment_time_utc": null,
+      "note": "13화 @seosllo 댓글 스레드의 답글(약 5시간 전). 좌석 신청 의사 표시. 팔로워 115명 명단에 없음 → 팔로우 미확인이라 좌석 배정 없음. 팔로우 안내 답글을 멘션('@znxyao')으로 2회 게시 시도했으나 모두 '댓글을 게시할 수 없습니다' 오류로 실패해 답글 없음. 다음 회차에 재확인 필요."
+    },
+    {
+      "comment_id": null,
+      "author": "@lilso1ls",
+      "text": "1호차 2A해주세요",
+      "following": true,
+      "follow_checked_at": "2026-12-13T17:35+09:00",
+      "result": "already_seated_same",
+      "requested": "1호차 2A",
+      "seat": "1호차-2A",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DgzWzAQObAZ/",
+      "comment_time_utc": null,
+      "note": "12화 릴스 숨김 댓글(약 1일 전). 이미 12-12 13:38 관리자 모드로 1호차 2A에 배정된 계정이라 추가 배정·답글 없이 기록만. 2026-12-13 17:00 회차."
     }
   ],
   "notes": [
@@ -3270,7 +3368,8 @@
     "2026-12-12 20:00 회차: 관리자 병합(원격 65석, 17:13 이후 변동 없음). 팔로워 111 표기/110개 렌더 전체 로드·대조 → 배정자 65명 전원 팔로워 명단에 있어 언팔로우 취소 0건. 게시물 17개(13화 Dg15t5pOso7·12화 DgzWzAQObAZ·11화 DgxR6-suId0·10화 DgvriNOhMWB·9화 DgrthhUOZJj·청소 DgpDp9xOfkO·8화 Dgme3Jyu2Bb·7화 Dgj6Ehbu9lh·6화 DghUpuwuaru·5화 Dgew9QDON6n·4화 DgcMad4Owc7·3화 DgZnv93uDLx·2화 DgXTwQiuv_G·탑승안내 DgXILZtuhUW·MRT소개 DgV4oWuOd5t·1화 DgUVRyqORt-) 모달 전수 확인, '댓글 더 읽어들이기'·'숨겨진 댓글 보기' 끝까지 펼침. 미처리 1건 처리 — 13화 @i63ty4 \"내 자리 왜 엎ㅅ어짐 3호차 2A\" → 빈자리 3호차 2A 배정. 13화 @se.4oa20 \"1빠🙌\", 청소 릴스 @esh._629 \"청소\"(좌석 없는 계정)·@funpic.099 \"청소 직원 하고싶어요\", 3화 @kor._.minlife·@sy16_0923 태그/이모지 댓글은 좌석 신청이 아니어서 답글 없이 넘김. 총 66/299석.",
     "2026-12-12 22:00 회차: 팔로워 111명(렌더 110명) 전수 대조 — 좌석 보유자 중 팔로워 아님 없음(언팔 취소 0건). 프로필 그리드 17개 게시물 전부 모달로 열어 댓글 더 읽어들이기·숨겨진 댓글 끝까지 펼쳐 확인 — 20:06 회차 이후 신규 좌석 신청 댓글 없음. 13화 @se.4oa20 \"1빠🙌\"만 비좌석 댓글로 기록. 총 66/299석 유지.",
     "2026-12-13 07:30 회차: 프로필 그리드 17개 게시물 모달 전수 확인(댓글 더 읽어들이기·숨겨진 댓글 펼침). 팔로워 111명 전수 대조 결과 좌석 보유자 66명 전원 팔로우 유지(언팔 취소 0). 신규 댓글 1건 @n.1ouv(13화 '5호차 11c') → 5호차 11C 배정 + 스레드 답글. 나머지 게시물 댓글은 모두 처리 완료 상태.",
-    "2026-12-13 11:12 사용자 지시로 @ssinyunho973 1호차-2D 복구 (총 68/299석)"
+    "2026-12-13 11:12 사용자 지시로 @ssinyunho973 1호차-2D 복구 (총 68/299석)",
+    "2026-12-13 17:00 회차: 팔로워 115명 전수 대조(목록 끝까지 스크롤 115개 수집, 저장 followers-2026-12-13-1700.txt) — 좌석 보유자 68명 전원 팔로우 유지(영구 예외 5계정 포함), 언팔로우 취소 0건. 프로필 그리드 17개 게시물 전부 모달로 열어 '댓글 더 읽어들이기'·'숨겨진 댓글 보기'까지 펼쳐 확인 → 미처리 6건. 신규 배정 3건: @ilkzxx_.y 1호차 3A, @seosllo 4호차 1A, @rtui_rtiu 2호차 2A(2호차 조건 랜덤). 팔로우 미확인 2건은 배정 없이 안내(@jj.gxxn_love 답글 완료, 스레드 답글 @znxyao는 게시 오류로 실패). @lilso1ls는 이미 1호차 2A 보유로 기록만. 총 71/299석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -3717,7 +3816,7 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-13T07:52+09:00",
+  "last_checked": "2026-12-13T17:35+09:00",
   "cleaning_cancelled": {
     "date": "2026-12-08",
     "deadline": "2026-12-08T18:00+09:00",
@@ -3928,10 +4027,10 @@
     "@rofbsl"
   ],
   "followers_checked": {
-    "at": "2026-12-13T07:35+09:00",
-    "count": 111,
-    "rendered": 111,
-    "seat_holders_checked": 66,
+    "at": "2026-12-13T17:07+09:00",
+    "count": 115,
+    "rendered": 115,
+    "seat_holders_checked": 71,
     "unfollow_cancelled": 0
   }
 }
