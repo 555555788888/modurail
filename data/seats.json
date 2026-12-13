@@ -13,7 +13,6 @@
  "seats": {
   "1호차-10A": "@xx_hyuun.xx",
   "1호차-10C": "@jeon.uch",
-  "1호차-11A": "@j_uan0822",
   "1호차-11B": "@kimseongmin3710",
   "1호차-12D": "@dkauan2137",
   "1호차-15A": "@cw_90m",
@@ -41,6 +40,8 @@
   "2호차-13C": "@kimjunyoung08",
   "2호차-15A": "@rofbsl",
   "2호차-15D": "@tra_in5678",
+  "2호차-1A": "@sunday_seoul_blues",
+  "2호차-1B": "@ph._hx",
   "2호차-2A": "@rtui_rtiu",
   "2호차-2B": "@wu1zero",
   "2호차-3D": "@u_sagi_0717",
@@ -83,8 +84,10 @@
   "5호차-5D": "@ys_jun.13",
   "5호차-6A": "@h4xxjxn",
   "5호차-8D": "@junu_lifestyle",
-  "2호차-1A": "@sunday_seoul_blues",
-  "2호차-1B": "@ph._hx"
+  "2호차-5A": "@j.au_n",
+  "2호차-5C": "@bogwon_07",
+  "2호차-5B": "@ju.xn_e.11",
+  "1호차-7A": "@eun_20.13"
  },
  "processed_comments": [
   {
@@ -3575,6 +3578,108 @@
    "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
    "job": "호차별 승무원",
    "job_raw": "호차별 승무원"
+  },
+  {
+   "comment_id": null,
+   "author": "@j.au_n",
+   "text": "보안관",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_new_seat",
+   "seat": "2호차-5A",
+   "reply": "@j.au_n 2호차 5A번 좌석 등록과 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 팔로우를 유지해야 좌석과 지원이 유지돼요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "4호차 4D 보안관",
+   "note": "좌석 없던 팔로워가 직무만 남김 → 캡션 안내대로 빈자리 배정 + 지원 접수."
+  },
+  {
+   "comment_id": null,
+   "author": "@kmqwer_0650",
+   "text": "4호차 4D 보안관",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_existing",
+   "seat": "5호차-15A",
+   "reply": "@kmqwer_0650 5호차 15A번 탑승객님, 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "4호차 4D 보안관"
+  },
+  {
+   "comment_id": null,
+   "author": "@seosllo",
+   "text": "카트직원",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_existing",
+   "seat": "4호차-1A",
+   "reply": "@seosllo 4호차 1A번 탑승객님, 카트직원 지원이 정상적으로 완료되었어요! 🚂 뽑기 발표를 기다려 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "카트직원"
+  },
+  {
+   "comment_id": null,
+   "author": "@hxngxx9",
+   "text": "보안관",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "follow_required",
+   "seat": null,
+   "reply": "@hxngxx9 팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "note": "팔로워 목록(118명)에 없음 → 좌석·지원 미접수."
+  },
+  {
+   "comment_id": null,
+   "author": "@bogwon_07",
+   "text": "보안관",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_new_seat",
+   "seat": "2호차-5C",
+   "reply": "@bogwon_07 2호차 5C번 좌석 등록과 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 팔로우를 유지해야 좌석과 지원이 유지돼요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "4호차 4D 보안관",
+   "note": "5A로 잘못 안내한 답글은 삭제하고 5C로 재게시."
+  },
+  {
+   "comment_id": null,
+   "author": "@ju.xn_e.11",
+   "text": "보안관!",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_new_seat",
+   "seat": "2호차-5B",
+   "reply": "@ju.xn_e.11 2호차 5B번 좌석 등록과 4호차 4D 보안관 지원이 정상적으로 완료되었어요! 🚂 팔로우를 유지해야 좌석과 지원이 유지돼요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "4호차 4D 보안관",
+   "note": "좌석 없던 팔로워가 직무만 남김 → 빈자리 배정 + 지원 접수."
+  },
+  {
+   "comment_id": null,
+   "author": "@eun_20.13",
+   "text": "1호차 7a번 안내방송 승무원",
+   "following": true,
+   "follow_checked_at": "2026-12-14T07:40+09:00",
+   "result": "job_applied_new_seat",
+   "seat": "1호차-7A",
+   "reply": "@eun_20.13 1호차 7A번 좌석 등록과 안내방송 승무원 지원이 정상적으로 완료되었어요! 🚂 팔로우를 유지해야 좌석과 지원이 유지돼요.",
+   "reply_type": "thread",
+   "replied_at": "2026-12-14T07:55+09:00",
+   "post_url": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+   "job": "안내방송 승무원",
+   "note": "희망 좌석 1호차 7A 신청 + 직무 지원."
   }
  ],
  "notes": [
@@ -4124,12 +4229,18 @@
    "author": "@_081610100907",
    "cancelled_at": "2026-12-11T22:12+09:00",
    "note": "2026-12-11 22:00 회차: 팔로워 목록 108명 렌더 전수 대조에서 없음 + 팔로워 검색창 '_081610100907' 검색 결과 없음(계정 자체는 존재/비공개). 언팔로우로 판단해 좌석 취소, 3호차 2A 빈자리 전환."
+  },
+  {
+   "seat": "1호차-11A",
+   "author": "@j_uan0822",
+   "cancelled_at": "2026-12-14T07:40+09:00",
+   "note": "2026-12-14 07:30 회차: 팔로워 118명 전수 대조 결과 @j_uan0822가 팔로워 목록에 없고(검색 결과 없음) 좌석 취소. 1호차 11A 빈자리 전환. 12-13 19:23 공개채용 릴스에 '보안관' 지원 댓글을 남긴 기존 탑승객이었음."
   }
  ],
  "blocked_seats": [
   "4-4D"
  ],
- "last_checked": "2026-12-13T22:27+09:00",
+ "last_checked": "2026-12-14T08:00+09:00",
  "cleaning_cancelled": {
   "date": "2026-12-08",
   "deadline": "2026-12-08T18:00+09:00",
@@ -4340,12 +4451,12 @@
   "@rofbsl"
  ],
  "followers_checked": {
-  "at": "2026-12-13T22:20+09:00",
-  "count": 115,
-  "rendered": 115,
-  "seat_holders_checked": 72,
-  "unfollow_cancelled": 0,
-  "note": "앱이 19:21에 닫혀 20:00·22:00 회차를 놓쳐 22:15에 보충 실행. 팔로워 115명 전수 대조 결과 좌석 보유자 언팔 0명. 19:00 대비 이탈 dkssudskshstndkdi(좌석 없음), 신규 ph._hx."
+  "at": "2026-12-14T07:40+09:00",
+  "count": 118,
+  "rendered": 118,
+  "seat_holders_checked": 74,
+  "unfollow_cancelled": 1,
+  "note": "프로필 팔로워 118명 전수 렌더 대조. @j_uan0822 팔로워 목록·검색 모두 없음 → 좌석 취소. 신규 팔로워 다수 유입(115→118)."
  },
  "job_applications": [
   {
@@ -4578,6 +4689,91 @@
    "comment_time_kst": "2026-12-13T21:00+09:00",
    "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
    "replied_at": "2026-12-13T22:27+09:00"
+  },
+  {
+   "author": "@j.au_n",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관",
+   "status": "applied",
+   "seat": "2호차-5A",
+   "seat_holder": true,
+   "comment_text": "보안관",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@kmqwer_0650",
+   "job": "4호차 4D 보안관",
+   "job_raw": "4호차 4D 보안관",
+   "status": "applied",
+   "seat": "5호차-15A",
+   "seat_holder": true,
+   "comment_text": "4호차 4D 보안관",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@seosllo",
+   "job": "카트직원",
+   "job_raw": "카트직원",
+   "status": "applied",
+   "seat": "4호차-1A",
+   "seat_holder": true,
+   "comment_text": "카트직원",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@bogwon_07",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관",
+   "status": "applied",
+   "seat": "2호차-5C",
+   "seat_holder": true,
+   "comment_text": "보안관",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@ju.xn_e.11",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관!",
+   "status": "applied",
+   "seat": "2호차-5B",
+   "seat_holder": true,
+   "comment_text": "보안관!",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@eun_20.13",
+   "job": "안내방송 승무원",
+   "job_raw": "1호차 7a번 안내방송 승무원",
+   "status": "applied",
+   "seat": "1호차-7A",
+   "seat_holder": true,
+   "comment_text": "1호차 7a번 안내방송 승무원",
+   "comment_time_kst": null,
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-14T07:55+09:00"
+  },
+  {
+   "author": "@j_uan0822",
+   "job": "4호차 4D 보안관",
+   "job_raw": "보안관",
+   "status": "applied",
+   "seat": null,
+   "seat_holder": false,
+   "comment_text": "보안관",
+   "comment_time_kst": "2026-12-13T19:23+09:00",
+   "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+   "replied_at": "2026-12-13T19:25+09:00",
+   "note": "2026-12-14 07:30 언팔로우로 1호차 11A 좌석 취소됨. 지원 기록만 유지."
   }
  ]
 }
