@@ -63,6 +63,7 @@
     ticket: $('.ticket'),
     ticketKind: $('#ticketKind'),
     ticketSeat: $('#ticketSeat'),
+    ticketVipBadge: $('#ticketVipBadge'),
     ticketId: $('#ticketId'),
     ticketDetail: $('#ticketDetail'),
     ticketNote: $('#ticketNote'),
@@ -500,6 +501,7 @@
     if (opts.kind === 'survivor') {
       el.ticket.classList.add('is-survivor');
       el.ticketKind.textContent = 'MODURAIL SURVIVOR TICKET';
+      el.ticketVipBadge.hidden = true;
       el.ticketSeat.textContent = seatNo;
       el.ticketId.textContent = opts.id || (seat && seat.id) || '';
       el.ticketDetail.innerHTML =
@@ -513,6 +515,7 @@
       el.ticket.classList.remove('is-survivor');
       var isVip = Boolean(seat && seat.vip);
       el.ticketKind.textContent = isVip ? 'MODURAIL VIP GOLDEN TICKET #' + (seat.vip.no || 1) : 'MODURAIL BOARDING TICKET';
+      el.ticketVipBadge.hidden = !isVip;
       el.ticketSeat.textContent = seatNo;
       el.ticketId.textContent = (seat && seat.id) || opts.id || '';
       el.ticketDetail.innerHTML =

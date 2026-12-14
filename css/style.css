@@ -693,6 +693,18 @@ ol,ul{list-style:none;}
   opacity:.8;
 }
 .ticket-body{padding:18px 16px 16px;}
+.ticket-hero{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+.ticket-vip-badge{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:6px 11px;border-radius:999px;
+  font-size:12px;font-weight:800;letter-spacing:.04em;
+  color:#FFF7D6;
+  background:linear-gradient(135deg,rgba(245,158,11,.36),rgba(217,119,6,.22));
+  border:1px solid rgba(251,191,36,.75);
+  box-shadow:0 4px 16px rgba(245,158,11,.25);
+  white-space:nowrap;flex-shrink:0;
+}
+.ticket-vip-badge[hidden]{display:none;}
 .ticket-seat{
   font-size:44px;font-weight:800;line-height:1;letter-spacing:-0.045em;
   color:var(--violet-bright);
