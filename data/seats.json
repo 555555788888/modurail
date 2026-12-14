@@ -4879,5 +4879,16 @@
       "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
       "replied_at": "2026-12-14T22:20+09:00"
     }
+  ],
+  "vip_tickets": [
+    {
+      "no": 1,
+      "handle": "cw_90m",
+      "seat": "1호차-15A",
+      "car": 1,
+      "code": "KRNYEG9",
+      "verified_at": "2026-12-15T07:17:00+09:00",
+      "note": "첫 번째 VIP 골든티켓(1/44) 무료후원 인증 완료"
+    }
   ]
 }

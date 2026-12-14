@@ -151,6 +151,14 @@
       if (c && c.author && !c.seat) results.set('author:' + c.author, c.result || '');
     });
 
+    var vipSet = new Map();
+    (raw.vip_tickets || []).forEach(function (v) {
+      if (v && v.seat) {
+        var p = parseSeatKey(v.seat);
+        if (p) vipSet.set(keyOf(p.car, p.num, p.col), v);
+      }
+    });
+
     Object.keys(raw.seats || {}).forEach(function (k) {
       var p = parseSeatKey(k);
       if (!p) return;
@@ -158,11 +166,13 @@
       var id = raw.seats[k];
       var t = times.get(k);
       if (t && t.author && String(t.author).toLowerCase() !== String(id).toLowerCase()) t = null;
+      var vip = vipSet.get(key) || null;
       seats.set(key, {
         id: id,
         at: t ? t.at : null,
         requested: reassigned.get(k) || null,
-        result: results.get(k) || ''
+        result: results.get(k) || '',
+        vip: vip
       });
     });
 
@@ -281,8 +291,11 @@
     var inner = '';
 
     if (info.type === 'taken') {
-      title = car + '호차 ' + label + ' · ' + info.seat.id;
-      inner = '<span class="seat-num">' + label + '</span><span class="seat-id">' + esc(info.seat.id) + '</span>';
+      var isVip = Boolean(info.seat.vip);
+      if (isVip) cls += ' is-vip';
+      title = car + '호차 ' + label + ' · ' + info.seat.id + (isVip ? ' · VIP 골든티켓' : '');
+      inner = (isVip ? '<span class="seat-vip" aria-hidden="true">👑 VIP</span>' : '') +
+        '<span class="seat-num">' + label + '</span><span class="seat-id">' + esc(info.seat.id) + '</span>';
     } else if (info.type === 'hold') {
       title = car + '호차 ' + label + ' · 팔로우 확인 대기';
       inner = '<span class="seat-num">' + label + '</span><span class="seat-id">' + esc(info.id) + '</span>';
@@ -375,7 +388,8 @@
 
   function ovCellHTML(car, r, col) {
     var info = cellInfo(car, r, col);
-    return '<button type="button" class="ov-seat is-' + info.type + '" data-seat="' + info.key +
+    var vipCls = (info.type === 'taken' && info.seat && info.seat.vip) ? ' is-vip' : '';
+    return '<button type="button" class="ov-seat is-' + info.type + vipCls + '" data-seat="' + info.key +
       '" data-type="' + info.type + '" aria-label="' + esc(car + '호차 ' + r + col) + '"></button>';
   }
   function ovLineHTML(car, r) {
@@ -497,14 +511,15 @@
       if (opts.footNote) el.ticketNote.textContent = opts.footNote;
     } else {
       el.ticket.classList.remove('is-survivor');
-      el.ticketKind.textContent = 'MODURAIL BOARDING TICKET';
+      var isVip = Boolean(seat && seat.vip);
+      el.ticketKind.textContent = isVip ? 'MODURAIL VIP GOLDEN TICKET #' + (seat.vip.no || 1) : 'MODURAIL BOARDING TICKET';
       el.ticketSeat.textContent = seatNo;
       el.ticketId.textContent = (seat && seat.id) || opts.id || '';
       el.ticketDetail.innerHTML =
         row('열차 편성', 'MRT-1 · 제' + car + '호차') +
         row('운행 구간', '서울 → 부산') +
         row('배정 일시', (seat && seat.at) ? fmtStamp(seat.at) : '—') +
-        row('상태', '탑승 확정 (팔로우 유지)', true);
+        row('등급', isVip ? '👑 VIP 골든티켓 (추첨권 2배 · 만석 릴스 특별 소개)' : '일반 탑승 확정 (팔로우 유지)', true);
 
       var notes = [];
       if (seat && seat.requested) {

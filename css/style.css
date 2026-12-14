@@ -362,6 +362,19 @@ ol,ul{list-style:none;}
   transition:transform .12s ease, box-shadow .16s ease, border-color .16s ease;
   overflow:hidden;
 }
+.seat.is-vip{
+  border-color:rgba(250,204,21,.85)!important;
+  background:linear-gradient(155deg, rgba(250,204,21,.22), rgba(217,119,6,.14))!important;
+  box-shadow:0 0 12px rgba(250,204,21,.28);
+}
+.seat-vip{
+  font-size:8px;font-weight:800;letter-spacing:.02em;line-height:1;
+  color:#FEF08A;margin-bottom:1px;
+}
+.ov-seat.is-vip{
+  background:linear-gradient(135deg,#FACC15,#D97706)!important;
+  box-shadow:0 0 6px rgba(250,204,21,.6);
+}
 .seat-num{font-size:12.5px;font-weight:800;letter-spacing:-0.02em;line-height:1;font-variant-numeric:tabular-nums;}
 .seat-id{
   width:100%;

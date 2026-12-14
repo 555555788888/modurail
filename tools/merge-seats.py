@@ -14,6 +14,8 @@
   4. 한 아이디가 두 좌석 이상을 가지면 원격에 있는 좌석을 남기고 나머지를 취소한다. (1계정 1좌석)
   5. blocked_seats 에 들어 있는 좌석은 비운다. (4호차 4D 등)
   6. processed_comments · cancellations · reserved_seats · blocked_seats · notes · pending_comments 는 합집합.
+  7. 지금 그 좌석을 같은 아이디가 쓰고 있으면 '청소 미참여' 취소 기록은 철회된 것으로 보고 버린다.
+     (예외 계정 복구처럼 취소를 되돌린 좌석을, 아직 갱신되지 않은 원격 사본의 취소 기록이 다시 넣지 않게)
 """
 import json
 import re
@@ -57,7 +59,7 @@ def merge(local, remote):
     """local 을 기준으로 remote 를 합친 새 dict 를 돌려준다."""
     out = json.loads(json.dumps(local))  # deep copy
     stats = {'remote_only': [], 'conflicts': [], 'dup_handles': [], 'cleared_blocked': [],
-             'cancelled_kept': [], 'comments_added': 0}
+             'cancelled_kept': [], 'comments_added': 0, 'cancellations_reverted': 0}
     if not isinstance(remote, dict):
         remote = {}
 
@@ -171,7 +173,16 @@ def merge(local, remote):
         if k not in have:
             have.add(k)
             local_cancel.append(c)
-    out['cancellations'] = local_cancel
+    # 이미 철회된 취소 기록은 버린다 — 같은 좌석을 지금 같은 아이디가 쓰고 있으면 취소가 아니다.
+    # (원격 사본이 아직 옛 취소 기록을 갖고 있어도 예외 복구 좌석을 다시 취소로 만들지 않는다)
+    def reverted(c):
+        nk = norm_seat(c.get('seat'))
+        return (c.get('reason') == 'cleaning_no_comment' and nk in merged
+                and norm_handle(c.get('passenger')) == norm_handle(merged.get(nk)))
+
+    kept_cancel = [c for c in local_cancel if not reverted(c)]
+    stats['cancellations_reverted'] = len(local_cancel) - len(kept_cancel)
+    out['cancellations'] = kept_cancel
 
     # notes · pending_comments · unfollow_cancelled — 문자열 합집합(순서 유지)
     for field in ('notes', 'pending_comments', 'unfollow_cancelled'):
@@ -228,6 +239,8 @@ def main():
         print('  · 배정 불가 좌석 비움: %s (%s)' % (seat_label(k), v))
     for k, v in s['cancelled_kept']:
         print('  · 취소된 좌석이라 되살리지 않음: %s (%s)' % (seat_label(k), v))
+    if s['cancellations_reverted']:
+        print('  · 철회된 청소 취소 기록 %d건 제거' % s['cancellations_reverted'])
     if s['comments_added']:
         print('  · 원격 처리기록 %d건 합침' % s['comments_added'])
     return 0
