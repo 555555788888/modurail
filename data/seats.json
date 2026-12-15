@@ -89,7 +89,8 @@
     "5호차-5B": "@rrryunnn",
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
-    "5호차-8D": "@junu_lifestyle"
+    "5호차-8D": "@junu_lifestyle",
+    "5호차-9C": "@xogml0616"
   },
   "processed_comments": [
     {
@@ -3747,6 +3748,15 @@
       "seat": "3호차-5A",
       "job": "호차별 승무원",
       "replied_at": "2026-12-14T22:20+09:00"
+    },
+    {
+      "user": "@xogml0616",
+      "post": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+      "comment": "호차별 승무원",
+      "result": "assigned_and_job_applied",
+      "seat": "5-9C",
+      "role": "호차별 승무원",
+      "processed_at": "2026-12-16T07:33:00+09:00"
     }
   ],
   "notes": [
@@ -4879,6 +4889,14 @@
       "comment_time_kst": "2026-12-14T20:10+09:00",
       "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
       "replied_at": "2026-12-14T22:20+09:00"
+    },
+    {
+      "user": "@xogml0616",
+      "role": "호차별 승무원",
+      "seat": "5-9C",
+      "comment": "호차별 승무원",
+      "post": "https://www.instagram.com/p/Dg4nSCSu6jv/",
+      "applied_at": "2026-12-16T07:33:00+09:00"
     }
   ],
   "vip_tickets": [
