@@ -88,7 +88,8 @@
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle",
-    "5호차-9C": "@xogml0616"
+    "5호차-9C": "@xogml0616",
+    "3호차-8C": "@uemllos"
   },
   "processed_comments": [
     {
@@ -3755,6 +3756,15 @@
       "seat": "5-9C",
       "role": "호차별 승무원",
       "processed_at": "2026-12-16T07:33:00+09:00"
+    },
+    {
+      "author": "@uemllos",
+      "text": "카트직원",
+      "following": true,
+      "result": "job_applied_with_seat",
+      "seat": "3호차-8C",
+      "job": "카트직원",
+      "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/"
     }
   ],
   "notes": [
@@ -4909,6 +4919,17 @@
       "comment": "호차별 승무원",
       "post": "https://www.instagram.com/p/Dg4nSCSu6jv/",
       "applied_at": "2026-12-16T07:33:00+09:00"
+    },
+    {
+      "author": "@uemllos",
+      "job": "카트직원",
+      "job_raw": "카트직원",
+      "status": "applied",
+      "seat": "3호차-8C",
+      "seat_holder": false,
+      "comment_text": "카트직원",
+      "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/",
+      "note": "2026-12-17 전체 댓글 대조 중 누락 확인 후 빈자리 랜덤 배정 및 카트직원 지원 접수"
     }
   ],
   "vip_tickets": [
