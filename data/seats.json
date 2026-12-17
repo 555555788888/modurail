@@ -44,7 +44,6 @@
     "2호차-1A": "@sunday_seoul_blues",
     "2호차-1B": "@ph._hx",
     "2호차-2A": "@rtui_rtiu",
-    "2호차-2B": "@wu1zero",
     "2호차-3D": "@u_sagi_0717",
     "2호차-4A": "@kim_jin_young_10",
     "2호차-4D": "@gyul1._.1",
@@ -63,6 +62,7 @@
     "3호차-3D": "@h3e.won",
     "3호차-5A": "@hamxm1n",
     "3호차-8A": "@myeongdo_official",
+    "3호차-8C": "@uemllos",
     "3호차-9A": "@chaeriend12",
     "3호차-9D": "@423__locked",
     "4호차-12A": "@ggiryuntoday",
@@ -88,8 +88,7 @@
     "5호차-5D": "@ys_jun.13",
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle",
-    "5호차-9C": "@xogml0616",
-    "3호차-8C": "@uemllos"
+    "5호차-9C": "@xogml0616"
   },
   "processed_comments": [
     {
@@ -3765,6 +3764,19 @@
       "seat": "3호차-8C",
       "job": "카트직원",
       "post_url": "https://www.instagram.com/reel/Dg4nSCSu6jv/"
+    },
+    {
+      "comment_id": null,
+      "author": "@hamxm1n",
+      "text": "아 보안관하고 싶엇는데",
+      "following": true,
+      "follow_checked_at": "2026-12-17T20:10+09:00",
+      "result": "skipped_reaction",
+      "seat": "3호차-5A",
+      "reply": null,
+      "reply_type": null,
+      "note": "2026-12-17 18:05 1기 채용 추첨 결과 릴스 댓글. 좌석·직무 신청이 아닌 아쉬움 표현이라 답글 없이 건너뜀(기존 호차별 승무원 합격자).",
+      "post_url": "https://www.instagram.com/p/DhC0EygO6XO/"
     }
   ],
   "notes": [
@@ -4334,12 +4346,18 @@
       "author": "@seosllo",
       "cancelled_at": "2026-12-17T08:00+09:00",
       "note": "2026-12-17 07:30 회차: 팔로워 121명 전수 렌더 대조(저장 followers-2026-12-17-0730.txt) 결과 @seosllo가 팔로워 명단에 없고 팔로워 검색창에서도 검색되지 않아 언팔로우로 판단해 좌석 취소. 4호차-1A 빈자리 전환."
+    },
+    {
+      "seat": "2호차-2B",
+      "author": "@wu1zero",
+      "cancelled_at": "2026-12-17T20:05+09:00",
+      "note": "2026-12-17 20:00 회차: 팔로워 120명 전수 렌더 대조(저장 followers-2026-12-17-2000.txt) 및 팔로워 검색창 검색 결과 없음 → 언팔로우로 판단해 좌석 취소. 2호차-2B 빈자리 전환."
     }
   ],
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-17T08:00+09:00",
+  "last_checked": "2026-12-17T20:12+09:00",
   "cleaning_cancelled": {
     "date": "2026-12-08",
     "deadline": "2026-12-08T18:00+09:00",
@@ -4943,7 +4961,7 @@
       "note": "첫 번째 VIP 골든티켓(1/44) 무료후원 인증 완료"
     }
   ],
-  "updated_at": "2026-12-17T08:00+09:00",
+  "updated_at": "2026-12-17T20:12+09:00",
   "staff_members": [
     {
       "handle": "@ilkzxx_.y",
