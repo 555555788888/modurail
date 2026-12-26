@@ -1,6 +1,6 @@
 /* =========================================================
-   모두레일 MRT-1 · app.js
-   데이터: ./data/seats.json (정기 배정 07:30 · 17:00 · 20:00 · 22:00, 그 사이에도 수시 반영)
+   모두레일 MRT-1 · app.js — 시즌 1 부산 완주 & 명예의 전당 에디션
+   데이터: ./data/seats.json (2026-12-26 시즌 1 부산역 최종 도착 · 91명 완주)
    ========================================================= */
 (function () {
   'use strict';
@@ -10,6 +10,8 @@
   var ROWS = 15;
   var TOTAL_SEATS = 300;
   var FAMILY_CAR = 4;
+  var POSTMAN_KEY = '4-4D'; // 타로 우체국 우체부 지정석 (blocked_seats 표기는 그대로 두고 화면에서만 특별 좌석으로 그린다)
+  var FINALE_DATE = '2026.12.26';
   // 가족석 안내용 미니 아이콘 — 마주 보는 4석 + 가운데 테이블 (이모지 대신 SVG로 어느 기기에서나 같게 보이게)
   var FAM_ICON = '<svg class="fam-icon" viewBox="0 0 18 14" aria-hidden="true">' +
     '<rect x="1" y="1" width="7" height="4.4" rx="1.2"/>' +
@@ -24,29 +26,34 @@
   var state = {
     car: 1,
     mode: 'single',        // single | overview
-    view: 'seats',         // seats | hall
+    view: 'hall',          // hall(기본) | seats
     data: null,
-    seats: new Map(),      // "1-1A" -> { id, at, note, reassigned }
+    seats: new Map(),      // "1-1A" -> { id, at, note, reassigned, vip, staff }
     reserved: new Map(),   // "1-4D" -> id
     blocked: new Set(),    // "4-4D"
     hall: null,
     loadedAt: null,
-    lastFocused: null
+    lastFocused: null,
+    openKey: null
   };
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
   var el = {
-    fameBtn: $('#fameBtn'),
+    tabHall: $('#tabHall'),
+    tabSeats: $('#tabSeats'),
+    hallCount: $('#hallCount'),
+    hallCountBig: $('#hallCountBig'),
+    hallRuleCount: $('#hallRuleCount'),
     viewSeats: $('#viewSeats'),
     viewHall: $('#viewHall'),
     statAssigned: $('#statAssigned'),
-    statTotal: $('#statTotal'),
-    statRemain: $('#statRemain'),
+    finaleNotice: $('#finaleNotice'),
+    recordCount: $('#recordCount'),
+    recordCount2: $('#recordCount2'),
     progressBar: $('#progressBar'),
     progressFill: $('#progressFill'),
-    nextUpdate: $('#nextUpdate'),
     lastUpdated: $('#lastUpdated'),
     searchForm: $('#searchForm'),
     searchInput: $('#searchInput'),
@@ -69,6 +76,9 @@
     ticketDetail: $('#ticketDetail'),
     ticketNote: $('#ticketNote'),
     ticketCopy: $('#ticketCopy'),
+    letterModal: $('#letterModal'),
+    letter: $('.letter'),
+    letterCount: $('#letterCount'),
     toast: $('#toast')
   };
 
@@ -93,32 +103,13 @@
     return { car: Number(m[1]), num: m[2], col: m[3].toUpperCase() };
   }
   function keyOf(car, num, col) { return car + '-' + num + col; }
-
-  function kstNow() {
-    return new Date(Date.now() + 9 * 3600 * 1000); // getUTC* 로 KST 벽시계를 읽는다
-  }
-  var UPDATE_SLOTS = [[7, 30], [17, 0], [20, 0], [22, 0]]; // 정기 배정: 오전 7시 30분 · 오후 5시 · 저녁 8시 · 밤 10시 (그 사이 수시 반영)
-  function nextUpdateText() {
-    var k = kstNow();
-    var nowMin = k.getUTCHours() * 60 + k.getUTCMinutes();
-    var slot = null;
-    for (var i = 0; i < UPDATE_SLOTS.length; i++) {
-      if (UPDATE_SLOTS[i][0] * 60 + UPDATE_SLOTS[i][1] > nowMin) { slot = UPDATE_SLOTS[i]; break; }
-    }
-    var day = '오늘';
-    if (slot === null) { slot = UPDATE_SLOTS[0]; day = '내일'; }
-    var slotMin = slot[0] * 60 + slot[1];
-    var label = day + ' ' + pad(slot[0]) + ':' + pad(slot[1]);
-    var minsLeft = (slotMin - nowMin + 1440) % 1440;
-    var near = '';
-    if (minsLeft <= 60) {
-      near = ' · 약 ' + minsLeft + '분 뒤';
-    } else {
-      var lh = Math.floor(minsLeft / 60);
-      var lm = minsLeft % 60;
-      near = ' · 약 ' + (lm > 0 ? lh + '시간 ' + lm + '분 뒤' : lh + '시간 뒤');
-    }
-    return '다음 갱신 ' + label + near;
+  function seatSortKey(key) {
+    var p = String(key).split('-');
+    var car = Number(p[0]) || 0;
+    var m = String(p[1] || '').match(/^(\d+)([A-Da-d])$/);
+    var num = m ? Number(m[1]) : 0;
+    var col = m ? m[2].toUpperCase().charCodeAt(0) - 65 : 0;
+    return car * 100000 + num * 10 + col;
   }
 
   var toastTimer = null;
@@ -240,32 +231,37 @@
   }
 
   function fetchHall() {
-    return fetch('./data/hall-of-fame.json?t=' + Date.now(), { cache: 'no-store' })
+    return fetch(HALL_URL + '?t=' + Date.now(), { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) { state.hall = j || null; })
       .catch(function () { state.hall = null; })
       .then(function () { if (state.view === 'hall') renderHall(); });
   }
 
-  /* ---------------- 상단 요약 ---------------- */
+  /* ---------------- 상단 요약 (시즌 1 완주) ---------------- */
   function renderSummary() {
     var assigned = state.seats.size;
-    var total = TOTAL_SEATS - state.blocked.size; // 299 (4-4D 제외)
-    var remain = Math.max(0, total - assigned);
-    el.statAssigned.textContent = assigned;
-    el.statTotal.textContent = total;
-    el.statRemain.textContent = remain;
 
-    var pct = total ? Math.round((assigned / total) * 100) : 0;
-    el.progressFill.style.width = Math.max(1.5, pct) + '%';
-    el.progressBar.setAttribute('aria-valuenow', String(pct));
-    el.progressBar.setAttribute('aria-valuetext', assigned + '석 / ' + total + '석 배정');
+    if (el.statAssigned) el.statAssigned.textContent = assigned;
+    if (el.progressFill) el.progressFill.style.width = '100%';
+    if (el.progressBar) {
+      el.progressBar.setAttribute('aria-valuenow', '100');
+      el.progressBar.setAttribute('aria-valuetext', assigned + '명 완주 · 시즌 1 완료');
+    }
+    if (el.finaleNotice) {
+      el.finaleNotice.textContent = '서울역 출발 → 부산역 최종 도착 · ' + assigned + '명 전원 명예의 전당 등재';
+    }
+    if (el.recordCount) el.recordCount.textContent = assigned;
+    if (el.recordCount2) el.recordCount2.textContent = assigned;
+    if (el.hallCount) el.hallCount.textContent = assigned;
+    if (el.hallCountBig) el.hallCountBig.textContent = assigned;
+    if (el.hallRuleCount) el.hallRuleCount.textContent = assigned;
+    if (el.letterCount) el.letterCount.textContent = assigned;
 
     var stamp = state.lastModified
       ? fmtKstDate(state.lastModified)
       : (state.loadedAt ? fmtKstDate(state.loadedAt) + ' (불러온 시각)' : '—');
-    el.lastUpdated.textContent = stamp;
-    el.nextUpdate.textContent = nextUpdateText();
+    if (el.lastUpdated) el.lastUpdated.textContent = stamp;
   }
 
   // Date 객체를 KST 벽시계로 "YYYY.MM.DD HH:mm"
@@ -289,6 +285,7 @@
   /* ---------------- 좌석 셀 ---------------- */
   function cellInfo(car, num, col) {
     var key = keyOf(car, num, col);
+    if (key === POSTMAN_KEY) return { key: key, type: 'postman' };
     if (state.blocked.has(key)) return { key: key, type: 'blocked' };
     if (state.seats.has(key)) return { key: key, type: 'taken', seat: state.seats.get(key) };
     if (state.reserved.has(key)) return { key: key, type: 'hold', id: state.reserved.get(key) };
@@ -323,6 +320,10 @@
     } else if (info.type === 'hold') {
       title = car + '호차 ' + label + ' · 팔로우 확인 대기';
       inner = '<span class="seat-num">' + label + '</span><span class="seat-id">' + esc(info.id) + '</span>';
+    } else if (info.type === 'postman') {
+      title = '4호차 ' + label + ' · 타로 우체국 우체부 지정석 · 눌러서 마지막 편지 보기';
+      inner = '<span class="seat-postman-tag" aria-hidden="true">✉</span>' +
+        '<span class="seat-num">' + label + ' · 우체부</span>';
     } else if (info.type === 'blocked') {
       title = car + '호차 ' + label + ' · 배정 불가';
       inner = '<span class="seat-icon" aria-hidden="true">🔒</span><span class="seat-num">' + label + '</span>';
@@ -405,16 +406,19 @@
         '<div class="rows">' + (family ? familyRowsHTML(car) : plainRowsHTML(car)) + '</div>' +
         (family
           ? '<p class="fam-note"><span>같은 블록은 테이블을 사이에 두고 마주 보는 4인 가족석이에요</span>' +
-            '<span>15A~15D는 단독 줄이에요</span></p>'
+            '<span>15A~15D는 단독 줄이에요 · 4D는 타로 우체국 우체부 지정석이에요</span></p>'
           : '') +
       '</div>';
   }
 
   function ovCellHTML(car, r, col) {
     var info = cellInfo(car, r, col);
-    var vipCls = (info.type === 'taken' && info.seat && info.seat.vip) ? ' is-vip' : '';
-    return '<button type="button" class="ov-seat is-' + info.type + vipCls + '" data-seat="' + info.key +
-      '" data-type="' + info.type + '" aria-label="' + esc(car + '호차 ' + r + col) + '"></button>';
+    var extra = '';
+    if (info.type === 'postman') extra = ' is-postman';
+    else if (info.type === 'taken' && info.seat && info.seat.vip) extra = ' is-vip';
+    var lbl = car + '호차 ' + r + col + (info.type === 'postman' ? ' 우체부 지정석' : '');
+    return '<button type="button" class="ov-seat is-' + info.type + extra + '" data-seat="' + info.key +
+      '" data-type="' + info.type + '" aria-label="' + esc(lbl) + '"></button>';
   }
   function ovLineHTML(car, r) {
     return '<div class="ov-line">' + COLS.map(function (c) { return ovCellHTML(car, r, c); }).join('') + '</div>';
@@ -456,39 +460,79 @@
     el.seatBody.innerHTML =
       '<div class="overview">' + cards + '</div>' +
       '<div class="ov-legend">' +
-        '<span><i class="ovk ovk-taken"></i>배정 완료</span><span><i class="ovk ovk-open"></i>선택 가능</span><span><i class="ovk ovk-blocked"></i>배정 불가</span>' +
+        '<span><i class="ovk ovk-taken"></i>배정 완료</span><span><i class="ovk ovk-open"></i>선택 가능</span><span><i class="ovk ovk-postman"></i>우체부 지정석</span>' +
       '</div>';
   }
 
-  /* ---------------- 명예의 전당 ---------------- */
-  function riderCardHTML(key, id, note, cta) {
+  /* ---------------- 명예의 전당 (91명 전원 · seats.json 기준) ---------------- */
+  function hallExtras() {
+    var map = {};
+    ((state.hall && state.hall.survivors) || []).forEach(function (s) {
+      if (!s) return;
+      var key = s.seat || ('1-' + (s.seat_no || ''));
+      var p = parseSeatKey(key);
+      if (p) key = keyOf(p.car, p.num, p.col);
+      if (!key) return;
+      map[key] = s.note || (s.arrived_at ? fmtStamp(s.arrived_at) + ' 부산 도착' : '부산역 완주');
+    });
+    return map;
+  }
+
+  function riderCardHTML(key, info) {
     var p = key.split('-');
-    var seatNo = p[1];
-    return '<button type="button" class="rider" data-rider="' + esc(key) + '">' +
-      '<span class="rider-seat">' + esc(seatNo) + '</span>' +
-      '<span class="rider-main"><span class="rider-id">' + esc(id) + '</span>' +
-        '<span class="rider-note">' + esc(note) + '</span></span>' +
-      '<span class="rider-cta">' + esc(cta || '티켓') + ' ›</span>' +
-      '</button>';
+    var car = p[0], seatNo = p[1];
+    var isVip = Boolean(info.vip);
+    var isStaff = Boolean(info.staff);
+    var badges = '';
+    if (isVip) badges += '<span class="rider-badge is-vip">👑 VIP</span>';
+    if (isStaff) badges += '<span class="rider-badge is-staff">🎖️ 직원</span>';
+    var note = info.extraNote || (isStaff ? '1기 ' + info.staff.role + ' · 부산역 완주' : '🏁 부산역 완주');
+    var aria = car + '호차 ' + seatNo + ' ' + info.id + (isVip ? ' VIP' : '') + (isStaff ? ' 직원' : '') + ' 골드 탑승권 보기';
+    return '<button type="button" class="rider" data-rider="' + esc(key) + '" aria-label="' + esc(aria) + '">' +
+      '<span class="rider-seat"><small>' + esc(car) + '호차</small><b>' + esc(seatNo) + '</b></span>' +
+      '<span class="rider-main">' +
+        '<span class="rider-top"><span class="rider-id">' + esc(info.id) + '</span>' + badges + '</span>' +
+        '<span class="rider-note">' + esc(note) + '</span>' +
+      '</span>' +
+      '<span class="rider-cta">골드 티켓 ›</span>' +
+    '</button>';
   }
 
   function renderHall() {
-    var survivors = (state.hall && state.hall.survivors) || [];
+    var list = [];
+    var extras = hallExtras();
+    state.seats.forEach(function (v, key) {
+      list.push({ key: key, id: v.id, vip: v.vip, staff: v.staff, extraNote: extras[key] || null });
+    });
 
-    if (survivors.length) {
-      el.hallSurvivors.innerHTML = survivors.map(function (s, i) {
-        return riderCardHTML(s.seat || ('1-' + (s.seat_no || '')), s.id || s.handle,
-          s.note || (s.arrived_at ? fmtStamp(s.arrived_at) + ' 부산 도착' : '부산 종착역 완주'),
-          '생존 티켓');
-      }).join('');
-    } else {
-      el.hallSurvivors.innerHTML =
-        '<div class="hall-empty">' +
-          '<div class="hall-empty-icon" aria-hidden="true">🚉</div>' +
-          '<p class="hall-empty-title">아직 등재된 완주자가 없어요</p>' +
-          '<p class="hall-empty-desc">시즌 1이 부산 종착역에 닿는 순간,<br>그때까지 자리를 지킨 탑승자가 이곳에 등재돼요.</p>' +
-        '</div>';
+    if (!list.length) {
+      if (!state.loadedAt) {
+        el.hallSurvivors.innerHTML = '<div class="hall-loading">완주자 명단을 불러오는 중…</div>';
+      } else {
+        el.hallSurvivors.innerHTML =
+          '<div class="hall-empty">' +
+            '<div class="hall-empty-icon" aria-hidden="true">🚉</div>' +
+            '<p class="hall-empty-title">아직 등재된 완주자가 없어요</p>' +
+            '<p class="hall-empty-desc">시즌 1이 부산 종착역에 닿는 순간,<br>그때까지 자리를 지킨 탑승자가 이곳에 등재돼요.</p>' +
+          '</div>';
+      }
+      return;
     }
+
+    list.sort(function (a, b) { return seatSortKey(a.key) - seatSortKey(b.key); });
+
+    el.hallSurvivors.innerHTML = CARS.map(function (car) {
+      var rows = list.filter(function (x) { return Number(x.key.split('-')[0]) === car; });
+      if (!rows.length) return '';
+      return '<section class="hall-group" aria-label="' + car + '호차 완주자 ' + rows.length + '명">' +
+        '<div class="hall-group-head">' +
+          '<span class="hall-group-name">' + car + '호차</span>' +
+          '<span class="hall-group-count">' + rows.length + '명</span>' +
+          (car === FAMILY_CAR ? '<span class="hall-group-tag">마주 보는 가족석</span>' : '') +
+        '</div>' +
+        '<div class="hall-list">' + rows.map(function (r) { return riderCardHTML(r.key, r); }).join('') + '</div>' +
+      '</section>';
+    }).join('');
   }
 
   /* ---------------- 전체 렌더 ---------------- */
@@ -500,69 +544,64 @@
   }
 
   function renderError(err) {
-    el.seatBody.innerHTML =
-      '<div class="error-box">' +
-        '<p class="error-title">좌석 데이터를 불러오지 못했어요</p>' +
-        '<p class="error-desc">' + (location.protocol === 'file:'
-          ? '파일을 직접 열면 데이터를 읽을 수 없어요.<br>폴더에서 <b>python3 -m http.server</b> 로 열거나<br>GitHub Pages 주소로 접속해 주세요.'
-          : '잠시 뒤 다시 시도해 주세요. 계속 안 되면 잠시 후 새로고침해 주세요.') + '</p>' +
-        '<button type="button" class="retry-btn" id="retryBtn">다시 불러오기</button>' +
+    var desc = location.protocol === 'file:'
+      ? '파일을 직접 열면 데이터를 읽을 수 없어요.<br>폴더에서 <b>python3 -m http.server</b> 로 열거나<br>GitHub Pages 주소로 접속해 주세요.'
+      : '잠시 뒤 다시 시도해 주세요. 계속 안 되면 잠시 후 새로고침해 주세요.';
+    var box = '<div class="error-box">' +
+      '<p class="error-title">좌석 데이터를 불러오지 못했어요</p>' +
+      '<p class="error-desc">' + desc + '</p>' +
+      '<button type="button" class="retry-btn">다시 불러오기</button>' +
       '</div>';
-    var btn = $('#retryBtn');
-    if (btn) btn.addEventListener('click', function () { loadData(); });
-    el.lastUpdated.textContent = '불러오기 실패';
+    el.seatBody.innerHTML = box;
+    if (el.hallSurvivors) el.hallSurvivors.innerHTML = box;
+    $$('.retry-btn').forEach(function (b) {
+      b.addEventListener('click', function () { loadData(); });
+    });
+    if (el.lastUpdated) el.lastUpdated.textContent = '불러오기 실패';
     console.warn('[modurail] seats.json load failed:', err);
   }
 
-  /* ---------------- 티켓 모달 ---------------- */
+  /* ---------------- 티켓 모달 (시즌 1 완주 골드 탑승권) ---------------- */
   function openTicket(opts) {
     var key = opts.key;
     var p = key.split('-');
     var car = p[0], seatNo = p[1];
     var seat = state.seats.get(key);
+    var isVip = Boolean(seat && seat.vip);
+    var isStaff = Boolean(seat && seat.staff);
 
-    if (opts.kind === 'survivor') {
-      el.ticket.classList.add('is-survivor');
-      el.ticketKind.textContent = 'MODURAIL SURVIVOR TICKET';
-      el.ticketVipBadge.hidden = true;
-      if (el.ticketStaffBadge) el.ticketStaffBadge.hidden = true;
-      el.ticketSeat.textContent = seatNo;
-      el.ticketId.textContent = opts.id || (seat && seat.id) || '';
-      el.ticketDetail.innerHTML =
-        row('열차 편성', 'MRT-1 · 제' + car + '호차') +
-        row('운행 구간', '서울 → 부산') +
-        row('도착 일자', opts.arrivedAt ? fmtStamp(opts.arrivedAt) : '—') +
-        row('비고', opts.note || '무사 완주', true);
-      el.ticketNote.hidden = !opts.footNote;
-      if (opts.footNote) el.ticketNote.textContent = opts.footNote;
-    } else {
-      el.ticket.classList.remove('is-survivor');
-      var isVip = Boolean(seat && seat.vip);
-      var isStaff = Boolean(seat && seat.staff);
-      el.ticketKind.textContent = isVip ? 'MODURAIL VIP GOLDEN TICKET #' + (seat.vip.no || 1) : (isStaff ? 'MODURAIL STAFF BOARDING TICKET' : 'MODURAIL BOARDING TICKET');
-      el.ticketVipBadge.hidden = !isVip;
-      if (el.ticketStaffBadge) {
-        el.ticketStaffBadge.hidden = !isStaff;
-        if (isStaff) el.ticketStaffBadge.textContent = '🎖️ ' + seat.staff.role;
-      }
-      el.ticketSeat.textContent = seatNo;
-      el.ticketId.textContent = (seat && seat.id) || opts.id || '';
-      el.ticketDetail.innerHTML =
-        row('열차 편성', 'MRT-1 · 제' + car + '호차') +
-        row('운행 구간', '서울 → 부산') +
-        row('배정 일시', (seat && seat.at) ? fmtStamp(seat.at) : '—') +
-        (isStaff ? row('직원 직무', '🎖️ 1기 ' + seat.staff.role, true) : '') +
-        row('등급', isVip ? '👑 VIP 골든티켓 (추첨권 2배 · 만석 릴스 특별 소개)' : (isStaff ? '🎖️ 1기 공식 직원 (팔로우 유지)' : '일반 탑승 확정 (팔로우 유지)'), true);
+    el.ticket.classList.add('is-finale');
+    el.ticketKind.textContent = isVip
+      ? 'MODURAIL VIP GOLDEN TICKET #' + ((seat.vip && seat.vip.no) || 1)
+      : (isStaff ? 'MODURAIL STAFF BOARDING TICKET' : 'MODURAIL SEASON 1 FINALE TICKET');
 
-      var notes = [];
-      if (seat && seat.requested) {
-        notes.push('희망하신 ' + seat.requested + ' 대신 빈자리로 배정됐어요.');
-      }
-      if (opts.note) notes.push(opts.note);
-      if (!seat || !seat.at) notes.push('배정 시각은 좌석표 기록에 없어 표시하지 못했어요.');
-      el.ticketNote.hidden = !notes.length;
-      el.ticketNote.textContent = notes.join(' ');
+    el.ticketVipBadge.hidden = !isVip;
+    if (el.ticketStaffBadge) {
+      el.ticketStaffBadge.hidden = !isStaff;
+      if (isStaff) el.ticketStaffBadge.textContent = '🎖️ ' + seat.staff.role;
     }
+
+    el.ticketSeat.textContent = seatNo;
+    el.ticketId.textContent = (seat && seat.id) || opts.id || '';
+
+    var rank = isVip
+      ? '👑 VIP 골든티켓 · 시즌 1 완주'
+      : (isStaff ? '🎖️ 1기 공식 직원 · 시즌 1 완주' : '🏆 시즌 1 완주 탑승자 · 명예의 전당 등재');
+
+    el.ticketDetail.innerHTML =
+      row('열차 편성', 'MRT-1 · 제' + car + '호차') +
+      row('운행 구간', '서울역 → 부산역') +
+      row('배정 일시', (seat && seat.at) ? fmtStamp(seat.at) : '—') +
+      row('완주 일자', FINALE_DATE + ' · 부산역 최종 도착') +
+      (isStaff ? row('직원 직무', '🎖️ 1기 ' + seat.staff.role, true) : '') +
+      row('등급', rank, true);
+
+    var notes = [];
+    if (seat && seat.requested) notes.push('희망하신 ' + seat.requested + ' 대신 빈자리로 배정됐어요.');
+    if (opts.note) notes.push(opts.note);
+    if (!seat || !seat.at) notes.push('배정 시각은 좌석표 기록에 없어 표시하지 못했어요.');
+    el.ticketNote.hidden = !notes.length;
+    el.ticketNote.textContent = notes.join(' ');
 
     el.modal.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -583,6 +622,24 @@
       history.replaceState(null, '', location.pathname + location.search);
     }
     state.openKey = null;
+    if (state.lastFocused && state.lastFocused.focus) state.lastFocused.focus();
+  }
+
+  /* ---------------- 타로 우체국 우체부의 마지막 편지 ---------------- */
+  function openPostmanLetter() {
+    state.lastFocused = document.activeElement;
+    el.letterModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    el.letter.focus();
+    history.replaceState(null, '', '#letter');
+  }
+
+  function closePostmanLetter() {
+    el.letterModal.hidden = true;
+    document.body.style.overflow = '';
+    if (location.hash === '#letter') {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
     if (state.lastFocused && state.lastFocused.focus) state.lastFocused.focus();
   }
 
@@ -616,20 +673,22 @@
     var label = p[1];
 
     if (type === 'taken') {
-      openTicket({ key: key, kind: 'boarding' });
+      openTicket({ key: key, kind: 'finale' });
+    } else if (type === 'postman') {
+      openPostmanLetter();
     } else if (type === 'hold') {
       toast(p[0] + '호차 ' + label + ' 자리는 팔로우 확인을 기다리는 중이에요');
     } else if (type === 'blocked') {
-      toast('4호차 4D 자리는 이유를 모르겠지만 배정할 수 없어요');
+      toast(p[0] + '호차 ' + label + ' 자리는 배정할 수 없는 자리예요');
     } else {
-      toast(p[0] + '호차 ' + label + ' 자리는 비어 있어요 · 인스타 댓글로 신청해 주세요');
+      toast(p[0] + '호차 ' + label + ' 자리는 비어 있어요 · 시즌 1 운행이 끝나 새 배정은 없어요');
     }
   }
 
   /* ---------------- 검색 ---------------- */
-  function searchId(raw) {
+  function findPassenger(raw) {
     var q = String(raw || '').trim().replace(/^@+/, '').toLowerCase();
-    if (!q) { toast('아이디를 입력해 주세요'); return; }
+    if (!q) return { q: '', found: null };
     var found = null;
     state.seats.forEach(function (v, k) {
       if (!found && String(v.id).replace(/^@+/, '').toLowerCase() === q) found = { key: k, id: v.id };
@@ -641,11 +700,34 @@
       });
       if (partial) found = partial;
     }
+    return { q: q, found: found };
+  }
+
+  function searchId(raw) {
+    var res = findPassenger(raw);
+    var q = res.q;
+    if (!q) { toast('아이디를 입력해 주세요'); return; }
+    var found = res.found;
     if (!found) {
-      toast('@' + q + ' 님의 좌석은 아직 없어요 · 댓글로 신청해 주세요');
+      toast('@' + q + ' 님의 탑승권을 찾지 못했어요 · 아이디를 확인해 주세요');
       return;
     }
     var p = found.key.split('-');
+
+    if (state.view === 'hall') {
+      // 명예의 전당에서 바로 찾기: 카드를 강조하고 골드 탑승권을 연다
+      var card = el.hallSurvivors.querySelector('[data-rider="' + found.key + '"]');
+      if (card) {
+        $$('.rider.is-found', el.hallSurvivors).forEach(function (c) { c.classList.remove('is-found'); });
+        card.classList.add('is-found');
+        card.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        setTimeout(function () { card.classList.remove('is-found'); }, 5200);
+      }
+      toast(found.id + ' 님은 ' + p[0] + '호차 ' + p[1] + ' · 명예의 전당에 등재됐어요');
+      setTimeout(function () { openTicket({ key: found.key, kind: 'finale' }); }, 520);
+      return;
+    }
+
     state.car = Number(p[0]);
     state.mode = 'single';
     state.view = 'seats';
@@ -660,7 +742,7 @@
       setTimeout(function () { cell.classList.remove('is-hit'); }, 5200);
     }
     toast(found.id + ' 님은 ' + p[0] + '호차 ' + p[1] + ' 자리에 앉아 계세요');
-    setTimeout(function () { openTicket({ key: found.key, kind: 'boarding' }); }, 520);
+    setTimeout(function () { openTicket({ key: found.key, kind: 'finale' }); }, 520);
   }
 
   /* ---------------- 뷰 전환 ---------------- */
@@ -671,28 +753,29 @@
       el.viewHall.hidden = true;
       return;
     }
-    var seats = state.view === 'seats';
-    el.viewSeats.hidden = !seats;
-    el.viewHall.hidden = seats;
-    el.fameBtn.setAttribute('aria-pressed', seats ? 'false' : 'true');
+    var hall = state.view === 'hall';
+    el.viewSeats.hidden = hall;
+    el.viewHall.hidden = !hall;
+    if (el.tabHall) el.tabHall.setAttribute('aria-pressed', hall ? 'true' : 'false');
+    if (el.tabSeats) el.tabSeats.setAttribute('aria-pressed', hall ? 'false' : 'true');
   }
 
-  function showHall(force) {
-    var next = (typeof force === 'boolean') ? (force ? 'hall' : 'seats') : (state.view === 'hall' ? 'seats' : 'hall');
-    state.view = next;
+  function setView(next) {
+    state.view = next === 'seats' ? 'seats' : 'hall';
     syncView();
-    if (next === 'hall') {
+    if (state.view === 'hall') {
       renderHall();
       if (!state.hall) fetchHall();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       renderSeatPanel();
     }
+    window.scrollTo(0, 0);
   }
 
   /* ---------------- 이벤트 ---------------- */
   function bind() {
-    el.fameBtn.addEventListener('click', function () { showHall(); });
+    if (el.tabHall) el.tabHall.addEventListener('click', function () { if (state.view !== 'hall') setView('hall'); });
+    if (el.tabSeats) el.tabSeats.addEventListener('click', function () { if (state.view !== 'seats') setView('seats'); });
 
     el.tabRow.addEventListener('click', function (e) {
       var btn = e.target.closest('.tab');
@@ -746,18 +829,7 @@
     el.hallSurvivors.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-rider]');
       if (!btn) return;
-      var key = btn.getAttribute('data-rider');
-      var s = null;
-      ((state.hall && state.hall.survivors) || []).forEach(function (x) {
-        if ((x.seat || ('1-' + x.seat_no)) === key) s = x;
-      });
-      openTicket({
-        key: key,
-        kind: 'survivor',
-        id: s && (s.id || s.handle),
-        arrivedAt: s && s.arrived_at,
-        note: (s && s.note) || '무사 완주'
-      });
+      openTicket({ key: btn.getAttribute('data-rider'), kind: 'finale' });
     });
 
     el.modal.addEventListener('click', function (e) {
@@ -765,20 +837,35 @@
     });
     el.ticketCopy.addEventListener('click', copyTicketLink);
 
+    if (el.letterModal) {
+      el.letterModal.addEventListener('click', function (e) {
+        if (e.target.closest('[data-letter-close]')) closePostmanLetter();
+      });
+    }
+
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') {
-        if (!el.modal.hidden) closeTicket();
-        else if (state.view === 'hall') showHall(false);
-      }
+      if (e.key !== 'Escape') return;
+      if (el.letterModal && !el.letterModal.hidden) { closePostmanLetter(); return; }
+      if (!el.modal.hidden) closeTicket();
     });
 
     window.addEventListener('hashchange', handleHash);
   }
 
   function handleHash() {
-    var m = String(location.hash || '').match(/^#seat=(\d+-\d+[A-Da-d])$/);
+    var m = String(location.hash || '').match(/^#seat=(\d+-\d+[A-Da-d])$/i);
     if (m) {
       var key = m[1].toUpperCase();
+      if (key === POSTMAN_KEY) {
+        state.car = 4;
+        state.mode = 'single';
+        state.view = 'seats';
+        syncView();
+        renderTabs();
+        renderSeatPanel();
+        openPostmanLetter();
+        return;
+      }
       if (state.seats.has(key)) {
         var p = key.split('-');
         state.car = Number(p[0]);
@@ -787,8 +874,18 @@
         syncView();
         renderTabs();
         renderSeatPanel();
-        openTicket({ key: key, kind: 'boarding' });
+        openTicket({ key: key, kind: 'finale' });
       }
+      return;
+    }
+    if (location.hash === '#letter') {
+      state.car = 4;
+      state.mode = 'single';
+      state.view = 'seats';
+      syncView();
+      renderTabs();
+      renderSeatPanel();
+      openPostmanLetter();
     }
   }
 

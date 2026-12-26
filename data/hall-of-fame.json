@@ -1,8 +1,9 @@
 {
   "season": 1,
-  "status": "running",
+  "status": "completed",
   "route": "서울 → 부산",
-  "updated_at": "2026-11-30T07:20+09:00",
-  "note": "시즌 1 운행 중입니다. 부산 종착역 도착 후 완주자 전원을 survivors 배열에 추가하면 명예의 전당에 카드가 나타납니다.",
+  "arrived_at": "2026-12-26",
+  "updated_at": "2026-12-26T21:30:00+09:00",
+  "note": "시즌 1이 2026-12-26 부산역에 도착했습니다. 명예의 전당은 data/seats.json의 완주자 91명 전원을 기준으로 표시하며, 이 파일의 survivors는 선택 메모(note / arrived_at)로만 쓰입니다.",
   "survivors": []
 }
