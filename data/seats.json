@@ -37,6 +37,7 @@
     "1호차-8A": "@jun.wzsu",
     "1호차-8B": "@j.s_prk",
     "2호차-10A": "@djcod11",
+    "2호차-11D": "@singaram4012",
     "2호차-13A": "@yundongjin29",
     "2호차-13C": "@kimjunyoung08",
     "2호차-15A": "@rofbsl",
@@ -70,6 +71,7 @@
     "3호차-9D": "@423__locked",
     "4호차-10A": "@hxjn_.02",
     "4호차-12A": "@ggiryuntoday",
+    "4호차-13A": "@clemmers_1015",
     "4호차-15D": "@tnrud_07",
     "4호차-3D": "@alstjr0305",
     "4호차-4A": "@unsnsz",
@@ -94,8 +96,12 @@
     "5호차-6A": "@h4xxjxn",
     "5호차-8D": "@junu_lifestyle",
     "5호차-9C": "@xogml0616",
-    "2호차-11D": "@singaram4012",
-    "4호차-13A": "@clemmers_1015"
+    "4호차-8D": "@jizxoonnn",
+    "1호차-4D": "@_j0n_wxo6",
+    "2호차-3B": "@121212e2026",
+    "1호차-11A": "@y44ex1",
+    "2호차-1D": "@akaru0912",
+    "3호차-7D": "@kwayo.0"
   },
   "processed_comments": [
     {
@@ -4171,6 +4177,150 @@
       "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
       "comment_time_utc": "2026-12-25T10:58:27Z",
       "note": "24화 릴스(경주역→울산(통도사)역) 댓글(12-25 19:58 KST). 오늘 신규 팔로워 확인 → 희망 4호차 13A 빈자리라 그대로 배정. 프로필 그리드 모달에서 스레드 답글 게시."
+    },
+    {
+      "comment_id": "17962620423321075",
+      "author": "@jk_hito",
+      "text": "1호차 A1",
+      "following": false,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "follow_required",
+      "requested": "1호차 A1",
+      "seat": null,
+      "reply": "@jk_hito 팔로우 후 댓글을 남겨 주셔야 좌석이 등록돼요! 🚂 팔로우하신 뒤 다시 신청해 주세요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-25T11:28:44Z",
+      "note": "24화 릴스 댓글(12-25 20:28 KST). 20:00 팔로워 134명 명단에 없음 → 팔로우 미확인, 좌석 배정 없이 스레드 답글 게시."
+    },
+    {
+      "comment_id": "18135180725486398",
+      "author": "@jizxoonnn",
+      "text": "4호차 8D",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "seated",
+      "requested": "4호차 8D",
+      "seat": "4호차-8D",
+      "reply": "@jizxoonnn 4호차 8D번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-25T23:18:09Z",
+      "note": "24화 릴스 댓글(12-26 08:18 KST). 팔로워 명단 포함 확인. 희망 4호차 8D 빈자리라 그대로 배정. 25화의 같은 신청 댓글(18:39)은 중복으로 already_seated_same 처리."
+    },
+    {
+      "comment_id": "18662905252006110",
+      "author": "@_j0n_wxo6",
+      "text": "1호차 4D",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "seated",
+      "requested": "1호차 4D",
+      "seat": "1호차-4D",
+      "reply": "@_j0n_wxo6 1호차 4D번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-25T23:43:56Z",
+      "note": "24화 릴스 댓글(12-26 08:43 KST). 팔로워 명단 포함 확인. 희망 1호차 4D 빈자리라 그대로 배정(같은 좌석을 18:44에 신청한 @kwayo.0보다 댓글 10시간 빠름)."
+    },
+    {
+      "comment_id": "17960730717302951",
+      "author": "@121212e2026",
+      "text": "2호차 3b",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "seated",
+      "requested": "2호차 3B",
+      "seat": "2호차-3B",
+      "reply": "@121212e2026 2호차 3B번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-26T02:09:37Z",
+      "note": "24화 릴스 댓글(12-26 11:09 KST). 팔로워 명단 포함 확인. 희망 2호차 3B 빈자리라 그대로 배정."
+    },
+    {
+      "comment_id": "17897068275454836",
+      "author": "@y44ex1",
+      "text": "1호차 11a",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "seated",
+      "requested": "1호차 11A",
+      "seat": "1호차-11A",
+      "reply": "@y44ex1 1호차 11A번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-26T02:45:54Z",
+      "note": "24화 릴스 댓글(12-26 11:45 KST). 팔로워 명단 포함 확인. 희망 1호차 11A 빈자리라 그대로 배정."
+    },
+    {
+      "comment_id": "18670531447002569",
+      "author": "@taeseok.31",
+      "text": "울산하면달동수제갈비죠",
+      "following": false,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "skipped_non_seat_comment",
+      "requested": null,
+      "seat": null,
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DhXX2qaOpnu/",
+      "comment_time_utc": "2026-12-26T05:08:05Z",
+      "note": "24화 릴스 댓글(12-26 14:08 KST). 좌석 신청이 아닌 잡담 댓글이라 답글 없이 기록만. 팔로워 명단에도 없음."
+    },
+    {
+      "comment_id": "18235120408328627",
+      "author": "@jizxoonnn",
+      "text": "4호차 8D",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "already_seated_same",
+      "requested": "4호차 8D",
+      "seat": "4호차-8D",
+      "reply": null,
+      "reply_type": null,
+      "replied_at": null,
+      "post_url": "https://www.instagram.com/p/DhZ9uPNuvBw/",
+      "comment_time_utc": "2026-12-26T09:39:35Z",
+      "note": "25화 릴스 댓글(12-26 18:39 KST). 같은 계정이 24화 08:18 댓글로 이미 4호차 8D 배정을 받아 추가 배정·답글 없이 기록만."
+    },
+    {
+      "comment_id": "18464347558120096",
+      "author": "@kwayo.0",
+      "text": "1호차4D",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "reassigned_soldout",
+      "requested": "1호차 4D",
+      "seat": "3호차-7D",
+      "reply": "@kwayo.0 1호차 4D번은 이미 매진돼서, 빈자리인 3호차 7D번으로 임의 배정해 드렸어요! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhZ9uPNuvBw/",
+      "comment_time_utc": "2026-12-26T09:44:43Z",
+      "note": "25화 릴스 댓글(12-26 18:44 KST). 17:40 스냅샷 이후 오늘 새로 유입된 팔로워(20:00 134명) 확인. 희망 1호차 4D는 08:43 @_j0n_wxo6가 먼저 배정받아 매진 → 남은 빈자리 209석 중 secrets.choice 임의 배정(3호차 7D)."
+    },
+    {
+      "comment_id": "18499696117110699",
+      "author": "@akaru0912",
+      "text": "2호차 1D",
+      "following": true,
+      "follow_checked_at": "2026-12-26T20:22+09:00",
+      "result": "seated",
+      "requested": "2호차 1D",
+      "seat": "2호차-1D",
+      "reply": "@akaru0912 2호차 1D번 좌석 신청 완료! 🚂 팔로우를 유지해야 좌석이 유지돼요.",
+      "reply_type": "thread",
+      "replied_at": "2026-12-26T20:22+09:00",
+      "post_url": "https://www.instagram.com/p/DhZ9uPNuvBw/",
+      "comment_time_utc": "2026-12-26T09:48:03Z",
+      "note": "25화 릴스 댓글(12-26 18:48 KST). 12-24 21화 댓글 때는 팔로우 미확인(follow_required)이었으나 오늘 20:00 팔로워 명단에 포함 확인 → 희망 2호차 1D 빈자리 그대로 배정."
     }
   ],
   "notes": [
@@ -4291,7 +4441,8 @@
     "2026-12-22 20:00 회차: 원격 gh-pages 병합(로컬 85 + 원격 85 → 85석, 관리자 신규 배정 없음). 팔로워 129명 전수 렌더 대조(저장 followers-2026-12-22-2000.txt) → 좌석 보유자 85명 전원 유지, 언팔로우 취소 0건. 12-21 20:00(130명) 대비 @tsunwda 1명 이탈(좌석 미보유 계정) 외 변동 없음. 프로필 그리드 28개 게시물(오늘 17:47 올라온 21화 김천(구미)역 DhPqE-_O71Z 포함) 전부 모달로 열어 '댓글 더 읽어들이기'까지 끝까지 펼쳐 확인 → 미처리·신규 댓글 0건. 21화는 게시 2시간 시점 댓글 0건. 신규·변경·언팔 취소 0건, 총 85/299석 유지. 공식 사이트 동기화는 좌석 변동이 없어 생략.",
     "2026-12-24 13:40 회차(23화 제작·예약 핸드오프): 원격 gh-pages 병합(로컬 85 + 원격 85 → 85석, 관리자 신규 배정 없음, 원격 99ed5f1). 팔로워 전수 렌더 128명(프로필 표시 129명, 저장 followers-2026-12-24-1340.txt) 대조 → @bae_sh140323(1호차-1C)은 팔로워 명단·검색창에서 모두 없고 11화 댓글 표시도 옛 핸들 그대로라 언팔로우로 판단해 즉시 좌석 취소·unfollow_cancelled 기록(오늘 1건). @kim_jin_young_10(2호차-4A)은 팔로워 명단에서 사라졌지만 같은 댓글들(1화 '2호차 3A', 2화 '2호차 4A', 탑승 안내 '2호차 3A', 채용 '지원 직무'/'안내방송 승무원', 청소 '청소')이 새 핸들 @lee_hae_seong_0303으로 표시되어 계정명 변경으로 확인 → 좌석 유지·핸들 갱신(2호차-4A @lee_hae_seong_0303). 또 @ooovjehehz(좌석 없음)도 @doooooong0_으로 변경된 것으로 확인(1화 '4호차 13A' 댓글). @yeojunsu_(좌석 없음)는 이탈. 신규 팔로워 @lee_hae_seong_0303, @doooooong0_. 프로필 그리드 29개 게시물 모두 모달로 열어 '댓글 더 읽어들이기'까지 끝까지 펼쳐 확인(22화·21화·17화·7화·채용·공식사이트 안내에서 미처리 댓글 발견). 미처리 처리 6건: @d0zyx_h1xv7 21화 '1 A 좌석 5호차' → 5호차 1A 매진으로 빈자리 2호차 6D 임의 배정(신규); @akaru0912 21화 '1 D 좌석 2호차' → 미팔로우 안내; @yulboy0916 22화 '1호차12A' → 미팔로우 안내; @tsunwda 17화 스레드 '네 했어요' → 현재 팔로우 미확인 안내; @mataepung8 7화 스레드 '그냥 내자리 만들어주셈' → 현재 3호차 3B 좌석 안내; @mataepung8 채용 스레드 '저 좌석이미잇는데' → 기존 3호차 3B 유지·보안관 지원만 새 접수 안내. 모두 프로필 그리드 모달에서 스레드 답글 게시. @jun.wzsu '꺅 사랑한다'는 친구 반응이라 기록만. 최종 85석/299석(1호차 26, 2호차 18, 3호차 15, 4호차 10, 5호차 16) · 남은 214석. 오늘 언팔로우 취소 1명(@bae_sh140323).",
     "2026-12-25 20:00 회차: 원격 gh-pages 병합(로컬 85 + 원격 85 → 85석, 관리자 신규 배정 없음, 원격 44066bd). 팔로워 전수 렌더 131명(프로필 표시 131명, 저장 followers-2026-12-25-2000.txt) 대조 → @gxkgxgidi(3호차-7D)가 팔로워 명단에 없고 1화 댓글 '3호차 7D요!!' 작성자 표시도 옛 핸들 @gxkgxgidi 그대로라 개명이 아닌 언팔로우로 판단해 즉시 좌석 취소·unfollow_cancelled 기록(오늘 1건). 16:40 스냅샷(130명) 대비 신규 팔로워 @singaram4012·@clemmers_1015. 프로필 그리드 31개 게시물(오늘 17:42 게시 24화 경주역→울산(통도사)역 DhXX2qaOpnu 포함) 전부 모달로 열어 '댓글 더 읽어들이기' 끝까지 펼쳐 확인 → 미처리 댓글 2건. 1단계: @singaram4012 24화 '2호차 11D'(18:11 KST·신규 팔로워 확인) → 희망 2호차 11D 빈자리 그대로 배정; @clemmers_1015 24화 '4호차 13a'(19:58 KST·신규 팔로워 확인) → 희망 4호차 13A 빈자리 그대로 배정. 둘 다 프로필 그리드 모달에서 스레드 답글 게시. 나머지 게시물(23화·19화·18화·17화·채용·13~6화·청소·좌석현황·공식사이트·1화 54개 등)은 로드된 모든 댓글을 processed_comments와 대조 → 미처리 0건. 최종 86석/299석(1호차 26, 2호차 19, 3호차 14, 4호차 11, 5호차 16) · 남은 213석.",
-    "2026-12-26 17:40 회차(25화 제작·게시 핸드오프): 원격 gh-pages·main 병합(로컬 86 + 원격 86 → 86석, 관리자 신규 배정 없음, 원격 1b9895b). 팔로워 전수 렌더 133명(프로필 표시 133명, 저장 followers-2026-12-26-1740.txt) 대조 → @lt._.hong2(1호차-3B)가 팔로워 명단·검색창에서 없고 2화 댓글 작성자 표시도 옛 핸들 그대로, 프로필(이태홍)도 같은 핸들로 존재하며 미팔로우 상태 → 언팔로우로 판단해 즉시 좌석 취소·unfollow_cancelled 기록(오늘 1건). 12-25 20:00(131명) 대비 신규 팔로워 @121212e2026·@_j0n_wxo6·@jizxoonnn·@y44ex1(좌석 없음), 이탈 @lt._.hong2(좌석 취소)·@d3adstock_3(좌석 없음)·@gxkgxgidi(전날 취소분). 최종 85석/299석(1호차 25, 2호차 19, 3호차 14, 4호차 11, 5호차 16) · 남은 214석. 오늘 언팔로우 취소 1명(@lt._.hong2 → 1호차 3B)."
+    "2026-12-26 17:40 회차(25화 제작·게시 핸드오프): 원격 gh-pages·main 병합(로컬 86 + 원격 86 → 86석, 관리자 신규 배정 없음, 원격 1b9895b). 팔로워 전수 렌더 133명(프로필 표시 133명, 저장 followers-2026-12-26-1740.txt) 대조 → @lt._.hong2(1호차-3B)가 팔로워 명단·검색창에서 없고 2화 댓글 작성자 표시도 옛 핸들 그대로, 프로필(이태홍)도 같은 핸들로 존재하며 미팔로우 상태 → 언팔로우로 판단해 즉시 좌석 취소·unfollow_cancelled 기록(오늘 1건). 12-25 20:00(131명) 대비 신규 팔로워 @121212e2026·@_j0n_wxo6·@jizxoonnn·@y44ex1(좌석 없음), 이탈 @lt._.hong2(좌석 취소)·@d3adstock_3(좌석 없음)·@gxkgxgidi(전날 취소분). 최종 85석/299석(1호차 25, 2호차 19, 3호차 14, 4호차 11, 5호차 16) · 남은 214석. 오늘 언팔로우 취소 1명(@lt._.hong2 → 1호차 3B).",
+    "2026-12-26 20:00 회차: 원격 gh-pages 병합(로컬 85 + 원격 85 → 85석, 관리자 신규 배정 없음, 원격 1528c77). 팔로워 전수 렌더 134명(저장 followers-2026-12-26-2000.txt) 대조 → 17:40 133명 대비 신규 @kwayo.0 1명, 이탈 0명 → 언팔로우 취소 0건. 프로필 그리드 32개 게시물(17:51 게시 25화 부산역 DhZ9uPNuvBw 포함) 전부 모달로 열어 '댓글 더 읽어들이기' 끝까지 펼쳐 댓글 249개 수집·대조 → 미처리 9건. 1단계: @jizxoonnn 24화 '4호차 8D'(08:18) → 4호차-8D; @_j0n_wxo6 24화 '1호차 4D'(08:43) → 1호차-4D; @121212e2026 24화 '2호차 3b'(11:09) → 2호차-3B; @y44ex1 24화 '1호차 11a'(11:45) → 1호차-11A; @akaru0912 25화 '2호차 1D'(18:48) → 2호차-1D. 2단계: @kwayo.0 25화 '1호차4D'(18:44, 오늘 신규 팔로워) → 1호차 4D는 @_j0n_wxo6 선점으로 매진 → 빈자리 중 secrets.choice 임의 배정 3호차-7D. 미확인/무시: @jk_hito 24화 '1호차 A1'(20:28) 팔로워 아님 → 팔로우 안내 답글만; @taeseok.31 24화 잡담(14:08) → 무시; @jizxoonnn 25화 중복(18:39) → already_seated_same 무답글. 스레드 답글 7건 게시(약 6초 간격). 최종 91석/299석(1호차 27, 2호차 21, 3호차 15, 4호차 12, 5호차 16) · 남은 208석."
   ],
   "pending_comments": [],
   "reserved_seats": {},
@@ -4780,7 +4931,7 @@
   "blocked_seats": [
     "4-4D"
   ],
-  "last_checked": "2026-12-26T17:45+09:00",
+  "last_checked": "2026-12-26T20:22+09:00",
   "cleaning_cancelled": {
     "date": "2026-12-08",
     "deadline": "2026-12-08T18:00+09:00",
@@ -4991,12 +5142,12 @@
     "@rofbsl"
   ],
   "followers_checked": {
-    "at": "2026-12-26T17:45+09:00",
-    "count": 133,
-    "rendered": 133,
-    "seat_holders_checked": 86,
-    "unfollow_cancelled": 1,
-    "note": "2026-12-26 17:40 회차: 팔로워 목록 전수 렌더 133명(저장 followers-2026-12-26-1740.txt). 12-25 20:00 131명 대비 신규 @121212e2026·@_j0n_wxo6·@jizxoonnn·@y44ex1, 이탈 @lt._.hong2(좌석 보유자 → 언팔로우 취소)·@d3adstock_3(좌석 없음). 좌석 보유자 86명 중 @lt._.hong2 1명 취소, 영구 예외 5계정 유지."
+    "at": "2026-12-26T20:22+09:00",
+    "count": 134,
+    "rendered": 134,
+    "seat_holders_checked": 85,
+    "unfollow_cancelled": 0,
+    "note": "2026-12-26 20:00 회차: 팔로워 목록 전수 렌더 134명(프로필 134명, 저장 followers-2026-12-26-2000.txt). 17:40 133명 대비 신규 @kwayo.0 1명, 이탈 0명. 좌석 보유자 85명 전원 명단에 포함 → 언팔로우 취소 0건. 영구 예외 5계정 유지."
   },
   "job_applications": [
     {
@@ -5386,7 +5537,7 @@
       "note": "첫 번째 VIP 골든티켓(1/44) 무료후원 인증 완료"
     }
   ],
-  "updated_at": "2026-12-26T17:45+09:00",
+  "updated_at": "2026-12-26T20:22+09:00",
   "staff_members": [
     {
       "handle": "@ilkzxx_.y",
