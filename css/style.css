@@ -65,20 +65,22 @@ ol,ul{list-style:none;}
 }
 
 /* ---------------- 상단 헤더 ---------------- */
-.topbar{
+.sticky-head{
   position:sticky;
   top:0;
   z-index:40;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
   margin:0 -16px;
-  padding:13px 16px 12px;
   background:rgba(8,12,24,.93);
   border-bottom:1px solid rgba(255,255,255,.055);
   backdrop-filter:blur(16px) saturate(1.1);
   -webkit-backdrop-filter:blur(16px) saturate(1.1);
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  padding:12px 16px 9px;
 }
 .brand{display:flex;align-items:center;gap:10px;min-width:0;}
 .brand-badge{
@@ -1075,4 +1077,330 @@ body.is-admin .fame-btn{display:none;}
   .adm-direct{grid-template-columns:66px 1fr auto;}
   .adm-direct .adm-select{width:66px;}
   .adm-stat b{font-size:15px;}
+}
+
+/* =========================================================
+   시즌 1 부산 완주 · 명예의 전당 피날레 에디션 (2026-12-26)
+   ========================================================= */
+
+/* --- 상단: 시즌 1 완주 배지 + 명예의 전당 / 좌석도 전환 탭 --- */
+.topbar-finale{
+  flex:0 0 auto;
+  display:inline-flex;align-items:center;gap:5px;
+  padding:7px 11px;border-radius:999px;
+  font-size:10.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;
+  color:#1A1407;
+  background:linear-gradient(180deg,#EEDA9E 0%,#D4A853 55%,#B88A38 100%);
+  border:1px solid rgba(255,241,205,.55);
+  box-shadow:0 4px 14px rgba(212,168,83,.28), inset 0 1px 0 rgba(255,255,255,.45);
+}
+.topbar-finale span{font-size:11px;line-height:1;}
+.view-switch{
+  display:grid;grid-template-columns:1fr 1fr;gap:7px;
+  padding:0 16px 10px;
+}
+.view-tab{
+  min-width:0;
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  min-height:38px;padding:8px 6px;border-radius:12px;
+  border:1px solid var(--line-2);
+  background:linear-gradient(180deg,rgba(23,31,50,.82),rgba(15,21,36,.82));
+  color:#B7C0D0;font-size:11px;font-weight:800;letter-spacing:-0.035em;
+  line-height:1.2;word-break:keep-all;
+  transition:all .16s ease;
+}
+.view-tab .vt-icon{font-size:12px;line-height:1;filter:saturate(.85);flex:0 0 auto;}
+.view-tab .vt-text b{font-variant-numeric:tabular-nums;}
+.view-tab:hover{border-color:rgba(212,168,83,.45);color:#F2E4C2;}
+.view-tab[aria-pressed="true"]{
+  color:#1B1406;border-color:transparent;
+  background:linear-gradient(180deg,#EFD99E 0%,#D4A853 58%,#BF9140 100%);
+  box-shadow:0 8px 20px -10px rgba(212,168,83,.75), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.view-tab[aria-pressed="true"] .vt-icon{filter:none;}
+.search-top{margin:12px 0 14px;}
+body.is-admin .topbar-finale,
+body.is-admin .view-switch,
+body.is-admin .search-top{display:none;}
+.seat-card,.hall-card{scroll-margin-top:118px;}
+
+/* --- 히어로: 시즌 1 완주 --- */
+.pill-complete{
+  background:linear-gradient(180deg,rgba(236,209,150,.96),rgba(190,146,66,.96));
+  border-color:rgba(255,240,205,.8);
+  color:#1B1406;font-weight:800;
+  box-shadow:0 3px 12px rgba(212,168,83,.35), inset 0 1px 0 rgba(255,255,255,.35);
+}
+.notice-diamond{color:var(--gold);font-size:10px;flex:0 0 auto;text-shadow:0 0 8px rgba(212,168,83,.6);}
+.progress-complete{background:rgba(212,168,83,.14);}
+.progress-complete .progress-fill{
+  width:100%;
+  background:linear-gradient(90deg,#8E6A28,#D4A853 45%,#F6E3AE);
+  box-shadow:0 0 14px rgba(212,168,83,.55);
+}
+.hero-finale{display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.stat-main-finale{flex-wrap:wrap;align-items:baseline;row-gap:2px;}
+.stat-main-finale .stat-num{
+  font-size:34px;color:var(--gold-pale);
+  text-shadow:0 0 24px rgba(212,168,83,.42);
+}
+.stat-main-finale .stat-label{font-size:13px;font-weight:700;color:#E9D6A8;letter-spacing:-0.02em;}
+.stat-finale-sep{color:rgba(212,168,83,.55);font-weight:800;font-size:14px;margin:0 1px;}
+.stat-finale-dest{font-size:13.5px;font-weight:800;color:#F4E6C4;letter-spacing:-0.03em;}
+.finale-seal{
+  flex:0 0 auto;width:46px;height:46px;border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+  border:1.5px solid rgba(212,168,83,.75);
+  background:radial-gradient(circle at 50% 30%,rgba(212,168,83,.26),rgba(212,168,83,.06) 70%);
+  color:#F2D89B;box-shadow:0 0 16px rgba(212,168,83,.22), inset 0 0 0 2px rgba(8,12,24,.55);
+  font-family:'Jua','Pretendard',sans-serif;
+}
+.finale-seal small{font-size:6.5px;letter-spacing:.08em;font-weight:700;opacity:.85;}
+.finale-seal b{font-size:17px;line-height:1.05;}
+.hero-finale-line{
+  display:flex;align-items:center;gap:5px;
+  margin-top:8px;font-size:11.5px;font-weight:700;color:#EAD8AC;letter-spacing:-0.01em;
+}
+
+/* --- 4호차 4D: 타로 우체국 우체부 지정석 (딥그린 + 브러시드 골드) --- */
+.seat.is-postman{
+  border:1.5px solid #D4A853;
+  background:
+    linear-gradient(115deg,transparent 30%,rgba(238,205,138,.22) 47%,rgba(238,205,138,.05) 55%,transparent 68%),
+    linear-gradient(155deg,#1E4032 0%,#183529 55%,#11291F 100%);
+  color:#F2D89B;
+  box-shadow:0 0 0 1px rgba(212,168,83,.25), 0 0 14px rgba(212,168,83,.32), inset 0 1px 0 rgba(255,255,255,.12);
+  animation:postmanGlow 3.2s ease-in-out infinite;
+}
+@keyframes postmanGlow{
+  0%,100%{box-shadow:0 0 0 1px rgba(212,168,83,.25), 0 0 10px rgba(212,168,83,.22), inset 0 1px 0 rgba(255,255,255,.12);}
+  50%{box-shadow:0 0 0 1px rgba(212,168,83,.45), 0 0 20px rgba(212,168,83,.5), inset 0 1px 0 rgba(255,255,255,.16);}
+}
+.seat.is-postman .seat-postman-tag{font-size:9px;line-height:1;color:#F2D89B;filter:sepia(.4) saturate(.8);}
+.seat.is-postman .seat-num{font-size:9.5px;color:#F6E1AC;letter-spacing:-0.03em;white-space:nowrap;text-shadow:0 0 10px rgba(212,168,83,.4);}
+.ov-seat.is-postman{border-color:#D4A853;background:linear-gradient(135deg,#2C6248,#183529);box-shadow:0 0 5px rgba(212,168,83,.75);}
+.ovk-postman{border-color:#D4A853;background:linear-gradient(135deg,#2C6248,#183529);}
+.lg-postman{border-color:#D4A853;background:linear-gradient(155deg,#1E4032,#183529);box-shadow:0 0 6px rgba(212,168,83,.35);}
+
+/* --- 명예의 전당: 시즌 1 완주 피날레 --- */
+.hall-finale-head{
+  position:relative;overflow:hidden;
+  margin:-17px -15px 14px;padding:20px 15px 16px;
+  border-radius:var(--radius) var(--radius) 0 0;
+  background:
+    radial-gradient(120% 90% at 50% -10%,rgba(212,168,83,.26),transparent 62%),
+    linear-gradient(180deg,rgba(30,26,16,.92),rgba(16,17,22,.35));
+  border-bottom:1px solid rgba(212,168,83,.22);
+  text-align:center;
+}
+.hall-finale-kicker{font-size:9px;font-weight:800;letter-spacing:.16em;color:#D4A853;}
+.hall-finale-head .hall-title{justify-content:center;font-size:24px;letter-spacing:-0.04em;margin-top:5px;color:#F8EBCB;}
+.hall-title-icon{font-size:19px;filter:drop-shadow(0 0 8px rgba(212,168,83,.5));}
+.hall-finale-route{margin-top:5px;font-size:11.5px;font-weight:700;color:#E4D2A6;letter-spacing:-0.01em;}
+.route-arrow{color:var(--gold);margin:0 2px;}
+.hall-finale-count{
+  display:inline-flex;align-items:baseline;justify-content:center;gap:5px;
+  margin-top:10px;padding:7px 15px 6px;border-radius:999px;
+  border:1px solid rgba(212,168,83,.45);
+  background:linear-gradient(180deg,rgba(212,168,83,.16),rgba(212,168,83,.05));
+  box-shadow:0 6px 20px -10px rgba(212,168,83,.6);
+}
+.hall-finale-count b{font-size:27px;line-height:1;font-weight:800;color:#F6E2AE;letter-spacing:-0.04em;font-variant-numeric:tabular-nums;text-shadow:0 0 18px rgba(212,168,83,.4);}
+.hall-finale-count span{font-size:12.5px;font-weight:700;color:#E9D6A8;}
+.hall-finale-head .hall-sub{margin-top:9px;}
+.hall-finale-head .hall-sub b{color:#F2D89B;font-weight:800;}
+.hall-loading{padding:26px 8px;text-align:center;font-size:11.5px;color:var(--txt-3);}
+.hall-group{margin-top:14px;}
+.hall-group:first-child{margin-top:0;}
+.hall-group-head{display:flex;align-items:center;gap:6px;margin-bottom:7px;padding:0 2px;}
+.hall-group-name{font-size:12.5px;font-weight:800;color:#F4E3BC;letter-spacing:-0.02em;}
+.hall-group-count{font-size:10px;font-weight:700;color:var(--gold);padding:2px 7px;border-radius:999px;border:1px solid rgba(212,168,83,.32);background:rgba(212,168,83,.07);font-variant-numeric:tabular-nums;}
+.hall-group-tag{font-size:9px;font-weight:600;color:var(--txt-3);margin-left:auto;}
+.rider-top{display:flex;align-items:center;gap:5px;min-width:0;}
+.rider-top .rider-id{flex:0 1 auto;}
+.rider-badge{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;
+  font-size:8.5px;font-weight:800;letter-spacing:-0.01em;line-height:1;
+  padding:3px 5px;border-radius:999px;white-space:nowrap;
+}
+.rider-badge.is-vip{color:#FEF08A;background:rgba(250,204,21,.14);border:1px solid rgba(250,204,21,.6);}
+.rider-badge.is-staff{color:#A7F3D0;background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.55);}
+.rider-seat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:46px;padding:5px 6px 4px;line-height:1;}
+.rider-seat small{font-size:7.5px;font-weight:700;color:#B9A379;letter-spacing:.01em;}
+.rider-seat b{font-size:13px;font-weight:800;letter-spacing:-0.02em;color:#F4E3BC;}
+.rider.is-found{border-color:rgba(234,200,120,.95);background:linear-gradient(180deg,rgba(64,52,22,.85),rgba(28,23,15,.9));animation:hitPulse 1.5s ease-out 3;}
+
+/* --- 시즌 1 운행 기록 & 다음 여정 안내 --- */
+.record{margin-top:14px;padding:16px 15px 15px;}
+.record-kicker{font-size:9.5px;font-weight:800;letter-spacing:.14em;color:var(--gold);}
+.record-title{font-size:15px;font-weight:800;letter-spacing:-0.03em;margin-top:4px;}
+.route-list{margin-top:14px;display:flex;flex-direction:column;gap:0;}
+.route-list li{position:relative;display:flex;align-items:center;gap:8px;padding:0 0 13px 22px;font-size:12.5px;min-height:20px;}
+.route-list li:last-child{padding-bottom:0;}
+.route-list li::before{content:"";position:absolute;left:5px;top:13px;bottom:-1px;width:1.5px;background:linear-gradient(180deg,rgba(212,168,83,.65),rgba(212,168,83,.22));}
+.route-list li:last-child::before{display:none;}
+.route-dot{position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--gold);background:#0E1524;box-shadow:0 0 0 2px #101728 inset;}
+.route-list li.is-start .route-dot,.route-list li.is-end .route-dot{background:linear-gradient(180deg,#EFD99E,#D4A853);box-shadow:0 0 10px rgba(212,168,83,.6);}
+.route-list li b{font-weight:800;color:#EDF1F7;letter-spacing:-0.02em;}
+.route-list li small{font-size:9.5px;font-weight:800;color:#1A1407;padding:2px 7px;border-radius:999px;background:linear-gradient(180deg,#EFD99E,#D4A853);}
+.route-list li.is-end b{color:#F6E2AE;}
+.record-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:13px;}
+.record-stats div{padding:10px 4px 9px;border-radius:12px;text-align:center;border:1px solid var(--line);background:rgba(255,255,255,.03);}
+.record-stats b{display:block;font-size:19px;line-height:1.1;font-weight:800;color:#F2D89B;font-variant-numeric:tabular-nums;}
+.record-stats span{display:block;margin-top:3px;font-size:9.5px;font-weight:600;color:var(--txt-3);}
+.record-thanks{margin-top:12px;padding-top:11px;border-top:1px dashed rgba(212,168,83,.2);font-size:11.5px;line-height:1.65;color:var(--txt-2);letter-spacing:-0.01em;word-break:keep-all;text-align:center;}
+.record-thanks b{color:#F2D89B;}
+
+/* --- 타로 우체국 바로가기 카드 (크림 한지 · 딥그린 · 골드) --- */
+.tarot-cta{
+  display:flex;align-items:center;gap:11px;
+  margin-top:14px;padding:15px 14px;border-radius:var(--radius);
+  color:#183529;
+  background:
+    radial-gradient(120% 100% at 100% 0%,rgba(181,148,91,.22),transparent 55%),
+    linear-gradient(180deg,#FBF7EF 0%,#F3EDDF 100%);
+  border:1.4px solid #B5945B;
+  box-shadow:0 16px 34px -22px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,255,255,.8);
+  transition:transform .14s ease, box-shadow .16s ease;
+}
+.tarot-cta:hover{transform:translateY(-1px);box-shadow:0 20px 38px -22px rgba(0,0,0,.95);}
+.tarot-cta:active{transform:scale(.993);}
+.tarot-cta-seal{
+  flex:0 0 auto;width:44px;height:44px;border-radius:50%;
+  display:grid;place-items:center;
+  font-size:19px;color:#F7E6BE;
+  background:radial-gradient(circle at 50% 32%,#24523F,#183529 68%,#0F2820);
+  border:1.5px solid #D4A853;
+  box-shadow:0 4px 12px rgba(24,53,41,.35), inset 0 0 0 3px rgba(247,230,190,.12);
+}
+.tarot-cta-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.tarot-cta-kicker{font-size:8.5px;font-weight:800;letter-spacing:.14em;color:#8E6E3A;}
+.tarot-cta-title{font-family:'Jua','Pretendard',sans-serif;font-size:19px;font-weight:400;letter-spacing:-0.01em;color:#183529;line-height:1.25;}
+.tarot-cta-desc{font-size:10.5px;line-height:1.55;color:#4A6054;letter-spacing:-0.01em;word-break:keep-all;}
+.tarot-cta-arrow{flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#F7E6BE;background:#183529;border:1px solid #D4A853;}
+.tarot-links{margin-top:8px;text-align:center;font-size:10.5px;font-weight:600;color:#8A94A8;}
+.tarot-links a{color:#C9B382;border-bottom:1px solid rgba(201,179,130,.35);padding-bottom:1px;}
+.tarot-links a:hover{color:#F2D89B;}
+
+/* --- 시즌 1 완주 골드 탑승권 --- */
+.ticket.is-finale{
+  border-color:rgba(212,168,83,.9);
+  background:
+    radial-gradient(120% 70% at 50% -18%,rgba(212,168,83,.28),transparent 60%),
+    linear-gradient(180deg,#201A10 0%,#16130D 50%,#0E0D0B 100%);
+  box-shadow:0 30px 70px -20px rgba(0,0,0,.92), 0 0 0 1px rgba(212,168,83,.16), 0 0 52px rgba(212,168,83,.2);
+}
+.ticket.is-finale::before{
+  background:
+    repeating-conic-gradient(from -90deg at 50% -6%,rgba(212,168,83,.09) 0deg 5deg,transparent 5deg 15deg),
+    radial-gradient(120% 60% at 50% -10%,rgba(212,168,83,.18),transparent 62%);
+  opacity:.9;
+}
+.ticket.is-finale .ticket-kind{color:#E4C17A;}
+.ticket.is-finale .ticket-dash{background-image:linear-gradient(90deg,rgba(212,168,83,.7) 0 55%,transparent 55% 100%);opacity:.85;}
+.ticket.is-finale .ticket-seat{color:#F2D89B;text-shadow:0 0 30px rgba(212,168,83,.35);}
+.ticket.is-finale .ticket-id{color:#FFF7E4;}
+.ticket.is-finale .ticket-detail{background:rgba(12,10,6,.58);border-color:rgba(212,168,83,.2);}
+.ticket.is-finale .ticket-detail dt{color:#9C8E6E;}
+.ticket.is-finale .ticket-detail dd{color:#F1E8D4;}
+.ticket.is-finale .ticket-detail dd.is-status{color:#F5D98F;}
+.ticket.is-finale .ticket-note{background:rgba(212,168,83,.08);border-color:rgba(212,168,83,.32);color:#C8B893;}
+.ticket.is-finale .ticket-foot{border-top-color:rgba(212,168,83,.16);}
+.ticket.is-finale .ticket-foot-brand{color:#8C7A52;}
+.ticket.is-finale .ticket-copy{color:#D9BE86;border-color:rgba(212,168,83,.38);}
+.ticket.is-finale .ticket-copy:hover{color:#F8E7BE;border-color:rgba(212,168,83,.7);}
+.ticket.is-finale .ticket-close{color:#B5A278;}
+.ticket.is-finale .ticket-close:hover{color:#FFF6DF;background:rgba(212,168,83,.12);}
+.ticket-finale-ribbon{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  margin:-2px 0 12px;padding:6px 8px;border-radius:999px;
+  font-size:10px;font-weight:800;letter-spacing:.02em;color:#1B1406;
+  background:linear-gradient(180deg,#F2DDA3,#D4A853 58%,#BF9140);
+  box-shadow:0 6px 16px -8px rgba(212,168,83,.8), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.ticket-finale-ribbon span{font-size:9px;color:#7A5A1E;}
+
+/* --- 타로 우체국 우체부의 마지막 편지 모달 --- */
+.letter-modal{padding:16px;}
+.letter{
+  position:relative;width:100%;max-width:356px;max-height:calc(100vh - 32px);
+  display:flex;flex-direction:column;
+  border-radius:18px;overflow:hidden;
+  background:#F6F1E7;color:#183529;
+  border:1.5px solid #B5945B;
+  box-shadow:0 30px 70px -18px rgba(0,0,0,.92), 0 0 0 4px rgba(24,53,41,.35), 0 0 50px rgba(181,148,91,.25);
+  animation:ticketIn .26s cubic-bezier(.2,.8,.2,1) both;
+  outline:none;
+}
+.letter-top{
+  flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 14px 11px;
+  background:linear-gradient(180deg,#1E4032,#183529);
+  color:#F7E6BE;border-bottom:1.5px solid #D4A853;
+}
+.letter-kicker{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:#E4C68D;}
+.letter-close{
+  width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  font-size:19px;line-height:1;color:#D9C79A;
+  transition:color .14s ease, background .14s ease;
+}
+.letter-close:hover{color:#FFF6DF;background:rgba(212,168,83,.18);}
+.letter-paper{
+  position:relative;flex:1 1 auto;overflow-y:auto;
+  padding:20px 17px 16px;
+  background:
+    repeating-linear-gradient(180deg,rgba(24,53,41,.035) 0 1px,transparent 1px 26px),
+    radial-gradient(130% 90% at 50% 0%,#FDFAF3 0%,#F6F1E7 55%,#EFE7D5 100%);
+}
+.letter-stamp{
+  position:absolute;top:16px;right:16px;width:50px;height:58px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  border-radius:8px;border:1.5px dashed #B5945B;background:rgba(255,251,243,.7);
+  color:#183529;transform:rotate(6deg);line-height:1;
+}
+.letter-stamp b{font-family:'Jua','Pretendard',sans-serif;font-size:19px;color:#183529;}
+.letter-stamp small{font-size:8px;font-weight:800;letter-spacing:.04em;color:#8E6E3A;}
+.letter-to{font-size:11px;font-weight:700;color:#8E6E3A;letter-spacing:-0.01em;padding-right:58px;}
+.letter-title{
+  margin-top:4px;padding-right:54px;
+  font-family:'Jua','Pretendard',sans-serif;font-weight:400;
+  font-size:25px;line-height:1.24;letter-spacing:-0.02em;color:#183529;
+}
+.letter-body{margin-top:14px;display:flex;flex-direction:column;gap:9px;font-size:12.5px;line-height:1.75;color:#2E4A3D;letter-spacing:-0.015em;word-break:keep-all;}
+.letter-body b{font-weight:800;color:#183529;background:linear-gradient(transparent 62%,rgba(212,168,83,.38) 62%);padding:0 1px;}
+.letter-sign{margin-top:3px;padding-top:11px;border-top:1px dashed rgba(142,110,58,.45);text-align:right;color:#4A6054;}
+.letter-sign b{background:none;color:#183529;}
+.letter-actions{margin-top:16px;display:flex;flex-direction:column;gap:8px;}
+.letter-btn{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  padding:12px 12px;border-radius:12px;
+  font-size:12.5px;font-weight:800;letter-spacing:-0.01em;text-align:center;
+  transition:transform .14s ease, filter .14s ease, background .16s ease;
+}
+.letter-btn:active{transform:scale(.985);}
+.letter-btn.is-primary{
+  color:#F7E6BE;background:linear-gradient(180deg,#24523F,#183529 70%);
+  border:1.5px solid #D4A853;
+  box-shadow:0 8px 18px -10px rgba(24,53,41,.8), inset 0 1px 0 rgba(255,255,255,.12);
+}
+.letter-btn.is-primary:hover{filter:brightness(1.08);}
+.letter-btn.is-ghost{color:#183529;background:rgba(255,251,243,.55);border:1.3px solid rgba(24,53,41,.5);}
+.letter-btn.is-ghost:hover{background:#FFFBF3;}
+.letter-foot{
+  flex:0 0 auto;margin:0;padding:9px 14px 11px;text-align:center;
+  font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#E4C68D;
+  background:#183529;border-top:1px solid rgba(212,168,83,.35);
+}
+
+/* --- 좁은 화면 보정 --- */
+@media (max-width:374px){
+  .view-tab{font-size:10px;gap:3px;padding:8px 4px;}
+  .view-tab .vt-icon{font-size:11px;}
+  .stat-main-finale .stat-num{font-size:29px;}
+  .stat-finale-dest{font-size:12px;}
+  .finale-seal{width:40px;height:40px;}
+  .topbar-finale{padding:6px 8px;font-size:9.5px;}
+  .seat.is-postman .seat-num{font-size:8px;}
+  .hall-finale-head .hall-title{font-size:21px;}
+  .letter-title{font-size:22px;}
 }
